@@ -1,0 +1,198 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Olap.MVVM.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridAfterRefreshCommand">
+            <summary>
+            A command class to raise AfterRefresh event of OlapChart.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridAfterRefreshCommandBehavior">
+            <summary>
+            A behavior class to execute command when AfterRefresh event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridAfterRefreshCommandBehavior`1">
+            <summary>
+            Represents a generic OlapChartAfterRefreshCommandBehavior type class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridBeforeRefreshCommand">
+            <summary>
+            A command class to raise BeforeRefresh event of OlapChart.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridBeforeRefreshCommandBehavior">
+            <summary>
+            A behavior class to execute command when BeforeRefresh event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridBeforeRefreshCommandBehavior`1">
+            <summary>
+             Represents a generic OlapChartBedforeRefreshCommandBehavior type class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridLinkClickCommand">
+            <summary>
+            A command class to raise LinkClick event of OlapChart.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridLinkClickCommandBehavior">
+            <summary>
+            A behavior class to execute command when LinkClick event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridLinkClickCommandBehavior`1">
+            <summary>
+            Represents a generic OlapGridLinkClickCommandBehavior type class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridSelectionChangedCommand">
+            <summary>
+            A command class to raise SelectionChanged event of OlapChart.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridSelectionChangedCommandBehavior">
+            <summary>
+            A behavior class to execute command when SelectionChanged event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapGridSelectionChangedCommandBehavior`1">
+            <summary>
+            Represents a generic OlapGridSelectionChangedCommandBehavior type class.
+            </summary>
+            <typeparam name="T">Any Type</typeparam>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlSelectionChangedCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlSelectionChangedCommandBehavior">
+             <summary>
+            A behavior class to execute command when SelectionChanged event is raised.
+             </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlSelectionChangedCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlSelectionChangedCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlExpandingCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlExpandingCommandBehavior">
+            <summary>
+            A behavior class to execute command when Expanding event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlExpandingCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlExpandingCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlExpandedCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlExpandedCommandBehavior">
+            <summary>
+            A behavior class to execute command when Expanded event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlExpandedCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlExpandedCommandBehavior type class
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlCollapsingCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlCollapsingCommandBehavior">
+            <summary>
+            A behavior class to execute command when Collapsing event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlCollapsingCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlCollapsingCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlCollapsedCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlCollapsedCommandBehavior">
+            <summary>
+            A behavior class to execute command when Collapsed event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlCollapsedCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlCollapsedCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlHyperlinkCellClickCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlHyperlinkCellClickCommandBehavior">
+            <summary>
+            A behavior class to execute command when HyperlinkCellClick event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlHyperlinkCellClickCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlHyperlinkCellClickCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlDataRefreshingCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlDataRefreshingCommandBehavior">
+            <summary>
+            A behavior class to execute command when DataRefreshing event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlDataRefreshingCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlDataRefreshingCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlDataRefreshedCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlDataRefreshedCommandBehavior">
+            <summary>
+            A behavior class to execute command when DataRefreshed event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlDataRefreshedCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlDataRefreshedCommandBehavior type class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlGroupingBarLoadedCommand" -->
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlGroupingBarLoadedCommandBehavior">
+            <summary>
+            A behavior class to execute command when GroupingBarLoaded event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.PivotGridControlGroupingBarLoadedCommandBehavior`1">
+            <summary>
+            Represents a generic PivotGridControlGroupingBarLoadedCommandBehavior type class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapChartOnDataRefreshCompletedCommand">
+            <summary>
+            A command class to raise OnDataRefreshCompleted event of OlapChart.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapChartOnDataRefreshCompletedCommandBehavior">
+            <summary>
+            A behavior class to execute command when OnDataRefreshCompleted event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapChartOnDataRefreshCompletedCommandBehavior`1">
+            <summary>
+            Represents a generic OlapChartOnDataRefreshCompletedCommandBehavior type class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapChartOnDataRefreshBeginCommand">
+            <summary>
+            A command class to raise OnDataRefreshBegin event of OlapChart.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapChartOnDataRefreshBeginCommandBehavior">
+            <summary>
+            A behavior class to execute command when OnDataRefreshBegin event is raised.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.MVVM.OlapChartOnDataRefreshBeginCommandBehavior`1">
+            <summary>
+            Represents a generic OlapChartOnDataRefreshBeginCommandBehavior type class. 
+            </summary>
+        </member>
+    </members>
+</doc>

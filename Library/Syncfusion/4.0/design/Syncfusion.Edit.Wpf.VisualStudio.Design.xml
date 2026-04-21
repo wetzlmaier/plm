@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Edit.Wpf.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Edit.Wpf.VisualStudio.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Edit.Wpf.VisualStudio.Design.EditControlSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            EditControlSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Edit.Wpf.VisualStudio.Design.EditControlSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

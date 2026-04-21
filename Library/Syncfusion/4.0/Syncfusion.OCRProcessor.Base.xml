@@ -1,0 +1,294 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OCRProcessor.Base</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.OCRProcessor.HOCR">
+            <summary>
+            Represents the Base class for all the OCR results
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.HOCR.m_paginate">
+            <summary>
+            Indicates whether the document was paginated.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.HOCR.m_text">
+            <summary>
+            Internal variable used to store the OCR text.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.HOCR.m_rectangle">
+            <summary>
+            Internal variable used to store the region to process OCR
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.HOCR.m_pages">
+            <summary>
+            Internal variable used to store the text by pages.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.HOCR.m_lines">
+            <summary>
+            Internal variable used to store the text by lines.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.HOCR.m_words">
+            <summary>
+            Internal variable used to store the text by words.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.HOCR.Text">
+            <summary>
+            Gets or sets OCR Text.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.HOCR.Rectangle">
+            <summary>
+            Gets or sets the BBox of the text
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.HOCR.Pages">
+            <summary>
+            Gets or sets text in the page
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.HOCR.Words">
+            <summary>
+            Gets or sets words
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.HOCR.Lines">
+            <summary>
+            Gets or sets Lines
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.HOCR.Paginate">
+            <summary>
+            Gets or sets a value indicating whether this image is paginated or not
+            </summary>
+        </member>
+        <member name="T:Syncfusion.OCRProcessor.Languages">
+            <summary>
+            OCR Supported Languages
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.Languages.English">
+            <summary>
+            English
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.Languages.French">
+            <summary>
+            French
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.Languages.Polish">
+            <summary>
+            Polish
+            </summary>
+        </member>
+        <member name="T:Syncfusion.OCRProcessor.Line">
+            <summary>
+            Represents one line of text in a paragraph.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.OCRProcessor.OCRProcessor">
+            <summary>
+            Represents a logic to process OCR for the Loaded Pdf document.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRProcessor.m_hashValues">
+            <summary>
+            Internal variable used to store the hashed image results.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRProcessor.m_ptr">
+            <summary>
+            Unmanaged handle used by the tesseract functions
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRProcessor.s_OCRLock">
+            <summary>
+            Helps to lock s_OCRLock to avoid race conditions.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRProcessor.m_settings">
+            <summary>
+            OCR settings to the document
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+            /// <param name="tesseractPath">Tesseract binary path.</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.#ctor">
+            <summary>
+            Initializes a new instance of the class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.Finalize">
+            <summary>
+            Releases unmanaged resources and performs other cleanup operations before the OCRProcessor is reclaimed by garbage collection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.Dispose">
+            <summary>
+            Releases unmanaged and - optionally - managed resources
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.PerformOCR(System.Drawing.Bitmap,System.String)">
+            <summary>
+            Perform OCR process for the Image
+            </summary>
+            <param name="img">Source image to process OCR.</param>
+            <param name="dataPath">Tesseract data path</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.PerformOCR(Syncfusion.Pdf.Parsing.PdfLoadedDocument,System.Int32,System.Int32,System.String)">
+            <summary>
+            Perform OCR process for the PdfLoadedDocument
+            </summary>
+            <param name="lDoc">PdfLoadedDocument</param>
+            <param name="startIndex">The number that is use as a start point for the OCR process.</param>
+            <param name="endIndex">The number that is use as a end point for the OCR process.</param>
+            <param name="dataPath">Tesseract data path</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.PerformOCR(Syncfusion.Pdf.Parsing.PdfLoadedDocument,System.String)">
+            <summary>
+            Perform OCR process for the PdfLoadedDocument
+            </summary>
+            <param name="lDoc">PdfLoadedDocument</param>
+            <param name="dataPath">Tesseract data path</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.Initialize(System.String,System.String)">
+            <summary>
+            Initialize the Tesseract engine
+            </summary>
+            <param name="path">Tesseract data path</param>
+            <param name="language">OCR language</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.SetImageRegion(System.Drawing.Bitmap,Syncfusion.Pdf.Exporting.PdfImageInfo,Syncfusion.Pdf.PdfPageBase,System.Int32)">
+            <summary>
+            Set the OCR region for the image
+            </summary>
+            <param name="image">image to OCR</param>
+            <param name="imageInfo">Image information</param>
+            <param name="page">Loaded page of the PDF document</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.SetGraphicsPath(Syncfusion.Pdf.Exporting.PdfImageInfo,System.Drawing.Drawing2D.GraphicsPath,System.Drawing.RectangleF,System.Drawing.Bitmap,Syncfusion.Pdf.PdfPageBase)">
+            <summary>
+            Set the graphics path to the image
+            </summary>
+            <param name="info">Image information</param>
+            <param name="imagePath">Graphics path for the whole image</param>
+            <param name="visibleRegion">Visible rectagle of the images</param>
+            <param name="image">image to set the regions</param>
+            <param name="page">Loaded page of the PDF document</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.CompareImage(System.Drawing.Image)">
+            <summary>
+            Compare the images
+            </summary>
+            <param name="img">image to OCR</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.GetImageHash(System.Drawing.Image)">
+            <summary>
+            Get the hash value of the image
+            </summary>
+            <param name="img">image to OCR</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.GetHOCR(System.String)">
+            <summary>
+            Get the HOCR paragraph, lines and words from the Image
+            </summary>
+            <param name="imagePath">image to OCR</param>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.OCRProcessor.ParseHTML(Syncfusion.OCRProcessor.HOCR,System.String)">
+            <summary>
+            Parse the HTML content
+            </summary>
+            <param name="ocr">HOCR values</param>
+            <param name="hOcrText">html content</param>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.OCRProcessor.Settings">
+            <summary>
+            Gets or sets OCR settings to the document
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OCRProcessor.Native.KernelApi.SetDllDirectory(System.String)">
+            <summary>
+            Adds a directory to the search path used to locate DLLs for the application.
+            </summary>
+            <param name="lpPathName">The directory to be added to the search path. If this parameter is an empty string (""), the call removes the current directory from the default DLL search order. If this parameter is NULL, the function restores the default search order.</param>
+            <returns>If the function succeeds, the return value is nonzero.</returns>
+        </member>
+        <member name="T:Syncfusion.OCRProcessor.PageRegion">
+            <summary>
+            A class containing the information about the pages.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.PageRegion.m_pageIndex">
+            <summary>
+            Internal variable used to store the page index.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.PageRegion.m_regions">
+            <summary>
+            Internal variable used to store the page regions.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.PageRegion.PageIndex">
+            <summary>
+            Gets or sets page index of the PDF document
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.PageRegion.PageRegions">
+            <summary>
+            Gets or sets region of the PDF document to process OCR
+            </summary>
+        </member>
+        <member name="T:Syncfusion.OCRProcessor.OCRSettings">
+            <summary>
+            A class containing the settings of the OCR process.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRSettings.m_paginate">
+            <summary>
+            Indicates if the paginate were set.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRSettings.m_language">
+            <summary>
+            Holds the language of the OCR process.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OCRProcessor.OCRSettings.m_pageRegion">
+            <summary>
+            Internal variable used to store the page regions.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.OCRSettings.Language">
+            <summary>
+            Gets or sets OCR language
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.OCRSettings.Regions">
+            <summary>
+            Gets or sets the regions to process OCR
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OCRProcessor.OCRSettings.Paginate">
+            <summary>
+            Gets or sets the pagination of the images
+            </summary>
+        </member>
+        <member name="T:Syncfusion.OCRProcessor.Word">
+            <summary>
+            Represents one word of text in a line.
+            </summary>
+        </member>
+    </members>
+</doc>

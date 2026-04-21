@@ -1,0 +1,491 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.ReportWriter.Base</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.ReportWriter.WriterBase.LoadReport(System.IO.Stream)">
+            <summary>
+            Loads the report
+            </summary>
+            <param name="fileStream">The stream which contains the rdl contents</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.WriterBase.GetDataSetNames">
+            <summary>
+            Returns the data set names
+            </summary>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.WriterBase.GetParameters">
+            <summary>
+            Get the parameters
+            </summary>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.WriterBase.SetParameters(System.Collections.Generic.IEnumerable{Syncfusion.Windows.Reports.ReportParameter})">
+            <summary>
+            Set the parameter for the report
+            </summary>
+            <param name="reportParameters"></param>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.ReportWriter.WriterBase.ReportPath">
+            <summary>
+            Gets or sets the report path (file name of the report with its full path).
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.ReportWriter.WriterBase.ReportProcessingMode" -->
+        <member name="P:Syncfusion.ReportWriter.WriterBase.ReportServerUrl">
+            <summary>
+            Gets or sets the report server URL.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.ReportWriter.WriterBase.DataSources">
+            <summary>
+            Gets or sets the data sources.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.ReportWriter.WriterBase.ReportServerCredential">
+            <summary>
+            Gets or sets the report server credential.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.ReportWriter.WriterBase.ReportDefinition">
+            <summary>
+            Gets or sets the report definition.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.ReportWriter.WriterBase.ReportModel">
+            <summary>
+            Gets or sets the report model.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlFilename">The filename of the report with its full path</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.#ctor(System.IO.Stream)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlStream"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.#ctor(System.String,Syncfusion.Windows.Reports.ReportDataSourceCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlFilename">The filename of the report with its full path</param>
+            <param name="reportDataSource"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.#ctor(System.IO.Stream,Syncfusion.Windows.Reports.ReportDataSourceCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlStream"></param>
+            <param name="reportDataSources"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.Save(System.String)">
+            <summary>
+            Exports the report as a PDF document
+            </summary>
+            <param name="PdfFilename">The name of the Pdf file to be saved</param>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.Save(System.IO.Stream)">
+            <summary>
+            Exports the report as a Excel document
+            </summary>
+            <param name="PdfStream">The stream where the Excel document to be saved</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.ConvertToExcel(Syncfusion.Windows.Reports.Controls.Internal.ReportModelContentCollection{Syncfusion.Windows.Reports.Controls.Data.IReportModeler},Syncfusion.Windows.Reports.Controls.Data.ReportModel)">
+            <summary>
+            Converts the PageModelFactory into its Excel document
+            </summary>
+            <param name="contentCollection">The pageModelFactory of the report</param>
+            <returns>Returns its equivalent PDF document</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.PixelToPoint(System.Double)">
+            <summary>
+            Converts the pixel value to point value
+            </summary>
+            <param name="paramValue">Pixel value in double</param>
+            <returns>Returns the equivalent point value as float</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.PixelToPoint(System.Single)">
+            <summary>
+            Converts the pixel value to point value
+            </summary>
+            <param name="paramValue">Pixel value in float</param>
+            <returns>Returns the equivalent point value</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.ProcessRectangleModel(Syncfusion.ReportWriter.ExcelReportItemCellValue)">
+            <summary>
+            Process the rectangle report model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.ProcessLineModel(Syncfusion.ReportWriter.ExcelReportItemCellValue)">
+            <summary>
+            Process the line model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.ProcessImageModel(Syncfusion.ReportWriter.ExcelReportItemCellValue)">
+            <summary>
+            Process the image model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.ProcessGaugeModel(Syncfusion.ReportWriter.ExcelReportItemCellValue)">
+            <summary>
+            Process the Gauge model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ExcelWriter.ProcessChartModel(Syncfusion.ReportWriter.ExcelReportItemCellValue)">
+            <summary>
+            Process the Chart model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlFilename">The filename of the report with its full path</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.#ctor(System.IO.Stream)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlStream"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.#ctor(System.String,Syncfusion.Windows.Reports.ReportDataSourceCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlFilename">The filename of the report with its full path</param>
+            <param name="reportDataSource"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.#ctor(System.IO.Stream,Syncfusion.Windows.Reports.ReportDataSourceCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlStream"></param>
+            <param name="reportDataSources"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.Save(System.String)">
+            <summary>
+            Exports the report as a PDF document
+            </summary>
+            <param name="PdfFilename">The name of the Pdf file to be saved</param>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.Save(System.IO.Stream)">
+            <summary>
+            Exports the report as a PDF document
+            </summary>
+            <param name="PdfStream">The stream where the Pdf document to be saved</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ConvertToPDF(Syncfusion.Windows.Reports.Controls.Layout.PageModelFactory,Syncfusion.Windows.Reports.Controls.Data.ReportModel)">
+            <summary>
+            Converts the PageModelFactory into its PDF document
+            </summary>
+            <param name="pageModelFactory">The pageModelFactory of the report</param>
+            <returns>Returns its equivalent PDF document</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.AddFooter(Syncfusion.Windows.Reports.Controls.Layout.PageModelFactory,Syncfusion.Windows.Reports.Controls.Data.ReportModel)">
+            <summary>
+            Process the footer element
+            </summary>
+            <param name="pageModelFactory">The PageModelFactory</param>
+            <param name="report">The ReportModel</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.AddHeader(Syncfusion.Windows.Reports.Controls.Layout.PageModelFactory,Syncfusion.Windows.Reports.Controls.Data.ReportModel)">
+            <summary>
+            Process the header element
+            </summary>
+            <param name="pageModelFactory">The PageModelFactory</param>
+            <param name="report">The ReportModel</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ResizeImage(System.Drawing.Image,System.Single,System.Single)">
+            <summary>
+            Resize the image to the specified width and height.
+            </summary>
+            <param name="image">The image</param>
+            <param name="newWidth">The new width</param>
+            <param name="newHeight">The new height</param>
+            <returns>Returns the resized image</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.PixelToPoint(System.Double)">
+            <summary>
+            Converts the pixel value to point value
+            </summary>
+            <param name="paramValue">Pixel value in double</param>
+            <returns>Returns the equivalent point value as float</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.PixelToPoint(System.Single)">
+            <summary>
+            Converts the pixel value to point value
+            </summary>
+            <param name="paramValue">Pixel value in float</param>
+            <returns>Returns the equivalent point value</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessReportModel(Syncfusion.Windows.Reports.Controls.Data.IReportModeler,System.Int32)">
+            <summary>
+            Process the report models
+            </summary>
+            <param name="reportModel">The ReportModeler</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ApplyPdfGridCellStyle(Syncfusion.Pdf.Grid.PdfGridCell,Syncfusion.Windows.Reports.Controls.Internal.TablixCellInfo)">
+            <summary>
+            
+            </summary>
+            <param name="cell"></param>
+            <param name="cellInfo"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.GetVerticalAlignment(System.Windows.VerticalAlignment)">
+            <summary>
+            
+            </summary>
+            <param name="verticalAlignment"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.GetAlignment(System.Windows.HorizontalAlignment)">
+            <summary>
+            Get the equivalent PdfTextAlignement
+            </summary>
+            <param name="alignment"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessRectangleModel(Syncfusion.Windows.Reports.Controls.Data.IReportModeler)">
+            <summary>
+            Process the rectangle report model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessLineModel(Syncfusion.Windows.Reports.Controls.Data.IReportModeler)">
+            <summary>
+            Process the line model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessImageModel(Syncfusion.Windows.Reports.Controls.Data.IReportModeler)">
+            <summary>
+            Process the image model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessGaugeModel(Syncfusion.Windows.Reports.Controls.Data.IReportModeler)">
+            <summary>
+            Process the Gauge model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessChartModel(Syncfusion.Windows.Reports.Controls.Data.IReportModeler)">
+            <summary>
+            Process the Gauge model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ProcessTextBox(Syncfusion.Windows.Reports.Controls.Data.IReportModeler,Syncfusion.Pdf.Graphics.PdfGraphics)">
+            <summary>
+            Process the textbox model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+            <summary>
+            Process the textbox model
+            </summary>
+            <param name="reportModel"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.DrawRightAlignedTextRuns(Syncfusion.Windows.Reports.Controls.Data.TextboxModel,Syncfusion.Windows.Reports.Controls.Internal.TextParagraph,System.Drawing.RectangleF,System.Single,Syncfusion.Pdf.Graphics.PdfGraphics)">
+            <summary>
+            
+            </summary>
+            <param name="block"></param>
+            <param name="bounds"></param>
+            <param name="availWidth"></param>
+            <param name="startRunIndex"></param>
+            <param name="endRunIndex"></param>
+            <param name="wordsCount"></param>
+            <param name="graphics"></param>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.CompleteCurrentTextLine(System.String,Syncfusion.Pdf.Graphics.PdfTextLayoutResult,System.Drawing.RectangleF,Syncfusion.Pdf.Graphics.PdfFont,System.Double,Syncfusion.Windows.Reports.Controls.Internal.TextRun)">
+            <summary>
+            
+            </summary>
+            <param name="text"></param>
+            <param name="result"></param>
+            <param name="font"></param>
+            <param name="reportModel"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ReadWord(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="text"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.GetPdfFont(Syncfusion.Windows.Reports.Controls.Internal.TextRun)">
+            <summary>
+            Get the PdfFont
+            </summary>
+            <param name="run"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.GetFontStyle(Syncfusion.Windows.Reports.Controls.Internal.TextRun)">
+            <summary>
+            Gets the Font style for PdfFont
+            </summary>
+            <param name="run"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.GetAlignment(System.Windows.TextAlignment)">
+            <summary>
+            Gets the PDF alignment
+            </summary>
+            <param name="textAlignment"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.UpdateParentOffset">
+            <summary>
+            Update the parent bounds
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.ClearParentOffset">
+            <summary>
+            Clears the parent offset
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.PdfWriter.UpdatePageLayoutForPDF(Syncfusion.Windows.Reports.DOM.ReportDefinition,Syncfusion.Windows.Reports.Controls.Data.ReportModel)">
+            <summary>
+            
+            </summary>
+            <param name="Report"></param>
+            <param name="ReportModel"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlFilename">The filename of the report with its full path</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.#ctor(System.IO.Stream)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlStream"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.#ctor(System.String,Syncfusion.Windows.Reports.ReportDataSourceCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlFilename">The filename of the report with its full path</param>
+            <param name="reportDataSources"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.#ctor(System.IO.Stream,Syncfusion.Windows.Reports.ReportDataSourceCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.RdlIO.RdlIOExportEngine">RdlIOExportEngine</see> class. 
+            </summary>
+            <param name="rdlStream"></param>
+            <param name="reportDataSources"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.Save(System.String,Syncfusion.ReportWriter.WriterFormat)">
+            <summary>
+            Exports the report as a PDF document
+            </summary>
+            <param name="filename">The name of the Pdf file to be saved</param>
+            <param name="format">The writer format to be saved</param>
+        </member>
+        <member name="M:Syncfusion.ReportWriter.ReportWriter.Save(System.IO.Stream,Syncfusion.ReportWriter.WriterFormat)">
+            <summary>
+            Exports the report as a PDF document
+            </summary>
+            <param name="stream">The stream where the Pdf document to be saved</param>
+            <param name="format">The writer format to be saved</param>
+            <remarks></remarks>
+        </member>
+    </members>
+</doc>

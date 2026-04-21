@@ -1,0 +1,678 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapGauge.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge">
+            <summary>
+            OlapCircularGauge implementing CircularGauge, helps in applying the default template of 
+            the Circular Gauge. The various elements of the Gauge appropriately gets its value and
+            displayed inside gauge. This class is accessed through OlapGauge class. The overriden method 
+            in this class, helps in Binding the Circular Gauge and its elements with KPI and other usefull
+            information in Reports.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.ShowMarkersTooltipProperty">
+            <summary>
+            ShowMarkersTooltip Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.LabelTickForegroundProperty">
+            <summary>
+            LabelTickForeground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.ShowPointersTooltipProperty">
+            <summary>
+            ShowPointersTooltip Dependency Property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.#ctor(System.Int32)">
+            <summary>
+            Constructor called when OlapCircular Gauge is needed with given Maximum Gauge Scale value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.#ctor">
+            <summary>
+            Constructor called when OlapCircular Gauge is needed with default Maximum Gauge Scale value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.ShowFactorLabel(System.Int32)">
+            <summary>
+            Display of Factor Label is customized
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.AddStatusImage(System.String)">
+            <summary>
+            Adding the status image along with customizing its appearance
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.AddTrendImage(System.String)">
+            <summary>
+             Adding the trend image along with customizing its appearance
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.AddStatusIndicator">
+            <summary>
+            Adds the Gauge Images namely Status Indicators and Trend Indicators appropriately.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.FindNearestUpperLimit(System.Double,System.Int32)">
+            <summary>
+            Finds the nearest upper limit through appropriate factor conversion
+            </summary>>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.GetCalculatedValue(System.String)">
+            <summary>
+            The string s contains double value in form of string the factor by which the scales
+            should be rendered. Does calculations to get the required Factor value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.SetMaxScaleValue(System.Double,System.Double)">
+            <summary>
+            Sets the max scale value based on either the goal or the measure value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.OnApplyTemplate">
+            <summary>
+            Overrides the Applied Template through generic.xaml
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.DataBind">
+            <summary>
+            Databinding helps in binding the Values in KpiInfo to the OlapCircularGauge and its elements.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.KpiInfo">
+            <summary>
+            Gets or sets the KPI info which contains the information to render the OlapCircularGauge.
+            </summary>
+            <value>The KPI info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.MaxValue">
+            <summary>
+            Gets or sets MaxValue of the Gauge to which all the values should be converted
+            to.
+            </summary>
+            <remarks>
+            If you need to render the gauge to 2 digit values then set this property
+            MaxValue to 99.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.OlapDataManager">
+            <summary>
+            Gets or sets OlapDataManager which is used to display the Gauge Values.<see cref="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.OlapDataManager"/>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.ShowMarkersTooltip">
+            <summary>
+            Gets and Sets the decision in bool of either showing or hiding Markers tooltip. 
+            Defaultly is is made to show tooltip by setting it to true.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.ShowPointersTooltip">
+            <summary>
+            Gets and Sets the decision in bool of either showing or hiding Pointer tooltip. 
+            Defaultly is is made to show tooltip by setting it to true.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.PointerToolTipValue">
+            <summary>
+            Gets the pointer tool tip value.
+            </summary>
+            <value>The pointer tool tip value.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapCircularGauge.MarkerToolTipValue">
+            <summary>
+            Gets a Concatenated KPI values to display the Marker ToolTip
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ColumnsCountProperty">
+            <summary>
+            ColumnsCount Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.FrameTypeProperty">
+            <summary>
+            FrameType Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.RadiusProperty">
+            <summary>
+            Radius Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.RowsCountProperty">
+            <summary>
+            RowsCount Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ShowMarkersTooltipProperty">
+            <summary>
+            ShowMarkersTooltip Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.MajorTickForegroundProperty">
+            <summary>
+            MajorTickForeground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.PointerBackgroundProperty">
+            <summary>
+            PointerBackground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.MarkerBackgroundProperty">
+            <summary>
+            MarkerBackground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.BackgroundProperty">
+            <summary>
+            Background Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ScaleBackgroundProperty">
+            <summary>
+            ScaleBackground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.LabelTickForegroundProperty">
+            <summary>
+            LabelTickForeground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.MinorTickForegroundProperty">
+            <summary>
+            MinorTickForeground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.PointerCapBackgroundProperty">
+            <summary>
+            PointerCapBackground Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ShowPointersTooltipProperty">
+            <summary>
+            ShowPointersTooltip Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.SizeToContainerProperty">
+            <summary>
+            SizeToContainer Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.OlapDataManagerProperty">
+            <summary>
+            OlapDataManager Dependenc Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.VisualStyleProperty">
+             <summary>
+            VisualStyle Dependency Property
+             </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ServiceUriProperty">
+            <summary>
+            Service Uri Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.CurrentReportProperty">
+            <summary>
+            CurrentReport Dependency Property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Olap.Gauge.OlapGauge"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.OnVisualStylePropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [Visual Style changed]
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.DefaultGauge">
+            <summary>
+            Renders the default Gauge when OlapDataManager is not associated
+            </summary>
+            <returns>A default OlapGauge Control will be returned</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.GetDefaultColumnsCount">
+            <summary>
+            Gets the default columns count if Columns Count is not specified.
+            </summary>
+            <returns>The Columns Count</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.GetDefaultRowsCount">
+            <summary>
+            Gets the default rows count when RowsCount is not specified.
+            </summary>
+            <returns>The Rows Count</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ShowEmptyKpi">
+            <summary>
+            Shows the Information if Kpi elements are empty.
+            </summary>
+            <returns>Returns a grid with Alert Message</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.AddGridLayout">
+            <summary>
+            Adds the control in a user controled Layout and places it as the content of ScrollViewer
+            and then to the main content
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.AddOlapGaugeControltoGrid(System.Int32@,System.Int32,System.Int32)">
+            <summary>
+            Populates the OlapCircularGauge and their Header Text into the Grid Cells
+            </summary>
+            <returns>Returns a grid with OlapGauge Controls</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.AddGridCell">
+            <summary>
+            Creates a new grid cell with default formatting
+            </summary>
+            <returns>Returns a grid with default Formatting</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.Refresh">
+            <summary>
+            Binds the OlapGauge with the information available in KpiInfoCollection
+            </summary>
+            <returns>The OlapGauge's embedded with Information on Above</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.PointerBackground">
+            <summary>
+            Gets or sets the Pointer Background Brush.
+            </summary>
+            <value>Pointer Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.MarkerBackground">
+            <summary>
+            Gets or sets the Marker Background Brush.
+            </summary>
+            <value>Marker Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.Background">
+            <summary>
+            Gets or sets the Background Brush.
+            </summary>
+            <value>Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.PointerCapBackground">
+            <summary>
+            Gets or sets the PointerCap Background Brush.
+            </summary>
+            <value>PointerCap Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ScaleBackground">
+            <summary>
+            Gets or sets the Scale Background Brush.
+            </summary>
+            <value>Scale Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.LabelTickForeground">
+            <summary>
+            Gets or sets the LabelTick Background Brush.
+            </summary>
+            <value>LabelTick Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.MinorTickForeground">
+            <summary>
+            Gets or sets the MinorTick Background Brush.
+            </summary>
+            <value>MinorTick Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.MajorTickForeground">
+            <summary>
+            Gets or sets the MajorTick Background Brush.
+            </summary>
+            <value>MajorTick Background Brush</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ColumnsCount">
+            <summary>
+            Gets or sets the columns count.
+            </summary>
+            <value>The columns count.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.FrameType">
+            <summary>
+            Gets or sets the type of the frame.
+            </summary>
+            <value>The type of the frame.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.OlapDataManager">
+            <summary>
+            Gets or sets the DataManager to associate to the control.
+            </summary>
+            <value>The Olap Data Manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.DefaultReport">
+            <summary>
+            Gets or Sets the Temporary Report for the OlapGrid
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.DataProvider">
+            <summary>
+            Gets or Sets the DataProvider
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ServiceUri">
+            <summary>
+            Gets or Sets the Service Path for the OlapClient
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.VisualStyle">
+            <summary>
+            Gets or Sets the VisualStyle of the OlapClient
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.CurrentReport">
+            <summary>
+            Gets or Sets the CurrentReport for the OlapDataManager
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.Radius">
+            <summary>
+            Gets or sets the radius.
+            </summary>
+            <value>The radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.RowsCount">
+            <summary>
+            Gets or sets the rows count.
+            </summary>
+            <value>The rows count.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ShowMarkersTooltip">
+            <summary>
+            Gets or sets a value indicating whether [show markers tooltip].
+            </summary>
+            <value><c>true</c> if [show markers tooltip]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.ShowPointersTooltip">
+            <summary>
+            Gets or sets a value indicating whether [show pointers tooltip].
+            </summary>
+            <value><c>true</c> if [show pointers tooltip]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.SizeToContainer">
+            <summary>
+            Gets or sets a value indicating whether [size to container].
+            </summary>
+            <value><c>true</c> if [size to container]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.KpiInfoCollection">
+            <summary>
+            Gets the Kpi Info Collection which holds the Information to render the Gauge.
+            </summary>
+            <value>The Collection which holds the Information</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.IsProcessing">
+            <summary>
+            Gets or sets a value indicating whether gauge controls is processing.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is processing; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.GaugeProgressBar">
+            <summary>
+            Progress bar popup
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.GaugeProgressBarPopup">
+            <summary>
+            Gauge processing progress bar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.OlapGauge.InternalScrollViewer">
+            <summary>
+            Scroll bar used to render the ScrollBars
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.Gauge.Resources.ResourceWrapper">
+            <summary>
+            ResourceWrapper is used to apply the static resource to Silverlight-Components
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.ResourceWrapper.LoadingText">
+            <summary>
+            Gets or Sets the LoadingText for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.ResourceWrapper.ToolTipValue">
+            <summary>
+            Gets or Sets the ToolTipValue for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.ResourceWrapper.ToolTipGoal">
+            <summary>
+            Gets or Sets ToolTipGoal for localization use.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.#ctor">
+            <summary>
+            Intialize the type SR
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetLocalizedResourceManager(System.Reflection.Assembly)">
+            <summary>
+            Returns the local ResourceManager according to the input assembly
+            </summary>
+            <param name="controlAssembly">Assembly</param>
+            <returns>ResourceManager</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.ReleaseResources">
+            <summary>
+            Free up all the resource related instances.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetLoader">
+            <summary>
+            Returns the instances of own.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetString(System.Globalization.CultureInfo,System.String,System.Object[])">
+            <summary>
+            Returns the localized string to the corresponding culture and name.
+            </summary>
+            <param name="culture">CultureInfo</param>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetString(System.String)">
+            <summary>
+            Returns the localized string according to the name.
+            </summary>
+            <param name="name">string</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetString(System.String,System.Object[])">
+            <summary>
+            Returns the localized string according the name
+            </summary>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetString(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized string
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized String</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetObject(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetObject(System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetBoolean(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetBoolean(System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetByte(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetByte(System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetChar(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetChar(System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetDouble(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetDouble(System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetFloat(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetFloat(System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetInt(System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetInt(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetLong(System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetLong(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetShort(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Olap.Gauge.Resources.SR.GetShort(System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Olap.Gauge.Resources.Syncfusion_OlapGauge_Silverlight">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.Syncfusion_OlapGauge_Silverlight.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.Syncfusion_OlapGauge_Silverlight.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.Syncfusion_OlapGauge_Silverlight.OlapGauge_LoadingIndicator_Text">
+            <summary>
+              Looks up a localized string similar to Loading.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.Syncfusion_OlapGauge_Silverlight.OlapGauge_ToolTip_Goal">
+            <summary>
+              Looks up a localized string similar to Goal.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Olap.Gauge.Resources.Syncfusion_OlapGauge_Silverlight.OlapGauge_ToolTip_Value">
+            <summary>
+              Looks up a localized string similar to Value.
+            </summary>
+        </member>
+    </members>
+</doc>

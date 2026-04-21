@@ -1,0 +1,542 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapShared.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Shared.Olap.DisplayMode">
+            <summary>
+            Represents the display mode.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Shared.Olap.DisplayMode.Both">
+            <summary>
+            Both Categorical(or Column) and Series(or Row).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Shared.Olap.DisplayMode.CategorialOnly">
+            <summary>
+            Only Categorical(or Column).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Shared.Olap.DisplayMode.SeriesOnly">
+            <summary>
+            Only Series(or Row).
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView">
+            <summary>
+            OlapPagedCollectionView represents the Page view for OLAP Pager
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView"/> class.
+            </summary>
+            <param name="totalItemCount">The total item count.</param>
+            <param name="pageIndex">Index of the page.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.SetTotalItemCount(System.Int32)">
+            <summary>
+            Sets the total item count.
+            </summary>
+            <param name="totalItemCount">The total item count.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.SetPageIndex(System.Int32)">
+            <summary>
+            Sets the index of the page.
+            </summary>
+            <param name="pageIndex">Index of the page.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.GetEnumerator">
+            <summary>
+            Returns an enumerator that iterates through a collection.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerator"/> object that can be used to iterate through the collection.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.RaisePageChangingEvent(System.Int32)">
+            <summary>
+            Raises the page changing event.
+            </summary>
+            <param name="newPageIndex">New index of the page.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.RaisePageChangedEvent">
+            <summary>
+            Raises the page changed event.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPagedCollectionView.PageCount">
+            <summary>
+            Gets the number of pages we currently have
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Shared.Olap.OlapPager">
+            <summary>
+            OLAP Pager control for paging operations with Data Manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Shared.Olap.OlapPager"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Shared.Olap.OlapPager.DisplayModeProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Shared.Olap.OlapPager.OlapDataManagerProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.OnDisplayModeChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [display mode changed].
+            </summary>
+            <param name="d">The dependency object.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.OnOlapDataManagerChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [OLAP data manager changed].
+            </summary>
+            <param name="d">The dependency object.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes (such as a rebuilding layout pass) call <see cref="M:System.Windows.Controls.Control.ApplyTemplate"/>. In simplest terms, this means the method is called just before a UI element displays in an application. For more information, see Remarks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.OlapPager_Loaded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Loaded event of the OlapPager control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.OlapDataManagerChanged">
+            <summary>
+            Called when data manager changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.OlapDataManager_CellSetChanged(System.Object,Syncfusion.OlapSilverlight.Manager.CellSetChangedEventArgs)">
+            <summary>
+            Handles the CellSetChanged event of the OlapDataManager control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.OlapSilverlight.Manager.CellSetChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.seriesPagedSource_PageChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles the PageChanged event of the seriesPagedSource control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.categoriesPagedSource_PageChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles the PageChanged event of the categoriesPagedSource control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.UpdatePageSizesFromCurrentReport">
+            <summary>
+            Updates the page sizes from current report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.ResetPager">
+            <summary>
+            Resets the pager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.OlapPager.SetDisplayMode(Syncfusion.Silverlight.Shared.Olap.DisplayMode)">
+            <summary>
+            Sets the display mode.
+            </summary>
+            <param name="dispMode">The display mode.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.CategoricalPager">
+            <summary>
+            Gets or sets the categorical pager.
+            </summary>
+            <value>The categorical pager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.SeriesPager">
+            <summary>
+            Gets or sets the series pager.
+            </summary>
+            <value>The series pager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.CategoricalPagerText">
+            <summary>
+            Gets or sets the categorical pager text.
+            </summary>
+            <value>The categorical pager text.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.SeriesPagerText">
+            <summary>
+            Gets or sets the series pager text.
+            </summary>
+            <value>The series pager text.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.VisualStyle">
+            <summary>
+            Gets or sets the visual style.
+            </summary>
+            <value>The visual style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.DisplayMode">
+            <summary>
+            Gets or sets the display mode.
+            </summary>
+            <value>The display mode.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.OlapDataManager">
+            <summary>
+            Gets or sets the OLAP data manager.
+            </summary>
+            <value>The OLAP data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.SeriesPageSize">
+            <summary>
+            Gets or sets the size of the series page.
+            </summary>
+            <value>The size of the series page.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.CategoricalPageSize">
+            <summary>
+            Gets or sets the size of the categorical page.
+            </summary>
+            <value>The size of the categorical page.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.SeriesCurrentPage">
+            <summary>
+            Gets or sets the series current page.
+            </summary>
+            <value>The series current page.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Shared.Olap.OlapPager.CategoricalCurrentPage">
+            <summary>
+            Gets or sets the categorical current page.
+            </summary>
+            <value>The categorical current page.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Shared.Olap.PageSetupWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper">
+            <summary>
+            ResourceWrapper is used to apply the static resource to Silverlight-Components
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.ColumnPager">
+            <summary>
+            Gets or Set the ColumnPager for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.RowPager">
+            <summary>
+            Gets or Set the RowPager for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.ColumnPageSettings">
+            <summary>
+            Gets or Set the ColumnPageSettings for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.RowPageSettings">
+            <summary>
+            Gets or Set the RowPageSettings for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.PageSize">
+            <summary>
+            Gets or Set the PageSize for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.CurrentPage">
+            <summary>
+            Gets or Set the CurrentPage for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.Button_OK">
+            <summary>
+            Gets or Set the Button_OK for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.Button_Cancel">
+            <summary>
+            Gets or Set the Button_Cancel for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.ResourceWrapper.PageSettings">
+            <summary>
+            Gets or Set the PageSettings for localization use.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.#ctor">
+            <summary>
+            Intialize the type SR
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetLocalizedResourceManager(System.Reflection.Assembly)">
+            <summary>
+            Returns the local ResourceManager according to the input assembly
+            </summary>
+            <param name="controlAssembly">Assembly</param>
+            <returns>ResourceManager</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.ReleaseResources">
+            <summary>
+            Free up all the resource related instances.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetLoader">
+            <summary>
+            Returns the instances of own.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetString(System.Globalization.CultureInfo,System.String,System.Object[])">
+            <summary>
+            Returns the localized string to the corresponding culture and name.
+            </summary>
+            <param name="culture">CultureInfo</param>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetString(System.String)">
+            <summary>
+            Returns the localized string according to the name.
+            </summary>
+            <param name="name">string</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetString(System.String,System.Object[])">
+            <summary>
+            Returns the localized string according the name
+            </summary>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetString(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized string
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized String</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetObject(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetObject(System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetBoolean(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetBoolean(System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetByte(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetByte(System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetChar(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetChar(System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetDouble(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetDouble(System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetFloat(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetFloat(System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetInt(System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetInt(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetLong(System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetLong(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetShort(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="M:Syncfusion.OlapShared.Silverlight.Resources.SR.GetShort(System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="T:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_Button_Cancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_Button_OK">
+            <summary>
+              Looks up a localized string similar to OK.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_ColumnPager">
+            <summary>
+              Looks up a localized string similar to Column Pager:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_ColumnPageSettings">
+            <summary>
+              Looks up a localized string similar to Column Page Settings:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_CurrentPage">
+            <summary>
+              Looks up a localized string similar to Current Page.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_PageSettings">
+            <summary>
+              Looks up a localized string similar to Page Settings.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_PageSize">
+            <summary>
+              Looks up a localized string similar to Page Size.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_RowPager">
+            <summary>
+              Looks up a localized string similar to Row Pager:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.OlapShared.Silverlight.Resources.Syncfusion_OlapShared_Silverlight.OlapPager_RowPageSettings">
+            <summary>
+              Looks up a localized string similar to Row Page Settings:.
+            </summary>
+        </member>
+    </members>
+</doc>

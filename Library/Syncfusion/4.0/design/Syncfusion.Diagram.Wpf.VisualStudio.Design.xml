@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Diagram.Wpf.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Diagram.WPF.VisualStudio.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.VisualStudio.Design.VerticalRulerSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            VerticalRulerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.VisualStudio.Design.VerticalRulerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.VisualStudio.Design.DiagramControlSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            DiagramControlSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.VisualStudio.Design.DiagramControlSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.VisualStudio.Design.DiagramPageSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            DiagramPageSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.VisualStudio.Design.DiagramPageSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.VisualStudio.Design.DiagramViewSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            DiagramViewSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.VisualStudio.Design.DiagramViewSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.VisualStudio.Design.HorizontalRulerSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            HorizontalRulerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.VisualStudio.Design.HorizontalRulerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

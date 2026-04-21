@@ -1,0 +1,1615 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapGrid.Web</name>
+    </assembly>
+    <members>
+        <member name="T:CellInfoEventArgs">
+            <summary>
+            CellInfoEventArgs is passed along the QueryCellInfo event.
+            </summary>
+        </member>
+        <member name="P:CellInfoEventArgs.CellDescriptor">
+            <summary>
+            Gets the CellDescriptor.
+            </summary>
+            <value>
+            The cell descriptor.
+            </value>
+        </member>
+        <member name="P:CellInfoEventArgs.Cell">
+            <summary>
+            Gets the cell.
+            </summary>
+            <value>
+            The cell.
+            </value>
+        </member>
+        <member name="T:ExcelExportCellInfoEventArgs">
+            <summary>
+            ExcelExportCellInfoEventArgs is passed along the QueryExcelExportCellInfo event.
+            </summary>
+        </member>
+        <member name="T:WordExportCellInfoEventArgs">
+            <summary>
+            WordExportCellInfoEventArgs is passed along the QueryWordExportCellInfo event.
+            </summary>
+        </member>
+        <member name="P:WordExportCellInfoEventArgs.Cell">
+            <summary>
+            Gets the Word document's Table cell.
+            </summary>
+        </member>
+        <member name="P:WordExportCellInfoEventArgs.Table">
+            <summary>
+            Gets the Word table.
+            </summary>
+        </member>
+        <member name="P:WordExportCellInfoEventArgs.Document">
+            <summary>
+            Gets the Word document.
+            </summary>
+        </member>
+        <member name="P:WordExportCellInfoEventArgs.CellDescriptor">
+            <summary>
+            Gets the CellDescriptor.
+            </summary>
+        </member>
+        <member name="T:PdfExportCellInfoEventArgs">
+            <summary>
+            PdfExportCellInfoEventArgs is passed along the QueryPdfExportCellInfo event.
+            </summary>
+        </member>
+        <member name="P:PdfExportCellInfoEventArgs.Cell">
+            <summary>
+            Gets the Pdf grid cell.
+            </summary>
+        </member>
+        <member name="P:PdfExportCellInfoEventArgs.Row">
+            <summary>
+            Gets the Pdf grid row.
+            </summary>
+        </member>
+        <member name="P:PdfExportCellInfoEventArgs.Grid">
+            <summary>
+            Gets the Pdf grid.
+            </summary>
+        </member>
+        <member name="P:PdfExportCellInfoEventArgs.Document">
+            <summary>
+            Gets the Pdf document.
+            </summary>
+        </member>
+        <member name="P:PdfExportCellInfoEventArgs.CellDescriptor">
+            <summary>
+            Gets the CellDescriptor.
+            </summary>
+        </member>
+        <member name="T:RowBoundEventArgs">
+            <summary>
+            RowBoundEventArgs is passed along the RowBound event.
+            </summary>
+        </member>
+        <member name="M:RowBoundEventArgs.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid,Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable,System.Int32,Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow)">
+            <summary>
+            Initializes a new instance of the <see cref="T:RowBoundEventArgs"/> class.
+            </summary>
+            <param name="grid">The grid.</param>
+            <param name="gridTable">The grid table.</param>
+            <param name="rowIndex">Index of the row.</param>
+            <param name="row">The row.</param>
+        </member>
+        <member name="M:RowBoundEventArgs.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid,Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable,System.Int32,Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow,System.Web.UI.WebControls.TableRow)">
+            <summary>
+            Initializes a new instance of the <see cref="T:RowBoundEventArgs"/> class.
+            </summary>
+            <param name="grid">The grid.</param>
+            <param name="gridTable">The grid table.</param>
+            <param name="rowIndex">Index of the row.</param>
+            <param name="row">The row.</param>
+            <param name="frozenRow">The frozen row.</param>
+        </member>
+        <member name="M:RowBoundEventArgs.Hide">
+            <summary>
+            Hides the Current row only if it is a Summary Row.
+            </summary>
+        </member>
+        <member name="M:RowBoundEventArgs.GetMember">
+            <summary>
+            Gets the member of current SummaryElement.
+            </summary>
+            <returns>Returns related member of current SummaryElement</returns>
+        </member>
+        <member name="M:RowBoundEventArgs.GetMember(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Gets the member.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <returns>Returns related member of the cellDescriptor</returns>
+        </member>
+        <member name="P:RowBoundEventArgs.PivotRowIndex">
+            <summary>
+            Gets the index of the each row.
+            </summary>
+            <value>The index of the row.</value>
+        </member>
+        <member name="P:RowBoundEventArgs.GridRow">
+            <summary>
+            Gets the grid row.
+            </summary>
+        </member>
+        <member name="P:RowBoundEventArgs.IsSummaryRow">
+            <summary>
+            Gets a value indicating whether this instance is summary row.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is summary row; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:RowBoundEventArgs.PivotEngine">
+            <summary>
+            Gets the PivotEngine.
+            </summary>
+        </member>
+        <member name="P:RowBoundEventArgs.FrozenRow">
+            <summary>
+            Gets the frozen header row when "FreezeColumnHeaders" and "FreezeRowHeaders" are set to true.
+            </summary>
+            <value>The frozen row.</value>
+        </member>
+        <member name="P:RowBoundEventArgs.SummaryElements">
+            <summary>
+            Gets the summary elements.
+            </summary>
+        </member>
+        <member name="T:ColumnInfoEventArgs">
+            <summary>
+            ColumnInfoEventArgs is passed along the QueryColumnInfo event.
+            </summary>
+        </member>
+        <member name="M:ColumnInfoEventArgs.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid)">
+            <summary>
+            Initializes a new instance of the <see cref="T:ColumnInfoEventArgs"/> class.
+            </summary>
+            <param name="grid">The grid.</param>
+        </member>
+        <member name="M:ColumnInfoEventArgs.Hide">
+            <summary>
+            Hides this instance.
+            </summary>
+        </member>
+        <member name="M:ColumnInfoEventArgs.GetMember">
+            <summary>
+            Gets the member of current SummaryElement.
+            </summary>
+            <returns>Returns related member of current SummaryElement</returns>
+        </member>
+        <member name="M:ColumnInfoEventArgs.GetMember(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Gets the member.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <returns>Returns related member of the cellDescriptor</returns>
+        </member>
+        <member name="P:ColumnInfoEventArgs.ColumnDescriptor">
+            <summary>
+            Gets the column descriptor.
+            </summary>
+        </member>
+        <member name="P:ColumnInfoEventArgs.IsSummaryColumn">
+            <summary>
+            Gets a value indicating whether this instance is summary column.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is summary column; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:ColumnInfoEventArgs.SummaryElements">
+            <summary>
+            Gets the summary elements.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid">
+            <summary>
+            This class is used to reflect Olap data in tables.
+            PivotGridControl can be used to render existing datasource with OLAP structure, that will
+            enable grouping/expand features, also it can be used to render standard datasource lists.
+            </summary>
+            <remarks>
+            Uses AJAX. ScriptManager is required on the web-page for this control to function correctly.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.ISkinFormat.SkinName">
+            <summary>
+            Gets or sets a value indicating whether the name of the skin.
+            </summary>
+            <value>The name of the skin.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.ISkinFormat.IsDefaultSkin">
+            <summary>
+            Gets a value indicating whether no skin is specified, implement a default skin for the control
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.#ctor">
+            <overload>
+            Initializes a new <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid"/>.
+            </overload>
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid"/> and creates a new
+            empty engine object.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.AddWaitingPopup">
+            <summary>
+            Adds waiting popup control to child controls collection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ApplyCss(Syncfusion.Olap.Engine.PivotCellDescriptor,System.Web.UI.WebControls.TableRow,System.Web.UI.WebControls.TableCell)">
+            <summary>
+            Sets css class to web elements (table children).
+            </summary>
+            <param name="cellWrapper">Cell descriptor.</param>
+            <param name="tRow">Web row element instance.</param>
+            <param name="tCell">Web cell instance.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.GetCellLocationByName(Syncfusion.Olap.Engine.PivotEngine,Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Gets the name of the cell location by Name.
+            </summary>
+            <param name="engine">The Engine.</param>
+            <param name="pCell">The Pivot cell.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any
+            child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ContextMenuPopulation(Syncfusion.Olap.Reports.Item,Syncfusion.Web.UI.WebControls.Tools.Menu)">
+            <summary>
+            Context menu population.
+            </summary>
+            <param name="items">The items.</param>
+            <param name="m_contextMenu">The m_context menu.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RefreshOnContextMenuItemSelection(System.String,Syncfusion.Olap.Reports.Items)">
+            <summary>
+            Refresh control on context menu item selection.
+            </summary>
+            <param name="_headerText">The _header text.</param>
+            <param name="items">The items.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.DataBind">
+            <summary>
+            Binds a data source to the invoked server control and all its child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnsureHyperLinks">
+            <summary>
+            Ensures the hyperlinks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ExportToExcel">
+            <summary>
+            Export to Excel is one of the most essential functionality required in OLAP Grid Web control. Users can download the data from the OLAP Grid into an Excel spreadsheet for offline verification and computation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ExportToPDF">
+            <summary>
+            Exports OLAP Grid to PDF document
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ExportToWord">
+            <summary>
+            Exports OlapGrid to MS Word.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.GetSkinFilename(System.String)">
+            <summary>
+            Gets the skin filename.
+            </summary>
+            <param name="skinName">Name of the skin.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.GetValue``1(System.String)">
+            <summary>
+            Gets the value from the viewstate.
+            </summary>
+            <typeparam name="T">Type of the returned object.</typeparam>
+            <param name="key">The viewstate key.</param>
+            <returns>Typed value.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.System#Web#UI#IScriptControl#GetScriptDescriptors">
+            <summary>
+            Gets a collection of script descriptors that represent ECMAScript (JavaScript) client components.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerable"/> collection of <see cref="T:System.Web.UI.ScriptDescriptor"/> objects.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.System#Web#UI#IScriptControl#GetScriptReferences">
+            <summary>
+            Gets a collection of <see cref="T:System.Web.UI.ScriptReference"/> objects that define script resources that the control requires.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerable"/> collection of <see cref="T:System.Web.UI.ScriptReference"/> objects.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.LoadViewState(System.Object)">
+            <summary>
+            Restores view-state information from a previous request that was saved with the <see cref="M:System.Web.UI.WebControls.WebControl.SaveViewState"/> method.
+            </summary>
+            <param name="savedState">An object that represents the control state to restore.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.OnModelChanged">
+            <summary>
+            Fires ModelChanged event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.OnPreRender(System.EventArgs)">
+            <summary>
+            OnPreRender function. Override.
+            </summary>
+            <param name="e">PreRender event args.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ProcessClientEvent(System.String,System.Boolean)">
+            <summary>
+            Processes post-back event.
+            </summary>
+            <param name="eventData">Client event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ProcessClientEvent(System.String,System.Boolean,System.Nullable{Syncfusion.Olap.Engine.GridLayout})">
+            <summary>
+            Processes the client event.
+            </summary>
+            <param name="eventData">The event data.</param>
+            <param name="isUpdate">if set to <c>true</c> [is update].</param>
+            <param name="layout">The layout.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.SetGridLayout">
+            <summary>
+            Sets the grid layout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RaiseDrillUpDownClick(Syncfusion.Web.UI.WebControls.Grid.Olap.DrillUpDownEventArg)">
+            <summary>
+            Raises the drill up down click.
+            </summary>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RaiseHyperLinkCellClick(Syncfusion.Web.UI.WebControls.Grid.Olap.HyperlinkCellClickArg)">
+            <summary>
+            Raises the hyper link cell click.
+            </summary>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RaiseCellSelection(Syncfusion.Web.UI.WebControls.Grid.Olap.CellSelectionEventArg)">
+            <summary>
+            Raises the cell selection.
+            </summary>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RaisePostBackEvent(System.String)">
+            <summary>
+            When implemented by a class, enables a server control to process an event raised when a form is posted to the server.
+            </summary>
+            <param name="eventArgument">A <see cref="T:System.String"/> that represents an optional event argument to be passed to the event handler.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RegisterCssResourceFiles">
+            <summary>
+            Registers CSS resource files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RegisterScripts(System.Web.UI.ScriptManager)">
+            <summary>
+            Registering the scripts.
+            </summary>
+            <param name="sManager">The script manager.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RegisterTableChanges">
+            <summary>
+            Registers changes in grid for HttpHandler.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Render method. Override.
+            </summary>
+            <param name="writer">HtmlTextWriter class instance.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RenderPreFetchData(System.Web.UI.HtmlTextWriter,Syncfusion.Olap.Engine.GridRangeInfo)">
+            <summary>
+            Renders prefetch data for cell at specified location.
+            </summary>
+            <param name="writer">Writer to write html.</param>
+            <param name="location">expand cell location.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.OnUnload(System.EventArgs)">
+            <summary>
+            Closing Connection in OnUnload Event
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RenderTableContent(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders pivot table content.
+            </summary>
+            <param name="writer">HtmlTextWriter instance.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.SaveViewState">
+            <summary>
+            Override, saves specific PivotGrid data in to the viewstate.
+            </summary>
+            <returns>Serialized data.</returns>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.DrillUpDownClick">
+            <summary>
+            Occurs when drill up/down is performed.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.HyperlinkCellClick">
+            <summary>
+            Occurs when hyperlink cells are clicked.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.CellSelection">
+            <summary>
+            Occurs when cells selected.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ModelChanged">
+            <summary>
+            Do not use this event.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.QueryCellInfo">
+            <summary>
+            Occurs when new cell is created in OlapGrid.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.QueryColumnInfo">
+            <summary>
+            Occurs when Column Descriptor is queried for OlapGrid creation.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.RowBound">
+            <summary>
+            Occurs when row bound.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.QueryExcelExportCellInfo">
+            <summary>
+            Occurs when new cell is created in Excel sheet while OlapGrid Excel Exporting.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.QueryWordExportCellInfo">
+            <summary>
+            Occurs when new cell is created in Word while OlapGrid Word Exporting.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.QueryPdfExportCellInfo">
+            <summary>
+            Occurs when new cell is created in PDF while OlapGrid PDF Exporting.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.AllowTableBreak">
+            <summary>
+            Gets or Sets whether to Allow Table Break in Exported Word Document
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.CellLocationData">
+            <summary>
+            Gets data to build mini-masterdetails for value cells.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.Direction">
+            <summary>
+            Gets or sets the direction.
+            </summary>
+            <value>
+            The direction.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.DataSource">
+            <summary>
+            Gets or sets the object from which the data-bound control retrieves its list of data items.
+            The Recommended type is OlapDataManager
+            </summary>
+            <value></value>
+            <returns>
+            An object that represents the data source from which the data-bound control retrieves its data. The default is null.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableChildViewState">
+            <summary>
+            Gets or sets a value indicating whether [enable child view state].
+            </summary>
+            <value>
+            	<c>true</c> if [enable child view state]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableVirtualScrolling">
+            <summary>
+            Gets or sets a value indicating whether [enable virtual scrolling].
+            </summary>
+            <value>
+            	<c>true</c> if [enable virtual scrolling]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableCellSelection">
+            <summary>
+            Gets or Sets whether to Enable or Disable HyperLinkColumnHeader
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnablejQueryCDN">
+            <summary>
+            Gets or Sets whether to Enable or Disable CDN for jQuery file.
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.JQueryCDNUrl">
+            <summary>
+            Gets or sets the jQuery CDN URL.
+            </summary>
+            <value>
+            The J query CDN URL.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableHyperLinkColumnHeader">
+            <summary>
+            Gets or Sets whether to Enable or Disable HyperLinkColumnHeader
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableHyperLinkRowHeader">
+            <summary>
+            Gets or Sets whether to Enable or Disable HyperLinkRowHeader
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableHyperLinkValueCell">
+            <summary>
+            Gets or Sets whether to Enable or Disable HyperLinkValueCells
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.IsAsyncRequestData">
+            <summary>
+            Gets or sets a value indicating whether this instance is async request data.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is async request data; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.IsDefaultSkin">
+            <summary>
+            Gets a value indicating whether no skin is specified.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.Layout">
+            <summary>
+            Gets or Sets a value indicating Grid layout
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.OlapDataManager">
+            <summary>
+            Gets or sets a value indicating whether cube model class instance.
+            </summary>
+            <remarks>OlapDataManager class is used to access OLAP database directly.</remarks>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ConditionalFormattingWindow">
+            <summary>
+            Gets or sets the Conditional Formatting window.
+            </summary>
+            <value>The CF window.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.SkinName">
+            <summary>
+            Gets or sets a value indicating whether the name of the skin.
+            </summary>
+            <value>The name of the skin.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.AutoFormat">
+            <summary>
+            Gets or sets the AutoFormat.
+            </summary>
+            <value>
+            The auto format.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ShowToolBar">
+            <summary>
+            Gets or Sets whether to display OlapGrid Toolbar
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.Height">
+            <summary>
+            Gets or sets the height of the Web server control.
+            </summary>
+            <value></value>
+            <returns>
+            A <see cref="T:System.Web.UI.WebControls.Unit"/> that represents the height of the control. The default is <see cref="F:System.Web.UI.WebControls.Unit.Empty"/>.
+            </returns>
+            <exception cref="T:System.ArgumentException">
+            The height was set to a negative value.
+            </exception>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.Width">
+            <summary>
+            Gets or sets the width of the Web server control.
+            </summary>
+            <value></value>
+            <returns>
+            A <see cref="T:System.Web.UI.WebControls.Unit"/> that represents the width of the control. The default is <see cref="F:System.Web.UI.WebControls.Unit.Empty"/>.
+            </returns>
+            <exception cref="T:System.ArgumentException">
+            The width of the Web server control was set to a negative value.
+            </exception>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.IncludejQueryFile">
+            <summary>
+            Obsolete
+            </summary>
+            <value><c>true</c> if [include jQuery file]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ShowHeaderToolTip">
+            <summary>
+            Gets or sets a value indicating whether to include Header Tooltip
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.FreezeRowHeaders">
+            <summary>
+            Gets or sets a value indicating whether [freeze row headers].
+            </summary>
+            <value>
+              <c>true</c> if [freeze row headers]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.FreezeColumnHeaders">
+            <summary>
+            Gets or sets a value indicating whether [freeze column headers].
+            </summary>
+            <value>
+              <c>true</c> if [freeze column headers]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ShowMemberPropertiesToolTip">
+            <summary>
+            Gets or sets a value indicating whether to include Member Properties on Header Tooltip
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.ShowValueCellTooltip">
+            <summary>
+            Gets or sets a value indicating whether to include value cells tool tip
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.WaitingPopup">
+            <summary>
+            Gets waiting popup for async operations.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableColumnHeaderContextMenu">
+            <summary>
+            Gets or sets a value indicating whether to enable context menu for column header.
+            NOTE: Applicable only for OLAP cube information.
+            </summary>
+            <value>
+            	<c>true</c> if [enable column header context menu]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.EnableRowHeaderContextMenu">
+            <summary>
+            Gets or sets a value indicating whether to enable context menu for row header.
+            NOTE: Applicable only for OLAP cube information.
+            </summary>
+            <value>
+            	<c>true</c> if [enable row header context menu]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid.TagKey">
+            <summary>
+            Gets tag key for the Pivot grid control. Override.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.DrillUpDownEventArg">
+            <summary>
+            The DrillUpDownEventArg class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.DrillUpDownEventArg.#ctor(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.DrillUpDownEventArg"/> class.
+            </summary>
+            <param name="member">The member.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.DrillUpDownEventArg.PivotCellDescriptor">
+            <summary>
+            Gets or sets the member.
+            </summary>
+            <value>The member.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.HyperlinkCellClickArg">
+            <summary>
+            The HyperlinkCellClickArg class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.HyperlinkCellClickArg.#ctor(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.HyperlinkCellClickArg"/> class.
+            </summary>
+            <param name="pivotcellDescriptor">The pivotcell descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.HyperlinkCellClickArg.PivotCellDescriptor">
+            <summary>
+            Gets or sets the Pivot cell descriptor.
+            </summary>
+            <value>The pivot cell descriptor.</value>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.CellSelectionEventArg.m_pivotCellDescriptorCollection">
+            <summary>
+            PivotCellDescriptor Collection
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.CellSelectionEventArg.#ctor(System.Collections.Generic.List{Syncfusion.Olap.Engine.PivotCellDescriptor})">
+            <summary>
+            Initializes a new instance of the <see cref="!:CellSelectionArg"/> class.
+            </summary>
+            <param name="pivotCellDescriptorCollection">The pivot cell descriptor collection.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.CellSelectionEventArg.PivotCellDescriptorCollection">
+            <summary>
+            PivotCellDescriptor Collection
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor">
+            <summary>
+            PivotStateCompressor class is used to compress serializable data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor.CompressData(System.IO.MemoryStream)">
+            <summary>
+            Compress MemoryStream
+            </summary>
+            <param name="strSerialize">Stream with data to compress.</param>
+            <returns>Compressed and B64 encoded data.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor.ConvertObjectFromString(System.String)">
+            <summary>
+            Convert compressed string to object
+            </summary>
+            <param name="sData">Deserializes object from string.</param>
+            <returns>Deserialized object.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor.ConvertObjectToString(System.Object)">
+            <summary>
+            Convert serializable object to compressed string
+            </summary>
+            <param name="obj">Object that tonvert to string.</param>
+            <returns>String representation of an object.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor.DecompressData(System.String)">
+            <summary>
+            Decompress MemoryString
+            </summary>
+            <param name="sData">Data to decompress.</param>
+            <returns>Stream with decompressed data.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor.DeserializeWrapperModel(System.String)">
+            <summary>
+            Deserializes and decompresses ISerializable object.
+            </summary>
+            <param name="serializedData">Serialized object.</param>
+            <returns>Object instance.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotStateCompressor.SerializeModel(System.Object)">
+            <summary>
+            Serializes and compresses ISerializable object.
+            </summary>
+            <param name="model">Object to serialize.</param>
+            <returns>Serialized object.</returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.Expander">
+            <summary>
+            Element used to render content and expand/collapse button in a table cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.Expander.#ctor(Syncfusion.Olap.Engine.ExpandableState)">
+            <summary>
+            Creates new instance of ExpandableCellTable class.
+            </summary>
+            <param name="state">Cell current expandable state.</param>
+            <param name="text">Text value of the cell.</param>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridCell">
+            <summary>
+            Pivot table cell web element.
+            </summary>
+            <remarks>
+            Should be used in further Pivot grid development.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridCell.#ctor(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridCell"/> class.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridCell.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>
+            The cell descriptor.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridHeaderCell">
+            <summary>
+            Pivot table header cell web element.
+            </summary>
+            <remarks>
+            Should be used in further Pivot grid development.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridHeaderCell.#ctor(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.PivotGridHeaderCell"/> class.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.UserGridCommands">
+            <summary>
+            User Grid Commands to perform Expand/Collapse and Hyperlink Operation
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.Autoformat">
+            <summary>
+            Autoformat
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.DescriptorBaseConverter.CanConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+            <summary>
+            Returns if one type can be converted to another.
+            </summary>
+            <param name="context">ITypeDescriptorContext class instance.</param>
+            <param name="destinationType">Type to convert to.</param>
+            <returns>If conversion can be performed.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.DescriptorBaseConverter.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)">
+            <summary>
+            Converts object from one type to another.
+            </summary>
+            <param name="context">ITypeDescriptorContext class instance.</param>
+            <param name="culture">Culture class instance.</param>
+            <param name="value">Value parameter.</param>
+            <param name="destinationType">Type to convert to.</param>
+            <returns>Converted object.</returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridUtils">
+            <summary>
+            GridUtils is used to get embedded web resources.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException">
+            <summary>
+            PivotGridException raised when user tries to perform
+            restricted operation in PivotGrid.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException.DefaultMessage">
+            <summary>
+            Default message to show when exception fired.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:PivotGridException"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException.#ctor(System.Exception)">
+            <summary>
+            Initializes a new instance of the <see cref="!:PivotGridException"/> class.
+            </summary>
+            <param name="innerExc">inner exception.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="!:PivotGridException"/> class.
+            </summary>
+            <param name="message">message to show.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException.#ctor(System.String,System.Exception)">
+            <summary>
+            Initializes a new instance of the <see cref="!:PivotGridException"/> class.
+            </summary>
+            <param name="message">message to show.</param>
+            <param name="innerExc">inner exception.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="!:PivotGridException"/> class.
+            </summary>
+            <param name="info">SerializationInfo instance.</param>
+            <param name="context">StreamingContext instance.</param>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.KpiCompareResult.less">
+            <summary>
+            Indicates less value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.KpiCompareResult.equal">
+            <summary>
+            Indicates equal value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.KpiCompareResult.greater">
+            <summary>
+            Indicates greater value.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants">
+            <summary>
+            Contains frequently used string constants.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.LayoutCSS">
+            <summary>
+            The constant Css name for the header row of Pivot table
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.ExpandableCellCss">
+            <summary>
+            Class for expandable sub-cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.ExpandableCellTableCss">
+            <summary>
+            ExpandableCellTable css.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.ExpandableTextElementCss">
+            <summary>
+            ExpandableTextElement class name.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.MinusElemCss">
+            <summary>
+            Minus element css.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.PivotTableCss">
+            <summary>
+            Class name for the pivot table.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.PlusElemCss">
+            <summary>
+            Plus element css.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.RowHeaderCss">
+            <summary>
+            The Row Css class selector for each row in the pivot table
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.SummaryCellCss">
+            <summary>
+            Summary value cell css
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridConstants.ValueCellCss">
+            <summary>
+            The RowHeader css 
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable">
+            <summary>
+            Web element, used to render pivot grid content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.OnInit(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Init"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.#ctor(System.Boolean,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable"/> class.
+            </summary>
+            <param name="freezeRowHeaders">if set to <c>true</c> [freeze row headers].</param>
+            <param name="freezeColumnHeaders">if set to <c>true</c> [freeze column headers].</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.#ctor(System.Boolean,System.Boolean,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable"/> class.
+            </summary>
+            <param name="freezeRowHeaders">if set to <c>true</c> [freeze row headers].</param>
+            <param name="freezeColumnHeaders">if set to <c>true</c> [freeze column headers].</param>
+            <param name="virtualScrolling">if set to <c>true</c> [virtual scrolling].</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.AddHeader(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow)">
+            <summary>
+            Adds the header.
+            </summary>
+            <param name="row">The row.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.Clear">
+            <summary>
+            Clears table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.RenderControlContent(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the content of the control.
+            </summary>
+            <param name="writer">The writer.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.ColumnHeaderTable">
+            <summary>
+            Gets or sets the column header table.
+            </summary>
+            <value>
+            The column header table.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.RowHeaderTable">
+            <summary>
+            Gets or sets the row header table.
+            </summary>
+            <value>
+            The row header table.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.ContentTable">
+            <summary>
+            Gets or sets the content table.
+            </summary>
+            <value>
+            The content table.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.TopLeftCell">
+            <summary>
+            Gets or sets the top left cell.
+            </summary>
+            <value>
+            The top left cell.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.ColumnGroup">
+            <summary>
+            Gets the column group.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridTable.Engine">
+            <summary>
+            Gets the Pivot Engine.
+            </summary>
+            <value>
+            The engine.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow">
+            <summary>
+            OlapGridRow holds the complete row information and row descriptor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow.#ctor(Syncfusion.Olap.Engine.PivotRowDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow"/> class.
+            </summary>
+            <param name="rowDescriptor">The row descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridRow.RowDescriptor">
+            <summary>
+            Gets the row descriptor.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.ColGroup">
+            <summary>
+            To create column group in OlapGrid, this class can be used
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.ColGroup.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the ColGroup in the specified writer.
+            </summary>
+            <param name="writer">The writer.</param>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.Col">
+            <summary>
+            Col is helpful in defining column style for ColGroup
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.Col.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.Col"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.Col.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the specified writer.
+            </summary>
+            <param name="writer">The writer.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.Col.Style">
+            <summary>
+            Gets or sets the style.
+            </summary>
+            <value>
+            The style.
+            </value>
+        </member>
+        <member name="T:Syncfusion.GridPivotWebAssembly">
+            <exclude/>
+            <summary>
+            This class holds the name of the Syncfusion.Grid.Grouping.Web assembly and provides a helper 
+            routine that helps with resolving types when loading a serialization stream and when 
+            the framework probes for assemblies by reflection. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridPivotWebAssembly.Assembly">
+            <summary>
+            A reference to the <see cref="T:System.Reflection.Assembly"/> for the Grid assembly.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridPivotWebAssembly.Name">
+            <exclude/>
+            <summary>
+            The full name of this assembly without version information: "Syncfusion.Grid.Grouping.Web"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridPivotWebAssembly.RootNamespace">
+            <summary>
+            The root namespace of this assembly. Used internally for locating resources within the assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridPivotWebAssembly.AssemblyResolver(System.Object,System.ResolveEventArgs)">
+            <summary>
+            This delegate helps with resolving types and can be used as a eventhandler
+            for a <see cref="E:System.AppDomain.AssemblyResolve"/> event.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The event data with information about the type.</param>
+            <returns>A reference to the assembly where the type is located.</returns>
+            <remarks>
+            Use this handler when reading back types from a serialization stread
+            saved with an earlier version of this assembly.
+            </remarks>
+            <example>
+            <code lang="C#">
+                        public static GridModel LoadSoap(Stream s)
+                        {
+                                try
+                                {
+                                        AppDomain.CurrentDomain.AssemblyResolve += new ResolveEventHandler(GridBaseAssembly.AssemblyResolver);
+                                        SoapFormatter b = new SoapFormatter();
+                                        b.AssemblyFormat = FormatterAssemblyStyle.Simple;
+                                        GridModel t = b.Deserialize(s) as GridModel;
+                                        t.Modified = false;
+                                        return t;
+                                }
+                                finally
+                                {
+                                        AppDomain.CurrentDomain.AssemblyResolve -= new ResolveEventHandler(GridBaseAssembly.AssemblyResolver);
+                                }
+                        }
+            </code>
+            </example>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport">
+            <summary>
+            Essential BI OLAP Grid for web provides ability to export the OLAP data to Excel spreadsheet and WORD documents.
+            Export to Excel is one of the most essential functionality required in OLAP Grid Web control. Users can download 
+            the data from the OLAP Grid into an Excel spreadsheet for offline verification and computation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Export">
+            
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.ExportAsExcelStream">
+            <summary>
+             Export from Client as stream
+            </summary>
+            <returns>A byte[] array of workbook document</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.FormatExcel">
+            <summary>
+            Formats the excel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.GetColumnRange(System.Int32,System.Int32)">
+            <summary>
+            Gets the Column Range value of the Excel Column based on the Column and
+            Row values specified.
+            </summary>
+            <param name="col">The col range</param>
+            <param name="row">The row range</param>
+            <returns>StringBuilder object</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.GetExcelRange(System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Gets the Range value of the Excel Column based on the Columns and
+            Row values specified.
+            </summary>
+            <param name="col1">The col1 range</param>
+            <param name="row1">The row1 range</param>
+            <param name="col2">The col2 range</param>
+            <param name="row2">The row2 range</param>
+            <returns>a StringBuilder object</returns>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.SkinManager">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport"/> class.
+            </summary>
+            <param name="pivotData">The pivot data.</param>
+            <param name="fontName">Name of the font.</param>
+            <param name="fontColor">Color of the font.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.FontName">
+            <summary>
+            Gets or sets the name of the font.
+            </summary>
+            <value>The name of the font.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.PivotData">
+            <summary>
+            Gets or sets the pivot data.
+            </summary>
+            <value>The pivot data.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.FileName">
+            <summary>
+            Returns the File name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.A">
+            <summary>
+            Denotes alphabet A
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.B">
+            <summary>
+            Denotes alphabet B
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.C">
+            <summary>
+            Denotes alphabet C
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.D">
+            <summary>
+            Denotes alphabet D
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.E">
+            <summary>
+            Denotes alphabet E
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.F">
+            <summary>
+            Denotes alphabet F
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.G">
+            <summary>
+            Denotes alphabet G
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.H">
+            <summary>
+            Denotes alphabet H
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.I">
+            <summary>
+            Denotes alphabet I
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.J">
+            <summary>
+            Denotes alphabet J
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.K">
+            <summary>
+            Denotes alphabet K
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.L">
+            <summary>
+            Denotes alphabet L
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.M">
+            <summary>
+            Denotes alphabet M
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.N">
+            <summary>
+            Denotes alphabet N
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.O">
+            <summary>
+            Denotes alphabet O
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.P">
+            <summary>
+            Denotes alphabet P
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.Q">
+            <summary>
+            Denotes alphabet Q
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.R">
+            <summary>
+            Denotes alphabet R
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.S">
+            <summary>
+            Denotes alphabet S
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.T">
+            <summary>
+            Denotes alphabet T
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.U">
+            <summary>
+            Denotes alphabet U
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.V">
+            <summary>
+            Denotes alphabet V
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.W">
+            <summary>
+            Denotes alphabet W
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.X">
+            <summary>
+            Denotes alphabet X
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.Y">
+            <summary>
+            Denotes alphabet Y
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Grid.Olap.GridExcelExport.Alphabets.Z">
+            <summary>
+            Denotes alphabet Z
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport">
+            <summary>
+            Essential BI OLAP Grid for web provides ability to export the OLAP data to Excel spreadsheet and WORD documents.
+            The Grid data can also be exported into a Word Doc file using our BackOffice studio.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid,Syncfusion.Olap.Engine.PivotEngine,System.String)" -->
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport.ExportAsWordStream">
+            <summary>
+            Export module for Client
+            </summary>
+            <returns>document stream</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport.Populate">
+            <summary>
+            Export's DataTable to Word
+            </summary>
+            <param name="page"></param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport.FileName">
+            <summary>
+            Gets the name of the file.
+            </summary>
+            <value>
+            The name of the file.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport.PivotData">
+            <summary>
+            Gets or sets the _ pivot engine.
+            </summary>
+            <value>The _ pivot engine.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.GridWordExport.AllowTableBreak">
+            <summary>
+            Gets or Sets whether to Allow Table Break
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridPdfExport">
+            <summary>
+            Essential BI OlapGrid for Web provides ability to export the OLAP data to PDF documents.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridPdfExport.CreatePdf">
+             <summary>
+            Generates the grid in Pdf
+             </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridPdfExport.SaveAsPdf">
+            <summary>
+            Saves the Pdf document.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager">
+             <summary>
+            For Internal Use. Organize the Skin-related stuffs for OlapGrid
+             </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager"/> class.
+            </summary>
+            <param name="skinname">The skinname.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager.UpdateProperties(System.String)">
+            <summary>
+            Updates the properties.
+            </summary>
+            <param name="skinname">The skinname.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager.RegisterCssFiles(System.Web.UI.Page)">
+            <summary>
+            Registers the CSS files.
+            </summary>
+            <param name="page">The page.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager.RenderDesignTimeCSS(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the design time CSS.
+            </summary>
+            <param name="writer">The writer.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.GridSkinManager.CreateHtmlLink(System.String)">
+            <summary>
+            Creates the HTML link.
+            </summary>
+            <param name="resourceUrl">The resource URL.</param>
+            <returns>Return the Generated HtmlLink control</returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.Handlers.OLAPDataHandler">
+            <summary>
+            To perform the drill down action and retrieve the data via HttpHandler.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.Handlers.OLAPDataHandler.ProcessRequest(System.Web.HttpContext)">
+            <summary>
+            Enables processing of HTTP Web requests by a custom HttpHandler that implements the <see cref="T:System.Web.IHttpHandler"/> interface.
+            </summary>
+            <param name="context">An <see cref="T:System.Web.HttpContext"/> object that provides references to the intrinsic server objects (for example, Request, Response, Session, and Server) used to service HTTP requests.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.Handlers.OLAPDataHandler.IsReusable">
+            <summary>
+            Gets a value indicating whether another request can use the <see cref="T:System.Web.IHttpHandler"/> instance.
+            </summary>
+            <returns>true if the <see cref="T:System.Web.IHttpHandler"/> instance is reusable; otherwise, false.</returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.CellDetailsToolTip">
+            <summary>
+            OLAP Grid for Web provide value cell information via  ValueCellTooptip. It displays the CurrentCell's Row and Column information.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.CellDetailsToolTip.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.CellDetailsToolTip"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.CellDetailsToolTip.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any
+            child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.ConditionalFormattingEditor">
+            <summary>
+            Conditional formatting for OLAP Grid for web, allows you to select cells and set conditions for formatting them.
+            You can control the cell font, color and border settings based on the current cell contents or the contents of another cell.
+            The formatting is applied only when the conditions are met.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.ConditionalFormattingEditor.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid)">
+            <summary>
+            Conditional Formatting Editor Constructor to Set Values for the Properties
+            </summary>
+            <param name="host"></param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.ConditionalFormattingEditor.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls 
+            they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.ConditionalFormattingEditor.GetRowCollection(System.String)">
+            <summary>
+            Gets the Row collection to be added in Table.
+            </summary>
+            <param name="tableID">The tableID.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.WebElements.OlapGridToolBar">
+            <summary>
+            OlapGrid Toolbar provides more user interactivity for OlapGrid actions
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.WebElements.OlapGridToolBar.#ctor(Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGrid)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.WebElements.OlapGridToolBar"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.WebElements.OlapGridToolBar.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls
+            they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup">
+            <summary>
+            Specific to PivotGrid waiting popup that identifies async operation execution.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.AutoFormat">
+            <summary>
+            Predefined set of colors, border styles, and other settings.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.ClientObjectId">
+            <summary>
+            Gets or sets ClientObjectId. Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.DisableOnShowElementID">
+            <summary>
+            Gets or sets DisableOnShowElementID. Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.Height">
+            <summary>
+            gets or sets control height.Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.ID">
+            <summary>
+            Gets or sets control ID. Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Grid.Olap.OlapGridWaitingPopup.Width">
+            <summary>
+            Gets or sets control width. Override.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Grid.Olap.WebNewLine">
+            <summary>
+            Create NewLine control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Grid.Olap.WebNewLine.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the control to the specified HTML writer.
+            </summary>
+            <param name="writer">The <see cref="T:System.Web.UI.HtmlTextWriter"/> object that receives the control content.</param>
+        </member>
+    </members>
+</doc>

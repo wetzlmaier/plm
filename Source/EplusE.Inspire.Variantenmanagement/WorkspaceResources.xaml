@@ -1,0 +1,110 @@
+﻿<ResourceDictionary
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:vm="clr-namespace:EplusE.Inspire.Variantenmanagement.ViewModel"
+  xmlns:vw="clr-namespace:EplusE.Inspire.Variantenmanagement.View">
+
+    <DataTemplate DataType="{x:Type vm:AnweisungstypCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:AnweisungstypEditViewModel}">
+        <vw:EntityWithBezeichnungEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ArbeitsplatzgruppeCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ArbeitsplatzgruppeEditViewModel}">
+        <vw:EntityWithBezeichnungEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:BaugruppeCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:BaugruppeEditViewModel}">
+        <vw:EntityWithBezeichnungEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:MerkmalsgruppeCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:MerkmalsgruppeEditViewModel}">
+        <vw:EntityWithBezeichnungEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktgruppeCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktgruppeEditViewModel}">
+        <vw:EntityWithBezeichnungEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProzessmodulCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:BildCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:BildEditViewModel}">
+        <vw:BildProviderEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:AuspraegungCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+    
+    <DataTemplate DataType="{x:Type vm:AuspraegungEditViewModel}">
+        <vw:AuspraegungEditView />
+    </DataTemplate>
+    
+    <DataTemplate DataType="{x:Type vm:ProzessmodulEditViewModel}">
+        <vw:ProzessmodulEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktEditViewModel}">
+        <vw:ProduktEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktmerkmalCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktmerkmalEditViewModel}">
+        <vw:ProduktmerkmalEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktversionCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:ProduktversionEditViewModel}">
+        <vw:ProduktversionEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:BeschraenkungCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:BeschraenkungEditViewModel}">
+        <vw:BeschraenkungEditView />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:AnweisungEditViewModel}">
+        <vw:AnweisungEditView />
+    </DataTemplate>
+    
+    <DataTemplate DataType="{x:Type vm:AnweisungCollectionViewModel}">
+        <vw:MasterDataCollectionView />
+    </DataTemplate>
+</ResourceDictionary>

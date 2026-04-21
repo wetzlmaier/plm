@@ -1,0 +1,2289 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapClient.Web</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow">
+            <summary>
+            This class will help us in OnDemandPopulating of TreeView
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow"/> class.
+            </summary>
+            <param name="host">The host.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow.Host">
+            <summary>
+            Gets or sets the host.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow.Panel">
+            <summary>
+            Gets or sets the panel.
+            </summary>
+            <value>The panel.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel">
+            <summary>
+            Customized UpdatePanel for ElementsEditor
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorWindow)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel"/> class.
+            </summary>
+            <param name="host">The host.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.LoadViewState(System.Object)">
+            <summary>
+            Restores view-state information from a previous page request that was saved by the <see cref="M:System.Web.UI.Control.SaveViewState"/> method.
+            </summary>
+            <param name="savedState">An <see cref="T:System.Object"/> that represents the control state to be restored.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.SaveViewState">
+            <summary>
+            Saves any server control view-state changes that have occurred since the time the page was posted back to the server.
+            </summary>
+            <returns>
+            Returns the server control's current view state. If there is no view state associated with the control, this method returns null.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.Reset">
+            <summary>
+            Resets this instance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.CreateEditorPanel(System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Creates the editor panel.
+            </summary>
+            <param name="data">The data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.RaisePostBackEvent(System.String)">
+            <summary>
+            When implemented by a class, enables a server control to process an event raised when a form is posted to the server.
+            </summary>
+            <param name="eventArgument">A <see cref="T:System.String"/> that represents an optional event argument to be passed to the event handler.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.MemberEditorPanel">
+            <summary>
+            Gets or sets the member editor panel.
+            </summary>
+            <value>The member editor panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel.MeasureEditorPanel">
+            <summary>
+            Gets or sets the measure editor panel.
+            </summary>
+            <value>The measure editor panel.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder">
+            <summary>
+            OlapClient has 3 axis element builder areas on top to build these 3 axes:
+            1. Categorical Axis
+            2. Series Axis
+            3. Slicer Axis
+            Elements (Dimension and Measure) from Cube dimension browser can be dragged and dropped into these axes. They are then represented as drop-down buttons in the axis element builder area. The Chart and the Grid will then display multi-dimensional data based on the selected members.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.CreateOlapControls(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Creates the olap controls.
+            </summary>
+            <param name="mtNode">The mt node.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.GetElementItems(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Gets the element items.
+            </summary>
+            <param name="mtNode">The mt node.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.GetElementItem(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Gets the element item.
+            </summary>
+            <param name="mtNode">The mt node.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.GetMeasureNode(Syncfusion.Olap.Data.MetaTreeNode,Syncfusion.Olap.Reports.MeasureElement)">
+            <summary>
+            Searching for the measure node from the MeasureNodes collection based on the 
+            measure element supplied
+            </summary>
+            <param name="metaTreeNodeMeasuresSource">MeasureNodes collection</param>
+            <param name="measureElement">measure element</param>
+            <returns>Found measure node</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.UpdateExcludeNodes(Syncfusion.Olap.Reports.LevelElement,Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Unselects the nodes to the supplies MetaTreeNode base on the level element supplied
+            </summary>
+            <param name="excludedLevelElement">Excluding level element</param>
+            <param name="metaTreeNodeMembers">MetaTreeNode set</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.RaisePostBackEvent(System.String)">
+            <summary>
+            When implemented by a class, enables a server control to process an event raised when a form is posted to the server.
+            </summary>
+            <param name="eventArgument">A <see cref="T:System.String"/> that represents an optional event argument to be passed to the event handler.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.UpdateAxisElementBuilder">
+            <summary>
+            Updates the axis element builder.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.UpdateItems(Syncfusion.Olap.Reports.Items,Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Updates the items.
+            </summary>
+            <param name="items">The items.</param>
+            <param name="mtNode">The mt node.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.TagKey">
+            <summary>
+            Gets the <see cref="T:System.Web.UI.HtmlTextWriterTag"/> value that corresponds to this Web server control. This property is used primarily by control developers.
+            </summary>
+            <value></value>
+            <returns>
+            One of the <see cref="T:System.Web.UI.HtmlTextWriterTag"/> enumeration values.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.Axis">
+            <summary>
+            Gets or sets the axis.
+            </summary>
+            <value>The axis.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.Host">
+            <summary>
+            Gets or sets the OlapClient.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.SplitButtonCollection">
+            <summary>
+            Gets the split button collection.
+            </summary>
+            <value>The split button collection.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.MemberEditorCollection">
+            <summary>
+            Gets or sets the member editor collection.
+            </summary>
+            <value>The member editor collection.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder.MetaTreeNode">
+            <summary>
+            Gets or sets the meta tree node.
+            </summary>
+            <value>The meta tree node.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel">
+            <summary>
+            MeasureEditorPanel which will be added to Elements Editor
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.#ctor(Syncfusion.Olap.Data.MetaTreeNode,Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient,Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder,Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel"/> class.
+            </summary>
+            <param name="metaTree">The meta tree.</param>
+            <param name="host">The host.</param>
+            <param name="axisElement">The axis element.</param>
+            <param name="editorUpdatePanel">The editor update panel.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.CreateMeasureElement(System.String)">
+            <summary>
+            Creates the measure element.
+            </summary>
+            <param name="caption">The caption.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.CreateMemberEditorControls">
+            <summary>
+            Creates the member editor controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.RaisePostBackEvent(System.String)">
+            <summary>
+            When implemented by a class, enables a server control to process an event raised when a form is posted to the server.
+            </summary>
+            <param name="eventArgument">A <see cref="T:System.String"/> that represents an optional event argument to be passed to the event handler.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.EditorUpdatePanel">
+            <summary>
+            Gets or sets the editor update panel.
+            </summary>
+            <value>The editor update panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.AxisElement">
+            <summary>
+            Gets the AxisElement.
+            </summary>
+            <value>The axis element.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.MeasureEditorPanel.Host">
+            <summary>
+            Gets or sets the host.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel">
+            <summary>
+            This will generate MemberEditor Container
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.#ctor(Syncfusion.Olap.Data.MetaTreeNode,Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient,Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder,Syncfusion.Web.UI.WebControls.Client.Olap.ElementsEditorUpdatePanel)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.cubeDimensionBrowser_TreeNodePopulate(System.Object,System.Web.UI.WebControls.TreeNodeEventArgs)">
+            <summary>
+            Handles the TreeNodeExpanded event of the cubeDimensionBrowser control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Web.UI.WebControls.TreeNodeEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.UnCheckedNodes(System.Collections.ArrayList)">
+            <summary>
+            Gets the unchecked nodes.
+            </summary>
+            <param name="uncheckedNodes">The unchecked nodes.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.GetElementItems(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Gets the element items.
+            </summary>
+            <param name="mtNode">The mt node.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.UpdateElementItems(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Updates the element items.
+            </summary>
+            <param name="mtNode">The mt node.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.PopulateMetaTrees">
+            <summary>
+            Populates the meta trees.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.EditorUpdatePanel">
+            <summary>
+            Gets or sets the editor update panel.
+            </summary>
+            <value>The editor update panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.AxisElement">
+            <summary>
+            Gets the AxisElement.
+            </summary>
+            <value>The axis element.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorPanel.Host">
+            <summary>
+            Gets or sets the host.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton">
+            <summary>
+            Dimension Button: When drag and drop the dimension Meta data to the AxisElementBuilder, it creates a Dimension button. Our Member Editor control will display the available members and it provides an option to dynamically select the members.
+            Measure Button : When drag and drop the Member meta data to the AxisElementBuilder, it creates a Measure button. Our Member Editor control will display the available Measures and it provides an option to dynamically select the Measures.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder,Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton"/> class.
+            </summary>
+            <param name="axisBuilder">The axis builder.</param>
+            <param name="metaTreeNode">The meta tree node.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton.Host">
+            <summary>
+            Gets or sets the host.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.SplitButton.Text">
+            <summary>
+            Gets or sets the text.
+            </summary>
+            <value>The text.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser">
+            <summary>
+            The Cube Dimension Browser displays the Dimensions and Measures from the selected cube in a tree on the left. 
+            To visualize these members you can simply drag the members to the axes builder area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.ExpandAll">
+            <summary>
+            Opens every nodes in the CubeDimensionBrowser
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.CollapseAll">
+            <summary>
+            Closes every nodes in the CubeDimensionBrowser except the root node
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.CubeDimensionBrowser_TreeNodePopulate(System.Object,System.Web.UI.WebControls.TreeNodeEventArgs)">
+            <summary>
+            Handles the TreeNodePopulate event of the CubeDimensionBrowser control. The nodes are expanding in Populate on Demand method.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Web.UI.WebControls.TreeNodeEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.SaveViewState">
+            <summary>
+            Saves the state of the <see cref="T:System.Web.UI.WebControls.TreeView"/> control.
+            </summary>
+            <returns>
+            The server control's current view state; otherwise, null, if there is no view state associated with the control.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.EncodeImageURLs(System.Web.UI.WebControls.TreeNodeCollection)">
+            <summary>
+            Encodes the image UR ls.
+            </summary>
+            <param name="nodes">The nodes.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.DecodeImageURLs(System.Web.UI.WebControls.TreeNodeCollection)">
+            <summary>
+            Decodes the image UR ls.
+            </summary>
+            <param name="nodes">The nodes.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.LoadViewState(System.Object)">
+            <summary>
+            Loads the previously saved view state of the <see cref="T:System.Web.UI.WebControls.TreeView"/> control.
+            </summary>
+            <param name="state">A object that contains the saved view state values for the control.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.EnsureTreeIcons">
+            <summary>
+            Ensures the tree icons.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.GetMetaTreeNode(Syncfusion.Olap.Data.MetaTreeNode,System.String)">
+            <summary>
+            Gets the meta tree node.
+            </summary>
+            <param name="mtNode">The MetaTreeNode.</param>
+            <param name="uniqueName">Name of the unique.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.GetTreeNodeCollection(Syncfusion.Olap.Manager.IOlapDataManager)">
+            <summary>
+            Gets the tree node collection.
+            </summary>
+            <param name="m_olapDataManager">The m_olap data manager.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.MetaTreeNode(System.String,Syncfusion.Olap.Data.MetaTreeNodeCollection)">
+            <summary>
+            Get MetaTreeNode from TreeNode's ValuePath.
+            </summary>
+            <param name="valuePath">The value path.</param>
+            <param name="mtNodeCollection">The mt node collection.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.MetaTreeNode(Syncfusion.Olap.Manager.IOlapDataManager,System.String,System.Boolean)">
+            <summary>
+            Get MetaTreeNode from OlapDataManager and ValuePath.
+            </summary>
+            <param name="m_olapDataManager">The m_olap data manager.</param>
+            <param name="valuePath">The value path.</param>
+            <param name="isTreeinPopup">if set to <c>true</c> [is treein popup].</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.MetaTreeNode(System.String)">
+            <summary>
+            Metas the tree node.
+            </summary>
+            <param name="valuePath">The value path.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.PopulateMetaTree(System.Web.UI.WebControls.TreeNode,Syncfusion.Olap.Data.MetaTreeNodeCollection)">
+            <summary>
+            Populates the MetaTreeChildNodes.
+            </summary>
+            <param name="treeViewNode">The tree view node.</param>
+            <param name="metaTreeNodeCollectionObj">The meta tree node collection obj.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.PopulateMetaTree(Syncfusion.Olap.Manager.IOlapDataManager)">
+            <summary>
+            Populates the MetaTree when assigning connection string and CurrentCubeName.
+            </summary>
+            <param name="iOlapDataManager">The Olap data manager.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.SetTreeNodeIcons(Syncfusion.Olap.Data.MetaTreeNode,System.Web.UI.WebControls.TreeNode)">
+            <summary>
+            Sets the tree node icons.
+            </summary>
+            <param name="metaTreeNode">The MetaTreeNode.</param>
+            <param name="m_treeNode">The m_tree node.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.Host">
+            <summary>
+            Gets or sets the Host control.
+            </summary>
+            <value>The host is OlapClient Control.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.CallBackLoadingText">
+            <summary>
+            Gets or sets the Callback loading text.
+            </summary>
+            <value>The Callback loading text.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.CubeDimensionBrowser.NodesExpandedOnLoad">
+            <summary>
+            Gets or sets a boolean value to expand the CubeDimensionBrowser nodes by default.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView">
+            <summary>
+            MemberEditorTreeView displays the entire Meta data of dropped item in
+            Colum,Row and Slicer axis. It supports to filter the members and display
+            the filtered members in OlapChart and OlapGrid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.GetMetaTreeNode(Syncfusion.Olap.Data.MetaTreeNode,System.String)">
+            <summary>
+            Gets the MetaTreeNode by passing MetaTreeNode's uniqueName .
+            </summary>
+            <param name="mtNode">The mt node.</param>
+            <param name="uniqueName">Name of the unique.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.PopulateMetaTree(System.Web.UI.WebControls.TreeNode,Syncfusion.Olap.Data.MetaTreeNodeCollection,System.String)">
+            <summary>
+            Populates the MetaTree child nodes.
+            </summary>
+            <param name="treeViewNode">The tree view node.</param>
+            <param name="metaTreeNodeCollectionObj">The meta tree node collection obj.</param>
+            <param name="memberEditorExcludeElements">The member editor exclude elements.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.PopulateMetaTree(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Populates the Parent MetaTreeNodes.
+            </summary>
+            <param name="m_treeNode">The m_treenode.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.PopulateMetaTree(Syncfusion.Olap.Data.MetaTreeNode,System.String)">
+            <summary>
+            Populates the meta tree.
+            </summary>
+            <param name="m_treeNode">The m_tree node.</param>
+            <param name="memberEditorExcludeElements">The member editor exclude elements.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.CreateTreeNode(Syncfusion.Olap.Data.MetaTreeNode)">
+            <summary>
+            Creates the tree node.
+            </summary>
+            <param name="metaTree">The meta tree.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.EnsureNodeCheckedState(System.Web.UI.WebControls.TreeNode,Syncfusion.Olap.Data.MetaTreeNode,System.String[])">
+            <summary>
+            Ensures the state of the node checked.
+            </summary>
+            <param name="node">The node.</param>
+            <param name="metaTree">The meta tree.</param>
+            <param name="excludeElements">The exclude elements.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.GetUncheckedNodes(System.Web.UI.WebControls.TreeNode)">
+            <summary>
+            Gets the unchecked nodes.
+            </summary>
+            <param name="node">The node.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.SaveViewState">
+            <summary>
+            Saves the state of the <see cref="T:System.Web.UI.WebControls.TreeView"/> control.
+            </summary>
+            <returns>
+            The server control's current view state; otherwise, null, if there is no view state associated with the control.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.MemberEditorTreeView.LoadViewState(System.Object)">
+            <summary>
+            Loads the previously saved view state of the <see cref="T:System.Web.UI.WebControls.TreeView"/> control.
+            </summary>
+            <param name="state">A object that contains the saved view state values for the control.</param>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector">
+            <summary>
+            CubeSelector is a DropDown list that allows to browse all the available cubes
+            in the database.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector.BindCubes">
+            <summary>
+            Binds the cubes to the CubeSelector.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector.CubeSelector_SelectedIndexChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles the SelectedIndexChanged event of the CubeSelector control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector.OnInit(System.EventArgs)">
+            <summary>
+            Handles the <see cref="E:System.Web.UI.Control.Init"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector.UpdateClientControls">
+            <summary>
+            Clears the existing reports and reset the olapcontrols when changing the cubes .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.CubeSelector.Host">
+            <summary>
+            Gets or sets the host.
+            </summary>
+            <value>The host control OlapClient.</value>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.OnComponentChanged(System.Object,System.ComponentModel.Design.ComponentChangedEventArgs)">
+            <summary>
+            Called when the associated control changes.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="ce">A <see cref="T:System.ComponentModel.Design.ComponentChangedEventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases the unmanaged resources that are used by the <see cref="T:System.Web.UI.Design.HtmlControlDesigner"/> object and optionally releases the managed resources.
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.RegisterHttpHandler">
+            <summary>
+            Registers the HTTP handler.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.OlapClient">
+            <summary>
+            Gets the <see cref="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.OlapClient"/> control.
+            </summary>
+            <value>The OlapClient control.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.ActionLists">
+            <summary>
+            Gets the action list collection for the control designer.
+            </summary>
+            <value></value>
+            <returns>A <see cref="T:System.ComponentModel.Design.DesignerActionListCollection"/> object 
+            that contains the <see cref="T:System.ComponentModel.Design.DesignerActionList"/> items for the 
+            control designer.</returns>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientDesigner.Action">
+            <summary>
+            Gets the action.
+            </summary>
+            <value>The action.</value>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapDesignerActionList.#ctor(System.ComponentModel.IComponent)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapDesignerActionList"/> class.
+            </summary>
+            <param name="component">A component related to the <see cref="T:System.ComponentModel.Design.DesignerActionList"/>.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapDesignerActionList.GetPropertyByName(System.String)">
+            <summary>
+            Gets the name of the property by.
+            </summary>
+            <param name="propName">Name of the prop.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport">
+            <summary>
+            Essential BI OLAP Client for web provides ability to export the OLAP data to Excel spreadsheet and Word document.
+            Export to Excel is one of the most essential functionality required in OLAP Client Web control. Users can download 
+            the data from the OLAP Client into an Excel spreadsheet for offline verification and computation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.ExportToExcel">
+            <summary>
+            Exports the specified file name.
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.Host">
+            <summary>
+            Gets or sets the details of OlapClient.
+            </summary>
+            <value>The details of OlapClient.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.ChartHost">
+            <summary>
+            Gets or sets OlapChart Control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.GridHost">
+            <summary>
+            Gets or Sets OlapGrid Control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.FileName">
+            <summary>
+             Returns the file name.
+             </summary>
+             <value>Read Only Property.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.FontName">
+            <summary>
+             Gets or sets the name of the font.
+             </summary>
+             <value>The name of the font.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ExcelExport.PivotData">
+            <summary>
+            Gets or sets the pivot data.
+            </summary>
+            <value>The pivot data.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport">
+            <summary>
+            Essential BI OLAP Client for web provides ability to export the OLAP data to Excel spreadsheet and Word document.
+            The Client data can also be exported into a Word file using our BackOffice studio.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport"/> class.
+            </summary>
+            <param name="host">The OlapClient.</param>
+            <param name="TableBreak">if set to <c>true</c> [table break].</param>
+            <param name="FileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport.ExportToWord(System.Web.UI.Page)">
+            <summary>
+            Export's DataTable to Word
+            </summary>
+            <param name="page"></param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport.Host">
+            <summary>
+            Gets or sets the details of OlapClient.
+            </summary>
+            <value>The details of OlapClient.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport._PivotEngine">
+            <summary>
+            Gets or sets the _ pivot engine.
+            </summary>
+            <value>The _ pivot engine.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport.AllowTableBreak">
+            <summary>
+            Gets or Sets whether to Allow Table Break
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.WordExport.FileName">
+            <summary>
+            Returns the name of the file.Read Only property
+            </summary>
+            <value>The name of the file.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.DisplayMode">
+            <summary>
+            DisplayMode for OlapClient
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.DisplayMode.ChartAndGrid">
+            <summary>
+            This will display Chart and Grid in a MultiPage window in the order Mentioned
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.DisplayMode.ChartOnly">
+            <summary>
+            This will display Chart in report view
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.DisplayMode.GridOnly">
+            <summary>
+            This will display Grid in report view
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ExportMode">
+            <summary>
+            Export mode of OlapClient
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.ExportMode.ChartAndGrid">
+            <summary>
+            This will export Chart and Grid in the document
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.ExportMode.ChartOnly">
+            <summary>
+            This will export the Chart in document
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.ExportMode.GridOnly">
+            <summary>
+            This will export the Grid in document
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.Autoformat">
+            <summary>
+            Autoformat for OlapClient
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.Autoformat.Classic">
+            <summary>
+            Classic
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.Autoformat.Office2010Blue">
+            <summary>
+            Office 2010 Blue
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.Autoformat.Office2010Black">
+            <summary>
+            Office 2010 Black
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.Autoformat.Office2010Silver">
+            <summary>
+            Office 2010 Silver
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.Autoformat.None">
+            <summary>
+            This can be used to set CustomCss to OlapClient
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.DefaultView">
+            <summary>
+            Default view of the control
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.DefaultView.ChartView">
+            <summary>
+            Viewing chart control as default
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Client.Olap.DefaultView.GridView">
+            <summary>
+            Viewing grid control as default
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel"/> class.
+            </summary>
+            <param name="cssClass">The CSS class.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel.RaisePostBackEvent(System.String)">
+            <summary>
+            When implemented by a class, enables a server control to process an event raised when a form is posted to the server.
+            </summary>
+            <param name="eventArgument">A <see cref="T:System.String"/> that represents an optional event argument to be passed to the event handler.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Raises the <see cref="M:System.Web.UI.Control.Render(System.Web.UI.HtmlTextWriter)"/> event.
+            </summary>
+            <param name="writer">An <see cref="T:System.Web.UI.HtmlTextWriter"/> object that represents the output stream for rendering HTML content.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel.CssClass">
+            <summary>
+            Gets or sets the CSS class.
+            </summary>
+            <value>The CSS class.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel.Margin">
+            <summary>
+            Gets or sets the margin.
+            </summary>
+            <value>The margin.</value>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Client.Olap.ClientUpdatePanel.PostBack">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.UpdatePanelEventArgs">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.UpdatePanelEventArgs.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.UpdatePanelEventArgs"/> class.
+            </summary>
+            <param name="eventArgument">The event argument.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.UpdatePanelEventArgs.Data">
+            <summary>
+            Gets or sets the data.
+            </summary>
+            <value>The data.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost">
+            <summary>
+            Interface for OlapClient
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.OlapDataManager">
+            <summary>
+            Gets the olap data manager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.OlapChart">
+            <summary>
+            Gets the OlapChart.
+            </summary>
+            <value>The olap chart.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.OlapGrid">
+            <summary>
+            Gets the OlapGrid.
+            </summary>
+            <value>The olap grid.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.ActiveView">
+            <summary>
+            Gets the active view.
+            </summary>
+            <value>The active view.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.OlapChartCallBackPanel">
+            <summary>
+            Gets the olap chart call back panel.
+            </summary>
+            <value>The olap chart call back panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.OlapGridCallBackPanel">
+            <summary>
+            Gets the olap grid call back panel.
+            </summary>
+            <value>The olap grid call back panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.CubeDimensionBrowserCallbackPanel">
+            <summary>
+            Gets the cube dimension browser callback panel.
+            </summary>
+            <value>The cube dimension browser callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.CubeSelector">
+            <summary>
+            Gets the cube selector.
+            </summary>
+            <value>The cube selector.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.CubeDimensionBrowser">
+            <summary>
+            Gets the cube dimension browser.
+            </summary>
+            <value>The cube dimension browser.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.AxisElementBuilderColumn">
+            <summary>
+            Gets the axis element builder column.
+            </summary>
+            <value>The axis element builder column.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.AxisElementBuilderRow">
+            <summary>
+            Gets the axis element builder row.
+            </summary>
+            <value>The axis element builder row.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.AxisElementBuilderSlicer">
+            <summary>
+            Gets the axis element builder slicer.
+            </summary>
+            <value>The axis element builder slicer.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.CategoricalCallbackPanel">
+            <summary>
+            Gets the categorical callback panel.
+            </summary>
+            <value>The categorical callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.SeriesCallbackPanel">
+            <summary>
+            Gets the series callback panel.
+            </summary>
+            <value>The series callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.SlicerCallbackPanel">
+            <summary>
+            Gets the slicer callback panel.
+            </summary>
+            <value>The slicer callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.AxisElementBuilder">
+            <summary>
+            Gets the axis element builder.
+            </summary>
+            <value>The axis element builder.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.IOlapClientHost.OlapToolBar">
+            <summary>
+            Gets the olap tool bar.
+            </summary>
+            <value>The olap tool bar.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient">
+            <summary>
+            OlapClient control that lets you efficiently browse and analyze the multidimensional data from the Olap data source. 
+            It lists all the Cubes, dimensions and measures that are available in the data source and lets you select them
+            visually by simple drag and drop into the appropriate category or series axes. Visualize the data using a Grid or a Chart. 
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.DataBind">
+            <summary>
+            Binds a data source to the invoked server control and all its child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AddReport(System.String)">
+            <summary>
+            Adds the report.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AddReports">
+            <summary>
+            Adds the reports.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AddWaitingPopup">
+            <summary>
+            Adds the waiting popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.BindModelToControls">
+            <summary>
+            Binds the model to controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateNewReport">
+            <summary>
+            Creates the new report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.RegisterHiddenFields">
+            <summary>
+            Registers the hidden fields.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateOlapChildControls">
+            <summary>
+            Creates the olap child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateAxisBuilder(Syncfusion.Web.UI.WebControls.Client.Olap.AxisElementBuilder@,System.Web.UI.UpdatePanel@,Syncfusion.Olap.Reports.AxisPosition)">
+            <summary>
+            Creates the AxisBuilder.
+            </summary>
+            <param name="axisBuilder">The axis builder.</param>
+            <param name="axisContainer">The axis container.</param>
+            <param name="axis">The axis.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateOlapGrid(System.Boolean)">
+            <summary>
+            Creates the olap grid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateOlapChart(System.Boolean)">
+            <summary>
+            Creates the olap chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateOlapPager(System.String,System.String,System.Web.UI.UpdatePanel)">
+            <summary>
+            Creates the olap pager.
+            </summary>
+            <param name="id">The id.</param>
+            <param name="olapControlId">The olap control id.</param>
+            <param name="container">The container.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.RemoveOlapPager(System.Web.UI.UpdatePanel)">
+            <summary>
+            Removes the olap pager.
+            </summary>
+            <param name="container">The UpdatePanel.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateCubeSelector">
+            <summary>
+            Creates the cube selector.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CreateCubeDimensionBrowser">
+            <summary>
+            Creates the CubeDimensionBrowser.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.GetDefaultMeasureElements(Syncfusion.Olap.Data.CubeSchema,Syncfusion.Olap.Data.Member)">
+            <summary>
+            Gets the default measure elements.
+            </summary>
+            <param name="schema">The schema.</param>
+            <param name="memberMeasureObj">The member measure obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.InitializeChartSettings">
+            <summary>
+            Initializes the chart settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.LoadReportSet(System.IO.Stream)">
+            <summary>
+            Loads the report set.
+            </summary>
+            <param name="uploadStream">The upload stream.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.UpdateCubeSelector">
+            <summary>
+            Updates the CubeSelector and CubeDimensionBrowser w.r.t Current OlapDataManager
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.GetReportStream">
+            <summary>
+            Gets the report stream.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.LoadViewState(System.Object)">
+            <summary>
+            Restores view-state information from a previous request that was saved with the <see cref="M:System.Web.UI.WebControls.WebControl.SaveViewState"/> method.
+            </summary>
+            <param name="savedState">An object that represents the control state to restore.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.m_olapChart_AfterDrillUpDown(System.Object,Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs)">
+            <summary>
+            Handles the AfterDrillUpDown event of the m_olapChart control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.m_olapGrid_DrillUpDownClick(System.Object,Syncfusion.Web.UI.WebControls.Grid.Olap.DrillUpDownEventArg)">
+            <summary>
+            Handles the DrillDown event of the OlapGrid control.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.UpdateOlapChartOrGrid">
+            <summary>
+            Updates the olap chart or grid based on its visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.UpdateHeightAndWidth">
+            <summary>
+            Updates the width and the height of Client Controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OnPreRender(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.PreRender"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.RenderContents(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the contents of the control to the specified writer. This method is used primarily by control developers.
+            </summary>
+            <param name="writer">A <see cref="T:System.Web.UI.HtmlTextWriter"/> that represents the output stream to render HTML content on the client.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OnUnload(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Unload"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.RecreateChildControls">
+            <summary>
+            Recreates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.RemoveReport">
+            <summary>
+            Removes the report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.RenameReport">
+            <summary>
+            Renamereports this instance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Renders the control to the specified HTML writer.
+            </summary>
+            <param name="writer">The <see cref="T:System.Web.UI.HtmlTextWriter"/> object that receives the control content.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.reportList_SelectedIndexChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles the SelectedIndexChanged event of the reportList control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.SaveReportSet(System.String)">
+            <summary>
+            Saves the report.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.SaveViewState">
+            <summary>
+            Saves any state that was modified after the <see cref="M:System.Web.UI.WebControls.Style.TrackViewState"/> method was invoked.
+            </summary>
+            <returns>
+            An object that contains the current view state of the control; otherwise, if there is no view state associated with the control, null.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.Update">
+            <summary>
+            Updates this instance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.UpdateAxisElementBuilder">
+            <summary>
+            Updates the AxisElementBuilder
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.GetScriptDescriptors">
+            <summary>
+            Gets a collection of script descriptors that represent ECMAScript (JavaScript) client components.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerable"/> collection of <see cref="T:System.Web.UI.ScriptDescriptor"/> objects.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.GetScriptReferences">
+            <summary>
+            Gets a collection of <see cref="T:System.Web.UI.ScriptReference"/> objects that define script resources that the control requires.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerable"/> collection of <see cref="T:System.Web.UI.ScriptReference"/> objects.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.IsTreeViewCallBack">
+            <summary>
+            Gets a value indicating whether this instance is tree view call back.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is tree view call back; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.ActiveView">
+            <summary>
+            Gets the current view.
+            </summary>
+            <value>The active view.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.DisplayMode">
+            <summary>
+            Gets or sets the display mode.
+            </summary>
+            <value>The display mode.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.EnablePaging">
+            <summary>
+            Gets or sets a value indicating whether [enable paging].
+            </summary>
+            <value>
+              <c>true</c> if Paging is enabled; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AutoExecute">
+            <summary>
+            Gets or sets a value indicating whether [auto execute].
+            </summary>
+            <value><c>true</c> if [auto execute]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.LoadingText">
+            <summary>
+            Gets or sets the loading text.
+            </summary>
+            <value>
+            The loading text.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.ElementsWindow">
+            <summary>
+            Gets the Elements window.
+            </summary>
+            <value>The elements window.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.ExportMode">
+            <summary>
+            Gets or sets the export mode.
+            </summary>
+            <value>The export mode.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.LoadWithDefaultReport">
+            <summary>
+            Gets or sets a value indicating whether [load with default report].
+            </summary>
+            <value>
+            	<c>true</c> if [load with default report]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.Direction">
+            <summary>
+            Gets or sets the direction.
+            </summary>
+            <value>
+            The direction.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.DefaultView">
+            <summary>
+            Gets or sets the default view.
+            </summary>
+            <value>The default view.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapClientLayout">
+            <summary>
+            Gets or sets the olap client layout.
+            </summary>
+            <value>The olap client layout.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapClientToolBar">
+            <summary>
+            Gets or sets the olap client tool bar.
+            </summary>
+            <value>The olap client tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapChartToolBar">
+            <summary>
+            Gets or sets the olap chart tool bar.
+            </summary>
+            <value>The olap chart tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapGridToolBar">
+            <summary>
+            Gets or sets the olap grid tool bar.
+            </summary>
+            <value>The olap grid tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AxisElementBuilder">
+            <summary>
+            Gets or sets the AxisElementBuilder.
+            </summary>
+            <value>The axis element builder.</value>
+            
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AxisElementBuilderColumn">
+            <summary>
+            Gets or sets the AxisElementBuilder for Categorical axis.
+            </summary>
+            <value>The AxisElementBuilder for Categorical axis.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AxisElementBuilderRow">
+            <summary>
+            Gets or sets the AxisElementBuilder for Series axis.
+            </summary>
+            <value>The AxiselementBuilder for Series axis.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.AxisElementBuilderSlicer">
+            <summary>
+            Gets or sets the AxisElementBuilder for Slicer axis.
+            </summary>
+            <value>The axis element builder slicer.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.ConnectionString">
+            <summary>
+            Gets or sets the connection string.
+            </summary>
+            <value>The connection string.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CubeDimensionBrowser">
+            <summary>
+            Gets or sets the CubeDimensionBrowser to load the meta data.
+            </summary>
+            <value>The cube dimension browser.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CubeSelector">
+            <summary>
+            Gets or sets the CubeSelector.
+            </summary>
+            <value>The cube selector.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.MaxRow">
+            <summary>
+            Gets or sets the top level count to display the number of items in MemberEditor.
+            </summary>
+            <value>The top level count.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapChart">
+            <summary>
+            Gets or sets the OlapChart.
+            </summary>
+            <value>The olap chart.</value>
+            
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapChartContainer">
+            <summary>
+            Gets or sets the olap chart container.
+            </summary>
+            <value>The olap chart container.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapChartTab">
+            <summary>
+            Gets or sets the olap chart tab.
+            </summary>
+            <value>The olap chart tab.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapDataManager">
+            <summary>
+            Gets or sets the OlapDataManager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.Autoformat">
+            <summary>
+            Gets or sets the autoformat.
+            </summary>
+            <value>The autoformat.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapGrid">
+            <summary>
+            Gets or sets the OlapGrid.
+            </summary>
+            <value>The olap grid.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapPager">
+            <summary>
+            Gets or sets the olap pager.
+            </summary>
+            <value>
+            The olap pager.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapGridContainer">
+            <summary>
+            Gets or sets the olap grid container.
+            </summary>
+            <value>The olap grid container.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapGridTab">
+            <summary>
+            Gets or sets the OlapGridTab.
+            </summary>
+            <value>The olap grid tab.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapTabStrip">
+            <summary>
+            Gets or sets the OlapTabStrip.
+            </summary>
+            <value>The olap tab strip.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapToolBar">
+            <summary>
+            Gets or sets the OlapToolBar.
+            </summary>
+            <value>The OlapToolBar.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.WaitingPopup">
+            <summary>
+            Gets or sets the waiting popup.
+            </summary>
+            <value>The waiting popup.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapChartCallBackPanel">
+            <summary>
+            Gets the olap chart call back panel.
+            </summary>
+            <value>The olap chart call back panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.OlapGridCallBackPanel">
+            <summary>
+            Gets the olap grid call back panel.
+            </summary>
+            <value>The olap grid call back panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CubeDimensionBrowserCallbackPanel">
+            <summary>
+            Gets the cube dimension browser callback panel.
+            </summary>
+            <value>The cube dimension browser callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.CategoricalCallbackPanel">
+            <summary>
+            Gets the categorical callback panel.
+            </summary>
+            <value>The categorical callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.SeriesCallbackPanel">
+            <summary>
+            Gets the series callback panel.
+            </summary>
+            <value>The series callback panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient.SlicerCallbackPanel">
+            <summary>
+            Gets the slicer callback panel.
+            </summary>
+            <value>The slicer callback panel.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout">
+            <summary>
+            OlapClientLayout to layout the OlapClient controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CreateOlapControls">
+            <summary>
+            Creates the olap controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.OnPreRender(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.PreRender"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.RegisterStyleResources">
+            <summary>
+            Registers the style resources.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CategoricalAxis">
+            <summary>
+            Gets or sets the categorical axis.
+            </summary>
+            <value>The categorical axis.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CategoricalAxisPanel">
+            <summary>
+            Gets or sets the categorical axis panel.
+            </summary>
+            <value>The categorical axis panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.ChartPanel">
+            <summary>
+            Gets or sets the chart panel.
+            </summary>
+            <value>The chart panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeDimensionBrowser">
+            <summary>
+            Gets or sets the cube dimension browser.
+            </summary>
+            <value>The cube dimension browser.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeDimensionBrowserPanel">
+            <summary>
+            Gets or sets the cube dimension browser panel.
+            </summary>
+            <value>The cube dimension browser panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeSelector">
+            <summary>
+            Gets or sets the cube selector.
+            </summary>
+            <value>The cube selector.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeSelectorPanel">
+            <summary>
+            Gets or sets the cube selector panel.
+            </summary>
+            <value>The cube selector panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.GridPanel">
+            <summary>
+            Gets or sets the grid panel.
+            </summary>
+            <value>The grid panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.OlapToolBar">
+            <summary>
+            Gets or sets the olap tool bar.
+            </summary>
+            <value>The olap tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SaveButton">
+            <summary>
+            Gets or sets the save button.
+            </summary>
+            <value>The save button.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SeriesAxis">
+            <summary>
+            Gets or sets the series axis.
+            </summary>
+            <value>The series axis.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SeriesAxisPanel">
+            <summary>
+            Gets or sets the series axis panel.
+            </summary>
+            <value>The series axis panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SlicerAxis">
+            <summary>
+            Gets or sets the slicer axis.
+            </summary>
+            <value>The slicer axis.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SlicerAxisPanel">
+            <summary>
+            Gets or sets the slicer axis panel.
+            </summary>
+            <value>The slicer axis panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.ToolBarPanel">
+            <summary>
+            Gets or sets the tool bar panel.
+            </summary>
+            <value>The tool bar panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.UITabPanel">
+            <summary>
+            Gets or sets the UI tab panel.
+            </summary>
+            <value>The UI tab panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeSelectorHeader">
+            <summary>
+            Gets or sets the cube selector header.
+            </summary>
+            <value>The cube selector header.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeSelectorHeaderText">
+            <summary>
+            Gets or sets the cube selector header text.
+            </summary>
+            <value>The cube selector header text.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeDimensionBrowserHeader">
+            <summary>
+            Gets or sets the cube dimension browser header.
+            </summary>
+            <value>The cube dimension browser header.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeDimensionBrowserHeaderText">
+            <summary>
+            Gets or sets the cube dimension browser header text.
+            </summary>
+            <value>The cube dimension browser header text.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CategorialAxisHeader">
+            <summary>
+            Gets or sets the categorial axis header.
+            </summary>
+            <value>The categorial axis header.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CategorialAxisHeaderText">
+            <summary>
+            Gets or sets the categorial axis header text.
+            </summary>
+            <value>The categorial axis header text.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SeriesAxisHeader">
+            <summary>
+            Gets or sets the series axis header.
+            </summary>
+            <value>The series axis header.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SeriesAxisHeaderText">
+            <summary>
+            Gets or sets the series axis header text.
+            </summary>
+            <value>The series axis header text.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SlicerAxisHeader">
+            <summary>
+            Gets or sets the slicer axis header.
+            </summary>
+            <value>The slicer axis header.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.SlicerAxisHeaderText">
+            <summary>
+            Gets or sets the slicer axis header text.
+            </summary>
+            <value>The slicer axis header text.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.OlapClientOuterPanel">
+            <summary>
+            Gets or sets the olap client outer panel.
+            </summary>
+            <value>The olap client outer panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.CubeDetailsPanel">
+            <summary>
+            Gets or sets the cube details panel.
+            </summary>
+            <value>The cube details panel.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientLayout.Host">
+            <summary>
+            Gets or sets the OlapClient.
+            </summary>
+            <value>The OlapClient.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup">
+            <summary>
+            OlapClientWaitingPopup that popups during the callback.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.AutoFormat">
+            <summary>
+            Predefined set of colors, border styles, and other settings.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.ClientObjectId">
+            <summary>
+            Gets or sets ClientObjectId. Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.DisableOnShowElementID">
+            <summary>
+            Gets or sets DisableOnShowElementID. Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.Height">
+            <summary>
+            gets or sets control height.Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.ID">
+            <summary>
+            Gets or sets control ID. Override.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientWaitingPopup.Width">
+            <summary>
+            Gets or sets control width. Override.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientStateCompressor">
+            <summary>
+            OlapClientStateCompressor to compress the viewstate
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientStateCompressor.ConvertObjectFromString(System.String)">
+            <summary>
+            Converts the object from string.
+            </summary>
+            <param name="sData">The s data.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientStateCompressor.ConvertObjectToString(System.Object)">
+            <summary>
+            Converts the object to string.
+            </summary>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientStateCompressor.DeserializeWrapperModel(System.String)">
+            <summary>
+            Deserializes the wrapper model.
+            </summary>
+            <param name="serializedData">The serialized data.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientStateCompressor.SerializeModel(System.Object)">
+            <summary>
+            Serializes the model.
+            </summary>
+            <param name="model">The model.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportNameWindow">
+            <summary>
+            Window to add a new report.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog">
+            <summary>
+            ReportDialog for internal use
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog"/> class.
+            </summary>
+            <param name="parentControl">The parent control.</param>
+            <param name="title">The title.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog.OkBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the OkBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog.OnLoad(System.EventArgs)">
+            <summary>
+            </summary>
+            <param name="e"></param>
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog.Update">
+            <summary>
+            Updates this instance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ReportDialog.Content">
+            <summary>
+            Gets the content panel.
+            </summary>
+            <value>The content panel.</value>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportNameWindow.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportNameWindow"/> class.
+            </summary>
+            <param name="parentControl">The parent control.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportNameWindow.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportNameWindow.OkBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the OkBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ReportNameWindow.ReportName">
+            <summary>
+            Gets or sets the name of the report.
+            </summary>
+            <value>The name of the report.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.Common">
+            <summary>
+            Common class for the OlapClientWeb.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.Common.GetLocalCubeConnectionString(System.String)">
+            <summary>
+            Gets the local cube connection string.
+            </summary>
+            <param name="cubeLocation">The cube location.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.Common.GetServerConnectionString(System.String,System.String)">
+            <summary>
+            Gets the server connection string.
+            </summary>
+            <param name="serverName">Name of the server.</param>
+            <param name="databaseName">Name of the database.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportSerializer">
+            <summary>
+            Serialize the OlapReport
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportSerializer.DeserializeObject``1(System.String)">
+            <summary>
+            Deserializes the object.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="xml">The XML.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportSerializer.SerializeObject``1(``0)">
+            <summary>
+            Serializes the object.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportSerializer.StringToUTF8ByteArray(System.String)">
+            <summary>
+            Strings to UT f8 byte array.
+            </summary>
+            <param name="pXmlString">The p XML string.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportSerializer.UTF8ByteArrayToString(System.Byte[])">
+            <summary>
+            UTs the f8 byte array to string.
+            </summary>
+            <param name="characters">The characters.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog">
+            <summary>
+            ConnectOptionDialog for creating connection string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog"/> class.
+            </summary>
+            <param name="parent">The parent.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.InitializeControlState">
+            <summary>
+            Initializes the state of the control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.okBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the okBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.Validate">
+            <summary>
+            Validates this instance.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.OnLoad(System.EventArgs)">
+            <summary>
+            </summary>
+            <param name="e"></param>
+            <override/>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ConnectOptionDialog.ConnectionString">
+            <summary>
+            Gets or sets the connection string.
+            </summary>
+            <value>The connection string.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.LoadReportsDialog">
+            <summary>
+            Dilaog for Loading Reports.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.LoadReportsDialog.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.LoadReportsDialog"/> class.
+            </summary>
+            <param name="parent">The parent.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.LoadReportsDialog.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.LoadReportsDialog.OkBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the OkBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.NewReportDialog">
+            <summary>
+            Dialog to create a New report.
+            </summary>
+            
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.NewReportDialog.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.NewReportDialog"/> class.
+            </summary>
+            <param name="parentControl">The parent control.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.NewReportDialog.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.NewReportDialog.OkBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the OkBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.NewReportDialog.ReportName">
+            <summary>
+            Gets or sets the name of the report.
+            </summary>
+            <value>The name of the report.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar">
+            <summary>
+            ToolBar of OlapClient
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar"/> class.
+            </summary>
+            <param name="host">The host.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.OnInit(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Init"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.CreateGenericControl(System.String,System.String)">
+            <summary>
+            Creates the generic control.
+            </summary>
+            <param name="id">The id.</param>
+            <param name="toolTip">The tool tip.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.CreateGenericControl(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient,System.String,System.String)">
+            <summary>
+            Creates the generic control.
+            </summary>
+            <param name="client">The Parent OlapClient.</param>
+            <param name="id">The id.</param>
+            <param name="toolTip">The tool tip.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.CreateLinkButton(System.String,System.String)">
+            <summary>
+            Creates the link button.
+            </summary>
+            <param name="toolTip">The tool tip.</param>
+            <param name="id">The id.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.CreateLinkButton(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient,System.String,System.String)">
+            <summary>
+            Creates the link button.
+            </summary>
+            <param name="client">The Parent OlapClient.</param>
+            <param name="toolTip">The tool tip.</param>
+            <param name="id">The id.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.BindGridOrChart(System.Boolean)">
+            <summary>
+            Binds the grid or chart based on its visibility.
+            </summary>
+            <param name="recreate">if set to <c>true</c> [recreate].</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.OnPreRender(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.PreRender"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.saveReportBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the SaveReportBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.LoadReportDialog">
+            <summary>
+            Gets the load report dialog.
+            </summary>
+            <value>The load report dialog.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.NewReportDialog">
+            <summary>
+            Gets the new report dialog.
+            </summary>
+            <value>The new report dialog.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.AddReportDialog">
+            <summary>
+            Gets the add report dialog.
+            </summary>
+            <value>The add report dialog.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar.RenameReportDialog">
+            <summary>
+            Gets the rename report dialog.
+            </summary>
+            <value>The rename report dialog.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar">
+            <summary>
+            OlapChart specific ToolBar
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar"/> class.
+            </summary>
+            <param name="host">The host.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar.LoadViewState(System.Object)">
+            <summary>
+            Restores view-state information from a previous request that was saved with the <see cref="M:System.Web.UI.WebControls.WebControl.SaveViewState"/> method.
+            </summary>
+            <param name="savedState">An object that represents the control state to restore.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar.SaveViewState">
+            <summary>
+            Saves any state that was modified after the <see cref="M:System.Web.UI.WebControls.Style.TrackViewState"/> method was invoked.
+            </summary>
+            <returns>
+            An object that contains the current view state of the control; otherwise, if there is no view state associated with the control, null.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapChartToolBar.OnPreRender(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.PreRender"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar">
+            <summary>
+            OlapGrid specific Toolbar
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar.LoadViewState(System.Object)">
+            <summary>
+            Restores view-state information from a previous request that was saved with the <see cref="M:System.Web.UI.WebControls.WebControl.SaveViewState"/> method.
+            </summary>
+            <param name="savedState">An object that represents the control state to restore.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar.OnPreRender(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.PreRender"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.OlapGridToolBar.SaveViewState">
+            <summary>
+            Saves any state that was modified after the <see cref="M:System.Web.UI.WebControls.Style.TrackViewState"/> method was invoked.
+            </summary>
+            <returns>
+            An object that contains the current view state of the control; otherwise, if there is no view state associated with the control, null.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.PopupLayout.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.PopupLayout"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.PopupLayout.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow">
+            <summary>
+            Dialog for Rename the report
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow.#ctor(Syncfusion.Web.UI.WebControls.Client.Olap.OlapClientToolBar)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow"/> class.
+            </summary>
+            <param name="olapClient">The olap client.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow.CreateChildControls">
+            <summary>
+            Creates the child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow.OkBtn_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Click event of the OkBtn control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow.OlapReportName(System.String)">
+            <summary>
+            Olaps the name of the report.
+            </summary>
+            <param name="m_reportName">Name of the m_report.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow.OnLoad(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:Load"/> event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.RenameReportWindow.ReportName">
+            <summary>
+            Gets or sets the name of the report.
+            </summary>
+            <value>The name of the report.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportList">
+            <summary>
+            Showing the listing of created reports.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Client.Olap.ReportList.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Client.Olap.ReportList"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Client.Olap.ReportList.Reports">
+            <summary>
+            Gets or sets the reports.
+            </summary>
+            <value>The reports.</value>
+        </member>
+    </members>
+</doc>

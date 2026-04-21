@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Calculate.Web</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.CalculateWebAssembly">
+            <summary>
+            This class holds the name of the Syncfusion.Calculate.Web assembly and provides a helper 
+            routine that helps with resolving types when loading a serialization stream and when 
+            the framework probes for assemblies by reflection. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.CalculateWebAssembly.Name">
+            <summary>
+            The full name of this assembly without version information: "Syncfusion.Calculate.Web".
+            </summary>
+        </member>
+        <member name="F:Syncfusion.CalculateWebAssembly.Assembly">
+            <summary>
+            A reference to the <see cref="T:System.Reflection.Assembly"/> for the grid assembly.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.CalculateWebAssembly.RootNamespace">
+            <summary>
+            The root namespace of this assembly. Used internally for locating resources within the assembly.
+            </summary>
+        </member>
+    </members>
+</doc>

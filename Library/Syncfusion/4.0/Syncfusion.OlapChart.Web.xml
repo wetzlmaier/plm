@@ -1,0 +1,753 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapChart.Web</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.OlapChartWebAssembly">
+            <exclude/>
+            <summary>
+            This class holds the name of the Syncfusion.Chart.Web assembly and provides a helper 
+            routine that helps with resolving types when loading a serialization stream and when 
+            the framework probes for assemblies by reflection. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OlapChartWebAssembly.Assembly">
+            <summary>
+            A reference to the <see cref="T:System.Reflection.Assembly"/> for the Chart assembly.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OlapChartWebAssembly.Name">
+            <exclude/>
+            <summary>
+            The full name of this assembly without version information: "Syncfusion.Chart.Web"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.OlapChartWebAssembly.RootNamespace">
+            <summary>
+            The root namespace of this assembly. Used internally for locating resources within the assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.OlapChartWebAssembly.AssemblyResolver(System.Object,System.ResolveEventArgs)">
+            <summary>
+            This delegate helps with resolving types and can be used as a eventhandler
+            for a <see cref="E:System.AppDomain.AssemblyResolve"/> event.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The event data with information about the type.</param>
+            <returns>A reference to the assembly where the type is located.</returns>
+            <remarks>
+            Use this handler when reading back types from a serialization stread
+            saved with an earlier version of this assembly.
+            </remarks>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs">
+            <summary>
+            Specifies the DrillDownEvent in OLAPChart ASP.NET control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs.#ctor(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs"/> class.
+            </summary>
+            <param name="pivotcellDescriptor">The pivotcell descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs.PivotCellDescriptor">
+            <summary>
+            Gets or sets the PivotCellDescriptor which contains the cell information. See also <see cref="P:Syncfusion.Web.UI.WebControls.Chart.Olap.DrillDownEventArgs.PivotCellDescriptor"/> class.
+            </summary>
+            <value>The member.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.DataManagerCachingMode">
+            <summary>
+            DataManagerCachingMode
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Chart.Olap.DataManagerCachingMode.ViewState">
+            <summary>
+            Caching will be done in ViewState
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Chart.Olap.DataManagerCachingMode.Session">
+            <summary>
+            Caching will be done in Session
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Chart.Olap.DataManagerCachingMode.None">
+            <summary>
+            Caching will be disabled
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart">
+            <summary>
+            Essential OlapChart services extends the Syncfusion Chart Control to assist the
+            business analyst for charting the OLAP data.
+            </summary>
+            <remarks>
+            <para>The ChartControl lets you create enterprise level charts with support for
+            numerous chart types like Column, Stacking Column, StackingColumn100, Bar, Stacking Bar,
+            StackingBar100, Line , Spline, RotatedSpline, StepLine, Area , StackingArea, SplineArea, 
+            StepArea, Funnel, Pyramid, pie and multiple pie charts. The chart control has a built in
+            "nice range calculation" engine which will automatically determine the
+            appropriate ranges for the axes based on the series data. Chart readily supports
+            rendering multiple series.</para>
+            <para> The default Legend renders some default <see cref="T:Syncfusion.Windows.Forms.Chart.ChartLegendItem">ChartLegendItem</see>s representing each series in the
+            chart. You can add custom legends to the chart through the Legends collection.
+            You can add custom legend items to the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.ChartWebLegend">ChartWebLegend</see> instance through the collection. </para>
+            <para> There is also a default ChartTitle and the
+            ability to add multiple titles through the Titles collection. </para>
+            <para>The look and feel of the plot can also be customized through the <see cref="T:Syncfusion.Windows.Forms.Chart.ChartArea">ChartArea</see> property.</para>
+            <para>The chart images are by default first saved as an image in disk and then
+            referenced from the generated html. This might however be undesirable in many
+            circumstances and you might instead want to use a custom http handler to avoid
+            writing out chart image files. This can be done using the OutputFormat
+            property.</para>
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.Finalize">
+            <summary>
+            Finalizes an instance of the OlapChart class.  
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.AddRandomOlapData">
+            <summary>
+            Adds the random count of series and random points to them.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.Chartseries_PrepareStyle(System.Object,Syncfusion.Windows.Forms.Chart.ChartPrepareStyleInfoEventArgs)">
+            <summary>
+            Handles the PrepareStyle event of the chartseries control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="args">The <see cref="T:Syncfusion.Windows.Forms.Chart.ChartPrepareStyleInfoEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ConvertToBitMap(System.Byte[])">
+            <summary>
+            Converts to bitmap.
+            </summary>
+            <param name="m_bitmapData">The m_bitmap data.</param>
+            <returns>The bitmap data.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ConvertToBitmapData(System.Drawing.Bitmap)">
+            <summary>
+            Converts to bitmap data.
+            </summary>
+            <param name="m_bitmap">The m_bitmap.</param>
+            <returns>The byte data.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.DataBind">
+            <summary>
+            Binds a data source to the invoked server control and all its child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.EnsureChartStyleDialog">
+            <summary>
+            Ensures the creation of chart style dialog box.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.DisplayOLAPLabels(Syncfusion.Olap.Engine.PivotEngine)">
+            <summary>
+            Displays the OLAP labels.
+            </summary>
+            <param name="pivotEngine">The pivot engine <see cref="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.PivotEngine"/>.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToImage(System.String)">
+            <summary>
+            Export the OLAP Chart to the new image format that the user specified.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToDoc(System.String)">
+            <summary>
+            Export the OLAP Chart to the new document that the user specified.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToPdf(System.String)">
+            <summary>
+            Exports the OLAP Chart into PDF.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToExcel(System.String)">
+            <summary>
+            Exports the OLAP Chart into Excel.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToTemplateDoc(System.String)">
+            <summary>
+            Exports the into template document, in which the chart image is replaced by the default marker string("#BI_CHART_PLACEHOLDER#").
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToTemplateDoc(Syncfusion.DocIO.DLS.WordDocument)">
+            <summary>
+            Exports the OLAP Chart into an existing template document, in which the chart image is replaced by the default marker string("#BI_CHART_PLACEHOLDER#").
+            </summary>
+            <param name="document">The document.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToCsv(System.String)">
+            <summary>
+            Exports the OLAP Chart into CSV.
+            </summary>
+            <param name="filename"></param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.Print">
+            <summary>
+            Print the OLAP Chart.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToTemplateDoc(Syncfusion.DocIO.DLS.WordDocument,System.String)">
+            <summary>
+            Exports the OLAP Chart into a template document, in which the chart image is replaced by the given marker string.
+            </summary>
+            <param name="document">The document.</param>
+            <param name="marker String">The marker string.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ExportToTemplateDoc(System.String,System.String)">
+            <summary>
+            Exports the OLAP chart into a template document, in which the chart image is replaced by the given marker string.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+            <param name="marker String">The marker string.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.GetChartAppearanceDetails">
+            <summary>
+            Gets the chart appearance details to the <see cref="T:Syncfusion.Olap.Reports.ChartAppearanceSettings"/> class.
+            </summary>
+            <returns>The object containig the appearance property of the chart</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.GetChartImage">
+            <summary>
+            Gets the chart image.
+            </summary>
+            <returns>The bitmap data.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.GetChartImage(Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart)">
+             <summary>
+             Draws the chart image.
+             </summary>
+            <returns>The bitmap data.</returns>   
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.GetFromViewState(System.String,System.Object)">
+            <summary>
+            Gets the state of from view.
+            </summary>
+            <param name="name">Get OlapDataManager object.</param>
+            <param name="defValue">The def value.</param>
+            <returns>Cube Model object</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.LoadChartData(Syncfusion.Olap.Engine.PivotEngine)">
+            <summary>
+            Loads the chart data.
+            </summary>
+            <param name="pivotEngine">The pivot engine <see cref="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.PivotEngine"/>.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.LoadViewState(System.Object)">
+            <summary>
+            Load the OlapDataManager from the View State
+            </summary>
+            <param name="savedState">Load Cube Model object</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OlapChart_DrillUpDownClick(System.Object,Syncfusion.Web.UI.WebControls.Chart.DrillUpDownEventArg)">
+            <summary>
+            Fired when drill up and down the OLAP Labels<see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel"/>
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">Drill Up Down Event</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OnLoad(System.EventArgs)">
+            <summary>
+            This method supports the .NET Framework infrastructure and is not intended to be used directly from your code. 
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OnPreRender(System.EventArgs)">
+            <summary>
+            Gets the advertisement information for rendering by looking up the file data or calling the user event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OnUnload(System.EventArgs)">
+            <summary>
+            Raises the <see cref="E:System.Web.UI.Control.Unload"/> event.
+            </summary>
+            <param name="e">An <see cref="T:System.EventArgs"/> object that contains event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.SaveViewState">
+            <summary>
+            Saves the state of the chart in-order to refer or reload it in future.
+            </summary>
+            <returns>ViewState object</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.SetChartApperanceDetails(Syncfusion.Olap.Reports.ChartAppearanceSettings)">
+            <summary>
+            Sets the chart apperance details from the <see cref="T:Syncfusion.Olap.Reports.ChartAppearanceSettings"/> class.
+            </summary>
+            <param name="chartAppearance">The chart appearance.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.RaiseRefreshPagerEvent">
+            <summary>
+            Raises the refresh pager event.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.AfterDrillUpDown">
+            <summary>
+            Occurs after drill up/down operation on clicking the expander button.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ChartAppearance">
+            <summary>
+            Gets or sets the chart appearance. In-order to know the current appearance of the chart this property is inherited.
+            </summary>
+            <remarks>
+            See also <see cref="T:Syncfusion.Olap.Reports.ChartAppearanceSettings"/> class.
+            </remarks>
+            <value>The chart appearance.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ChartSeriesType">
+            <summary>
+            Gets or sets the chart type that is to be rendered. Chart types like Column, Stacking Column, StackingColumn100, Bar, Stacking Bar,
+            StackingBar100, Line , Spline, RotatedSpline, StepLine, Area , StackingArea, SplineArea, StepArea, Funnel, Pyramid, Pie and Multiple Pie charts are supported. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ResourceManager">
+            <summary>
+            Gets the resource manager for localization purpose.
+            </summary>
+            <value>The resource manager.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.uniqueName">
+            <summary>
+            Gets and sets the unique name of the member        
+            </summary>        
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.DisplayText">
+            <summary>        
+            This is for internal purpose, used to show or hide the display text over each chart series.
+            </summary>
+            <value><c>true</c> if [display text]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.IsHorizontal">
+            <summary>
+            Gets or sets a value indicating whether the chart series is of bar type.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is of bar type; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.LabelBackColor">
+            <summary>
+            Gets or sets the color of the label back. The backcolor of the grouping label can be set accordingly.  
+            </summary>
+            <value>The color of the label back.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.LabelFont">
+            <summary>
+            Gets or sets the label font. The font for the grouping label text can be set according to the value.
+            </summary>
+            <value>The label font.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.LabelForeColor">
+            <summary>
+            Gets or sets the color of the label fore. The forecolor of the grouping label can be set accordingly.  
+            </summary>
+            <value>The color of the label fore.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.LabelsBorderColor">
+            <summary>
+            Gets or sets the color of the label border. The border color of the grouping label can be set accordingly.  
+            </summary>
+            <value>The color of the label border.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OlapChartStyleDialog">
+            <summary>
+            A dialogbox to set the appearance of the chart. 
+            </summary>
+            <remarks>
+            See also <see cref="!:OlapChartStyleDialogBox"/> class to know the complete layout of the dialogbox, properties inherited 
+            as well as the events raised for setting the appearance of the chart.
+            </remarks>
+            <value>The chart style DialogBox.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OlapChartSymbolShape">
+            <summary>
+            This is for internal purpose, used to show or hide the chart symbol above each chart series.
+            </summary>
+            <value>The olap chart symbol shape is set.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OlapDataManager">
+            <summary>
+            Gets or sets the cube model. This property would act as a connectivity between the front and back end 
+            inorder to obtain relevant data from the database and form a cube like structure, which is accessed by  
+            the user based on their report.
+            </summary>
+            <remarks> 
+            See also <see cref="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.OlapDataManager"/> 
+            </remarks>
+            <value>The cube model.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.PivotEngine">
+            <summary>
+            Gets or sets the pivot engine. Based on the current report, the relevant data are contained in this property.
+            </summary>
+            <value>The pivot engine.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ShowStyleDialog">
+            <summary>
+            To show or hide the chart style dialog box inorder to set the chart appearance.
+            </summary>
+            <value><c>true</c> if [show style dialog]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.IsDataTableBinding">
+            <summary>
+            Gets or sets a value indicating whether this instance is data table binding.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is data table binding; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ShowValueTooltip">
+            <summary>
+            Gets or sets a value indicating whether to show value tooltip or not. This tooltip shows the complete information of each chart series 
+            when the mouse pointer is placed over them.  
+            </summary>
+            <value><c>true</c> if [show value tooltip]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.ForceLabelReadability">
+             <summary>
+            Enabling and Disabling the ForceLabelReadability property makes the chart scrolling to be enabled and disabled in olapchart
+             </summary>
+             <value><c>true</c> if [ForceLabelReadability]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.DataManagerCachingMode">
+            <summary>
+            Gets or sets the data manager caching mode.
+            </summary>
+            <value>The data manager caching mode.</value>
+        </member>
+        <member name="E:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.Syncfusion#Olap#IPageableControl#RefreshPager">
+            <summary>
+            Occurs when pager gets refreshed.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart.AfterDrillUpDownHandler">
+            <summary>
+            Delegate written for drill up/down event when expander button is clicked.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel">
+            <summary>
+            OLAPLabels to show the row or column values in PrimaryYAxis or PrimaryXAxis respectively.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel.#ctor(System.Double,System.Double,System.Int32,Syncfusion.Olap.Engine.PivotCellDescriptor,Syncfusion.Windows.Forms.Chart.ChartAxis,System.Boolean,System.Boolean,System.String,System.Drawing.Font)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel"/> class.
+            </summary>
+            <param name="start">The start.</param>
+            <param name="end">The end value.</param>
+            <param name="level">The level element.</param>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <param name="axis">The Primary X axis.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel.AppendLabels">
+            <summary>
+            Appends the labels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel.BorderColor">
+            <summary>
+            Gets or sets the color of the grouping label border.
+            </summary>
+            <value>The color of the border.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel.LabelTextFitMode">
+            <summary>
+            Gets or sets the label text fit mode. Default is Shrink. See also <see cref="T:Syncfusion.Windows.Forms.Chart.ChartAxisGroupingLabelTextFitMode"/>.
+            </summary>
+            <value>The label text fit mode.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel.RowCount">
+            <summary>
+            Gets or sets the row count.
+            </summary>
+            <value>The row count.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapLabel.PositionInfo">
+            <summary>
+            Gets or sets the position infomation.
+            </summary>
+            <value>The position infomation.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout">
+            <summary>
+            Panel designed for the layout of the controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.#ctor(Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChart,System.String,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="!:AppearanceLayout"/> class.
+            </summary>
+            <param name="panelHeader1">The header text for Panel 1.</param>
+            <param name="panelHeader2">The header text for Panel 2.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.BottomRowBottomColumn">
+            <summary>
+            Gets or sets the bottom row bottom column.
+            </summary>
+            <value>The bottom row bottom column.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.BottomRowCenterColumn">
+            <summary>
+            Gets or sets the bottom row center column.
+            </summary>
+            <value>The bottom row center column.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.BottomRowTopColumn">
+            <summary>
+            Gets or sets the bottom row top column.
+            </summary>
+            <value>The bottom row top column.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.TopRowBottomColumn">
+            <summary>
+            Gets or sets the top row bottom column.
+            </summary>
+            <value>The top row bottom column.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.TopRowCenterColumn">
+            <summary>
+            Gets or sets the top row center column.
+            </summary>
+            <value>The top row center column.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout.TopRowTopColumn">
+            <summary>
+            Gets or sets the top row top column.
+            </summary>
+            <value>The top row top column.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog">
+            <summary>
+            A dialogbox to set the appearance of the chart.
+            </summary>
+            <remarks>
+            The dialog box contains chart appearance properties such as ChartSeriesType, ChartPaletteStyle, LegendsPlacement, 
+            LegendRepresentation, Legend Visibility, BackInterior, ChartInterior, ChartSymbolShape, DispalyText, ShowExpanders, Font Style in X and Y axis.
+            Each of these properties fall under its corresponding category namely Chart, Appearance, Point Labels and Axis Labels. The chart appearance changes
+            as the properties changes.
+            The layout is set basically for the dialogbox by the ChartStyleLayout <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.ChartStyleLayout"/> class to enhance the dialogbox appearance.
+            </remarks>
+            [DesignTimeVisible(false)]
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:OlapChartProperties"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.InitialControlSettings">
+            <summary>
+            Initial settings for the controls which are contained inside the dialogbox. 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.GetLocalizeString(System.String)">
+            <summary>
+            Gets the localize string.
+            </summary>
+            <param name="key">The key.</param>
+            <returns>The value corresponding to the key is returned in string format</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.InitializeChartDialog">
+            <summary>
+            Initializes the chart dialog. Sets the outline for the dialogbox appearance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.LegendAlignment">
+            <summary>
+            Sets the row and column count according to the legend position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.m_okButton_Click(System.Object,System.EventArgs)">
+            <summary>
+            Handles the OK button event of the OlapChartProperties control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.OnLoad(System.EventArgs)">
+            <summary>
+            This method supports the .NET Framework infrastructure and is not intended to be used directly from your code. 
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.OnPreRender(System.EventArgs)">
+            <summary>
+            Gets the advertisement information for rendering by looking up the file data or calling the user event.
+            </summary>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.RegisterScripts">
+            <summary>
+            Registers the script inorder to invoke the functions contained and process it at the client-side.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.SetCurrentAppearance">
+            <summary>
+            Sets the current chart values into the corresponding control when its loaded.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.IsBarType">
+            <summary>
+            Gets or sets a value indicating whether the chart series is of bar type.
+            </summary>
+            <value> <c>true</c> if this instance is of bar type; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.OlapChart">
+            <summary>
+            Gets or sets the olap chart. See also <see cref="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartStyleDialog.OlapChart"/> class.
+            </summary>
+            <value>The olap chart.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.StyleDropDownList">
+            <summary>
+            Creating a custom drop-down list control with default properties.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.StyleLabel">
+            <summary>
+            Creating a custom label control with default properties.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor">
+            <summary>
+            OlapClientStateCompressor to compress the viewstate
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor.CompressData(System.IO.MemoryStream)">
+            <summary>
+            Compresses the data.
+            </summary>
+            <param name="strSerialize">The string to serialize.</param>
+            <returns>The serialized data is returned in string format.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor.ConvertObjectFromString(System.String)">
+            <summary>
+            Converts the object from string.
+            </summary>
+            <param name="sData">The string data.</param>
+            <returns>Returns the serialized data as object.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor.ConvertObjectToString(System.Object)">
+            <summary>
+            Converts the object to string.
+            </summary>
+            <param name="obj">The object.</param>
+            <returns>Returns the serialized data as string.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor.DecompressData(System.String)">
+            <summary>
+            Decompresses the data.
+            </summary>
+            <param name="sData">The string data.</param>
+            <returns>The de-serialized data is returned in stream format.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor.DeserializeWrapperModel(System.String)">
+            <summary>
+            Deserializes the wrapper model.
+            </summary>
+            <param name="serializedData">The serialized data.</param>
+            <returns>Returns the serialized data as object.</returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapClientStateCompressor.SerializeModel(System.Object)">
+            <summary>
+            Serializes the model.
+            </summary>
+            <param name="model">The model.</param>
+            <returns>Returns the serialized data as string.</returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner">
+            <summary>
+            Appearance of the OLAPChart ASP.NET control at the designer portion of Visual Studio.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.Dispose(System.Boolean)">
+            <summary>
+            Releases the unmanaged resources that are used by the <see cref="T:System.Web.UI.Design.HtmlControlDesigner"/> object and optionally releases the managed resources.
+            </summary>
+            <param name="disposing">true to release both managed and unmanaged resources; false to release only unmanaged resources.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.OnSetParent">
+            <summary>
+            Provides a way to perform additional processing when the associated control is attached to a parent control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.OnComponentChanged(System.Object,System.ComponentModel.Design.ComponentChangedEventArgs)">
+            <summary>
+            Called when the associated control changes.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="ce">A <see cref="T:System.ComponentModel.Design.ComponentChangedEventArgs"/> object that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.RegisterHttpHandler">
+            <summary>
+            Registers the HTTP handler.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.Action">
+            <summary>
+            Gets the action.
+            </summary>
+            <value>The action.</value>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.OlapChartDesigner.OlapChart">
+            <summary>
+            Gets the olap chart control.
+            </summary>
+            <value>The olap chart.</value>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager">
+            <summary>
+            Access the resource file for localization support. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager.DefaultResource">
+            <summary>
+            Indicates the resource holding the localization content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager.#ctor(System.Web.UI.Page)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager"/> class.
+            </summary>
+            <param name="page">The page.</param>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Chart.Olap.Resources.OlapChartResourceManager.ResourceKey">
+            <summary>
+            Gets the resource key.
+            </summary>
+            <value>The resource key.</value>
+        </member>
+    </members>
+</doc>

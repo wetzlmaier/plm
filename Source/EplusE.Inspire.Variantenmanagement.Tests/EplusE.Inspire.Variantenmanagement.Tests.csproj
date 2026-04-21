@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{069F06B7-C1A0-4A51-A7E7-A22C69CC36F3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EplusE.Inspire.Variantenmanagement.Tests</RootNamespace>
+    <AssemblyName>EplusE.Inspire.Variantenmanagement.Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{3AC096D0-A1C2-E12C-1390-A8335801FDAB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>true</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>true</CodeAnalysisFailOnMissingRules>
+    <OutputPath>bin\x86\Release\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevZest.SplitContainer">
+      <HintPath>..\..\Library\SplitContainer\SplitContainer\bin\Debug\DevZest.SplitContainer.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework">
+      <HintPath>..\..\Library\EntityFramework.5.0.0\lib\net40\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="GalaSoft.MvvmLight.Extras.WPF4, Version=3.0.0.19993, Culture=neutral, PublicKeyToken=1673db7d5906b0ad, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\MVVM Light\GalaSoft.MvvmLight.Extras.WPF4.dll</HintPath>
+    </Reference>
+    <Reference Include="GalaSoft.MvvmLight.WPF4, Version=3.0.0.19994, Culture=neutral, PublicKeyToken=63eb5c012e0b3c1c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\MVVM Light\GalaSoft.MvvmLight.WPF4.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <CodeAnalysisDependentAssemblyPaths Condition=" '$(VS100COMNTOOLS)' != '' " Include="$(VS100COMNTOOLS)..\IDE\PrivateAssemblies">
+      <Visible>False</Visible>
+    </CodeAnalysisDependentAssemblyPaths>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ProduktViewModelTest.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MasterDataViewModelTest.cs" />
+    <Compile Include="CompositionTest.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EplusE.Inspire.BusinessLogic.Tests\EplusE.Inspire.BusinessLogic.Tests.csproj">
+      <Project>{578C3C74-4FA2-42CD-BD7B-819666DE84C0}</Project>
+      <Name>EplusE.Inspire.BusinessLogic.Tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.BusinessLogic\EplusE.Inspire.BusinessLogic.csproj">
+      <Project>{D581AADD-AEF2-4586-BFB8-EDC4829E071F}</Project>
+      <Name>EplusE.Inspire.BusinessLogic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Common\EplusE.Inspire.Common.csproj">
+      <Project>{74F0A212-5216-4C5A-9DE6-75760DBEFA4E}</Project>
+      <Name>EplusE.Inspire.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Controls\EplusE.Inspire.Controls.csproj">
+      <Project>{71B56811-BE5F-4DAE-A2BB-E41AC2832139}</Project>
+      <Name>EplusE.Inspire.Controls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DataAccess.EntityFramework.Tests\EplusE.Inspire.DataAccess.EntityFramework.Tests.csproj">
+      <Project>{95D34F97-D139-4DDE-8DA9-71C6068F6890}</Project>
+      <Name>EplusE.Inspire.DataAccess.EntityFramework.Tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DataAccess.EntityFramework\EplusE.Inspire.DataAccess.EntityFramework.csproj">
+      <Project>{25B4065A-B0E1-48D9-A49C-005DBB20E7AA}</Project>
+      <Name>EplusE.Inspire.DataAccess.EntityFramework</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DataAccess.Tests\EplusE.Inspire.DataAccess.Tests.csproj">
+      <Project>{12C458B7-E24E-4A1B-B45E-0FED688408C3}</Project>
+      <Name>EplusE.Inspire.DataAccess.Tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DataAccess\EplusE.Inspire.DataAccess.csproj">
+      <Project>{8C7E788B-342F-4C5A-9129-315D50ABEE4F}</Project>
+      <Name>EplusE.Inspire.DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DomainModel.EntityFramework\EplusE.Inspire.DomainModel.EntityFramework.csproj">
+      <Project>{06923115-E669-4606-98FC-3E6E19255B06}</Project>
+      <Name>EplusE.Inspire.DomainModel.EntityFramework</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DomainModel\EplusE.Inspire.DomainModel.csproj">
+      <Project>{2B3773D8-EA14-487B-BE75-962FBB77581C}</Project>
+      <Name>EplusE.Inspire.DomainModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Mvvm.Tests\EplusE.Inspire.Mvvm.Tests.csproj">
+      <Project>{449430F5-EF3F-46EA-A858-3F7A265E15C8}</Project>
+      <Name>EplusE.Inspire.Mvvm.Tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Mvvm\EplusE.Inspire.Mvvm.csproj">
+      <Project>{2ECFDE07-9CDE-4F47-9AEA-9DA7CFD0E9FD}</Project>
+      <Name>EplusE.Inspire.Mvvm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Variantenmanagement\EplusE.Inspire.Variantenmanagement.csproj">
+      <Project>{2DDD0230-1DCD-4BC4-8F84-A8253EFB147E}</Project>
+      <Name>EplusE.Inspire.Variantenmanagement</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

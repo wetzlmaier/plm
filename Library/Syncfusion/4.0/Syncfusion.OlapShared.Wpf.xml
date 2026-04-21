@@ -1,0 +1,987 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapShared.WPF</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Windows.Shared.Olap.DataSource">
+            <summary>
+            Datasource class holds connection information for UI element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.GetConnectionName(System.Windows.DependencyObject)">
+            <summary>
+            Gets the name of the connection.
+            </summary>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.SetConnectionName(System.Windows.DependencyObject,System.String)">
+            <summary>
+            Sets the name of the connection.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.DataSource.ConnectionNameProperty">
+            <summary>
+            ConnectionNameProperty holds the connection name information of the Datasource class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.GetConnectionString(System.Windows.DependencyObject)">
+            <summary>
+            Gets the connection string.
+            </summary>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.SetConnectionString(System.Windows.DependencyObject,System.String)">
+            <summary>
+            Sets the connection string.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.DataSource.ConnectionStringProperty">
+            <summary>
+            ConnectionStringProperty holds the connection string information of the DataSource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.GetDataManagerName(System.Windows.DependencyObject)">
+            <summary>
+            Gets the name of the data manager.
+            </summary>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.SetDataManagerName(System.Windows.DependencyObject,System.String)">
+            <summary>
+            Sets the name of the data manager.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.DataSource.DataManagerNameProperty">
+            <summary>
+            DataManagerNameProperty holds the shared data manager name of the DataSource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.OnConnectionStringChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [connection string changed].
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DataSource.OnConnectionNameChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [connection name changed].
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.SharedDataManagers">
+            <summary>
+            SharedDataManagers holds collection of data manager inoformation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.SharedDataManagers.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.SharedDataManagers"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.SharedDataManagers.Dispose">
+            <summary>
+            Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.SharedDataManagers.Instance">
+            <summary>
+            Gets the instance.
+            </summary>
+            <value>The instance.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.SharedDataManagers.DataManagers">
+            <summary>
+            Gets or sets the data managers.
+            </summary>
+            <value>The data managers.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.DataManager">
+            <summary>
+            DataManager class holds OLAP data manager information.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DataManager.OlapDataManager">
+            <summary>
+            Gets or sets the olap data manager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DataManager.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.CategoricalAxis">
+            <summary>
+            Categorical elements.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.IAxisElements">
+            <summary>
+            Repesents the each type of elements in an axis.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.IAxisElements.ReportDimensionElements">
+            <summary>
+            Gets or sets the report dimension elements.
+            </summary>
+            <value>The report dimension elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.IAxisElements.ReportMeasureElements">
+            <summary>
+            Gets or sets the report measure elements.
+            </summary>
+            <value>The report measure elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.IAxisElements.ReportKpiElements">
+            <summary>
+            Gets or sets the report kpi elements.
+            </summary>
+            <value>The report kpi elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.CategoricalAxis.ReportDimensionElements">
+            <summary>
+            Gets or sets the report dimension elements.
+            </summary>
+            <value>The report dimension elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.CategoricalAxis.ReportMeasureElements">
+            <summary>
+            Gets or sets the report measure elements.
+            </summary>
+            <value>The report measure elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.CategoricalAxis.ReportKpiElements">
+            <summary>
+            Gets or sets the report kpi elements.
+            </summary>
+            <value>The report kpi elements.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ChildMember">
+            <summary>
+            Child member of the excluded member. It can be a child member of a child member.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ChildMember.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.ChildMember"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ChildMember.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ChildMember.ChildMembers">
+            <summary>
+            Gets or sets the child members.
+            </summary>
+            <value>The child members.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ChildMembers">
+            <summary>
+            Colleciton of excluded child members.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ExcludedMember">
+            <summary>
+            Contains member element of a level.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.IReportDimensionElement">
+            <summary>
+            Describes a dimension.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.IReportDimensionElement.DimensionName">
+            <summary>
+            Gets or sets the name of the dimension.
+            </summary>
+            <value>The name of the dimension.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.IReportDimensionElement.HierarchyName">
+            <summary>
+            Gets or sets the name of the hierarchy.
+            </summary>
+            <value>The name of the hierarchy.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.IReportDimensionElement.LevelName">
+            <summary>
+            Gets or sets the name of the level.
+            </summary>
+            <value>The name of the level.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ExcludedMember.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:Member"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ExcludedMember.DimensionName">
+            <summary>
+            Gets or sets the name of the dimension.
+            </summary>
+            <value>The name of the dimension.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ExcludedMember.HierarchyName">
+            <summary>
+            Gets or sets the name of the hierarchy.
+            </summary>
+            <value>The name of the hierarchy.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ExcludedMember.LevelName">
+            <summary>
+            Gets or sets the name of the level.
+            </summary>
+            <value>The name of the level.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ExcludedMember.MemberName">
+            <summary>
+            Gets or sets the name of the member.
+            </summary>
+            <value>The name of the member.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ExcludedMember.ChildMembers">
+            <summary>
+            Gets or sets the child members.
+            </summary>
+            <value>The child members.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ExcludedMembers">
+            <summary>
+            Contains a list of member elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ExcludedMembers.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:Members"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.Report">
+            <summary>
+            Configures the report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.Report.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.Report"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Report.CategoricalAxis">
+            <summary>
+            Gets or sets the categorical axis.
+            </summary>
+            <value>The categorical axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Report.SeriesAxis">
+            <summary>
+            Gets or sets the report measure elements.
+            </summary>
+            <value>The report measure elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Report.SlicerAxis">
+            <summary>
+            Gets or sets the report kpi elements.
+            </summary>
+            <value>The report kpi elements.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ReportDimensionElement">
+            <summary>
+            Contains the report element such as dimension, hierarchy, level and members
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ReportDimensionElement.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:ReportElements"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportDimensionElement.DimensionName">
+            <summary>
+            Gets or sets the name of the dimension.
+            </summary>
+            <value>The name of the dimension.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportDimensionElement.HierarchyName">
+            <summary>
+            Gets or sets the name of the hierarchy.
+            </summary>
+            <value>The name of the hierarchy.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportDimensionElement.LevelName">
+            <summary>
+            Gets or sets the name of the level.
+            </summary>
+            <value>The name of the level.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportDimensionElement.ExcludedMembers">
+            <summary>
+            Gets or sets the member.
+            </summary>
+            <value>The member.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ReportDimensionElements">
+            <summary>
+            Collection of report element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ReportDimensionElements.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:ReportElements"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ReportKpiElement">
+            <summary>
+            Describes a KPI element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ReportKpiElement.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.ReportKpiElement"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportKpiElement.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportKpiElement.ShowKPIGoal">
+            <summary>
+            Gets or sets a value indicating whether [show KPI goal].
+            </summary>
+            <value><c>true</c> if [show KPI goal]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportKpiElement.ShowKPIStatus">
+            <summary>
+            Gets or sets a value indicating whether [show KPI status].
+            </summary>
+            <value><c>true</c> if [show KPI status]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportKpiElement.ShowKPITrend">
+            <summary>
+            Gets or sets a value indicating whether [show KPI trend].
+            </summary>
+            <value><c>true</c> if [show KPI trend]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportKpiElement.ShowKPIValue">
+            <summary>
+            Gets or sets a value indicating whether [show KPI value].
+            </summary>
+            <value><c>true</c> if [show KPI value]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ReportKpiElements">
+            <summary>
+            Contains the collection of KPI elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ReportKpiElements.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.ReportKpiElements"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ReportMeasureElement">
+            <summary>
+            Describes a measure element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ReportMeasureElement.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.ReportMeasureElement"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.ReportMeasureElement.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ReportMeasureElements">
+            <summary>
+            Collection of measure element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.ReportMeasureElements.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.ReportMeasureElements"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.SlicerAxis">
+            <summary>
+            Describes slicer elements.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.SlicerAxis.ReportDimensionElements">
+            <summary>
+            Gets or sets the report dimension elements.
+            </summary>
+            <value>The report dimension elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.SlicerAxis.ReportMeasureElements">
+            <summary>
+            Gets or sets the report measure elements.
+            </summary>
+            <value>The report measure elements.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.SlicerAxis.ReportKpiElements">
+            <summary>
+            Gets or sets the report kpi elements.
+            </summary>
+            <value>The report kpi elements.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.DelegateCommand`1">
+            <summary>
+            Delegate command to interact with the binding command.
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ISuppressCommand">
+            <summary>
+            Used for suppressing the object parameter in ICommand interface.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.#ctor(System.Action)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.DelegateCommand`1"/> class.
+            </summary>
+            <param name="executeMethod">The execute method.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.#ctor(System.Action,System.Func{System.Boolean})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.DelegateCommand`1"/> class.
+            </summary>
+            <param name="executeMethod">The execute method.</param>
+            <param name="CanExecute">The can execute.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.CanExecute(System.Object)">
+            <summary>
+            Defines the method that determines whether the command can execute in its current state.
+            </summary>
+            <param name="parameter">Data used by the command.  If the command does not require data to be passed, this object can be set to null.</param>
+            <returns>
+            true if this command can be executed; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.Execute(System.Object)">
+            <summary>
+            Defines the method to be called when the command is invoked.
+            </summary>
+            <param name="parameter">Data used by the command.  If the command does not require data to be passed, this object can be set to null.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.CanExecute">
+            <summary>
+            Determines whether this instance can execute.
+            </summary>
+            <returns>
+            	<c>true</c> if this instance can execute; otherwise, <c>false</c>.
+            </returns>
+            <remarks>
+                This one is a suppress implementation of CanExecute in ICommand.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.Execute">
+            <summary>
+            Executes this instance.
+            </summary>
+            <remarks>
+                This one is a suppress implementation of Execute in ICommand.
+            </remarks>
+        </member>
+        <member name="E:Syncfusion.Windows.Shared.Olap.DelegateCommand`1.CanExecuteChanged">
+            <summary>
+            Occurs when changes occur that affect whether or not the command should execute.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.DesignerSettings">
+            <summary>
+            Creates and maintains the desinger settings for the control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DesignerSettings.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.DesignerSettings"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DesignerSettings.HadValidReport">
+            <summary>
+            Hads the valid report.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DesignerSettings.GetOlapReport">
+            <summary>
+            Gets the olap report.
+            </summary>
+            <returns>Returns the olap report for the current report.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DesignerSettings.GenerateAxisElements(Syncfusion.Windows.Shared.Olap.IAxisElements)">
+            <summary>
+            Generates the axis elements. Processes the given axis and generates items collection for the axis.
+            </summary>
+            <param name="axis">The axis.</param>
+            <returns>Returns the axis elements.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DesignerSettings.ProcessDimension(Syncfusion.Windows.Shared.Olap.ReportDimensionElement)">
+            <summary>
+            Processes the dimension.
+            </summary>
+            <param name="reportDimensionElement">The report dimension element.</param>
+            <returns>Returns olap report dimension element.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.DesignerSettings.ProcessDimension(Syncfusion.Windows.Shared.Olap.ReportDimensionElement,Syncfusion.Windows.Shared.Olap.ExcludedMembers)">
+            <summary>
+            Processes the dimension.
+            </summary>
+            <param name="reportDimensionElement">The report dimension element.</param>
+            <param name="excludedMembers">The excluded members.</param>
+            <returns>Returns olap report dimension element.</returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DesignerSettings.ConnectionString">
+            <summary>
+            Gets or sets the connection string.
+            </summary>
+            <value>The connection string.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DesignerSettings.CurrentCubeName">
+            <summary>
+            Gets or sets the name of the current cube.
+            </summary>
+            <value>The name of the current cube.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DesignerSettings.ConnectionMode">
+            <summary>
+            Gets or sets the connection mode.
+            </summary>
+            <value>The connection mode.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DesignerSettings.Report">
+            <summary>
+            Gets or sets the report.
+            </summary>
+            <value>The report.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.DesignerSettings.IsValidConnectionString">
+            <summary>
+            Gets a value indicating whether this instance is valid connection string.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is valid connection string; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.ConnectionMode">
+            <summary>
+            Specifies the connection type to be used.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.ConnectionMode.None">
+            <summary>
+            Default value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.ConnectionMode.OfflineCube">
+            <summary>
+            Connect to an Offline cube.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.ConnectionMode.CustomServer">
+            <summary>
+            Connect using a server using connection string.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.ConnectionMode.RawString">
+            <summary>
+            Connect using the given raw connection string.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.FilterSortDialog">
+            <summary>
+            Interaction logic for FilterSortDialog.xaml
+            </summary>
+            <summary>
+            FilterSortDialog
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.FilterSortDialog.columnString">
+            <summary>
+            Column string which should be appended while loading the Window
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.FilterSortDialog.rowString">
+            <summary>
+            Row string which should be appended while loading the Window
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.#ctor(Syncfusion.Olap.Manager.IOlapDataManager,Syncfusion.Olap.Reports.AxisPosition,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.FilterSortDialog"/> class.
+            </summary>
+            <param name="cubeModel">The cube model which is used to default combos</param>
+            <param name="axis">The Axis position of the filter elements</param>
+            <param name="isFilter">bool value which is used to set the categorial or series element
+            property</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.FilterSortDialog.MetaTreeNodesProperty">
+            <summary>
+            Gets the Metatreenodes property from the parent Window
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.LoadValuesFromOlapDataManager">
+            <summary>
+            Loads the values from cube model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.IsDouble(System.String)">
+            <summary>
+            Determines whether the specified string is double.
+            </summary>
+            <param name="s">string to be parsed</param>
+            <returns>
+            <c>true</c> if the specified s is double; otherwise, <c>false</c>.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.LoadFilterCaseEnum(System.Windows.Controls.ComboBox)">
+            <summary>
+            Loads the filter case enum.
+            </summary>
+            <param name="comboBox">The combo box.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.OnMetaTreeNodesChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [meta tree node value is changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.updateOlapDataManager(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Updates the cube model.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.CheckSortElements(Syncfusion.Olap.Reports.Items)">
+            <summary>
+            Checks and returns the Index of Sort elements present in the collection
+            returns -1 if sort element is not found in the collection.
+            </summary>
+            <param name="items">Gets the Items collection based on Series or Categorial</param>
+            <returns>the index of sortElements</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.AddFilterElements(System.Windows.Controls.ComboBox,System.Windows.Controls.ComboBox,System.Windows.Controls.TextBox,System.Collections.Generic.List{Syncfusion.Olap.Reports.FilterElement})">
+            <summary>
+            Adds the filter elements.
+            </summary>
+            <param name="measuresBox">The measures box.</param>
+            <param name="conditionBox">The condition box.</param>
+            <param name="valueTextBox">The value text box.</param>
+            <param name="filterElement">The filter element.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.AddFilterValues(System.Windows.Controls.ComboBox,System.Windows.Controls.ComboBox,System.Windows.Controls.TextBox,Syncfusion.Olap.Reports.FilterElement)">
+            <summary>
+            Adds the filter values.
+            </summary>
+            <param name="measuresBox">The measures box.</param>
+            <param name="conditionBox">The condition box.</param>
+            <param name="valueTextBox">The value text box.</param>
+            <param name="filterElements">The filter elements.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.updateOlapDataManager(Syncfusion.Olap.Reports.FilterElement)">
+            <summary>
+            Updates the cube model.
+            </summary>
+            <param name="filterElements">The filter elements.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.validFilter(System.Windows.Controls.ComboBox,System.Windows.Controls.ComboBox,System.Windows.Controls.TextBox)">
+            <summary>
+            Checks for Valid the filter.
+            </summary>
+            <param name="measuresBoxOne">The measures box one.</param>
+            <param name="conditionBoxOne">The condition box one.</param>
+            <param name="valueTextBoxOne">The value text box one.</param>
+            <returns>returns true if all the values are specified to filter condition</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.ValidateSortCondition(System.Windows.Controls.ComboBox)">
+            <summary>
+            Validates the sort condition.
+            </summary>
+            <param name="sortBox">The sort box.</param>
+            <returns>returns true if sortbox is selected else false is returned</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.ValidateFilterCondition(System.Windows.Controls.ComboBox,System.Windows.Controls.ComboBox,System.Windows.Controls.TextBox)">
+            <summary>
+            Validates the filter condition.
+            </summary>
+            <param name="measuresBox">The measures box.</param>
+            <param name="conditionBox">The condition box.</param>
+            <param name="valueTextBox">The value text box.</param>
+            <returns>validates the datas in the parameters specified and returns true if 
+            it matches the condition else returns false</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.FilterSortDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.FilterSortDialog.Axis">
+            <summary>
+            Gets or sets the axis.
+            </summary>
+            <value>Holds the axis position of the Filter Elements</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.FilterSortDialog.OlapDataManager">
+            <summary>
+            Gets or sets the cube model.
+            </summary>
+            <value>Holds the OlapDataManager</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.FilterSortDialog.IsFilter">
+            <summary>
+            Gets or sets a value indicating whether this instance is filter.
+            </summary>
+            <value>This property is used to set the cubemodel items property</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.FilterSortDialog.MetaTreeNodes">
+            <summary>
+            Gets or sets the meta tree nodes.
+            </summary>
+            <value>Holds the metatreenodes value of type Measures</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Cancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_EmptyResult_Header">
+            <summary>
+              Looks up a localized string similar to Empty Results.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Filter_Tab">
+            <summary>
+              Looks up a localized string similar to Filter.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Filter1_Header">
+            <summary>
+              Looks up a localized string similar to Filter 1.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Filter2_Header">
+            <summary>
+              Looks up a localized string similar to Filter 2.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_FilterEmptyColumns">
+            <summary>
+              Looks up a localized string similar to Filter Empty Columns.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_FilterEmptyRows">
+            <summary>
+              Looks up a localized string similar to Filter Empty Rows.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_FilterOn">
+            <summary>
+              Looks up a localized string similar to Filter On.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_FilterOnValue">
+            <summary>
+              Looks up a localized string similar to Value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Header">
+            <summary>
+              Looks up a localized string similar to Filtering and Sorting.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_OnColumn">
+            <summary>
+              Looks up a localized string similar to On Column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_OnRow">
+            <summary>
+              Looks up a localized string similar to On Row.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Sort_Header">
+            <summary>
+              Looks up a localized string similar to Sort.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Sort_Preserver_Hierarchy">
+            <summary>
+              Looks up a localized string similar to Preserve Hierarchy.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_SortAsc">
+            <summary>
+              Looks up a localized string similar to Ascending.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_SortDesc">
+            <summary>
+              Looks up a localized string similar to Descending.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Sorting_Tab">
+            <summary>
+              Looks up a localized string similar to Sorting.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_SortingOn">
+            <summary>
+              Looks up a localized string similar to Sorting On.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_Dlg_Update">
+            <summary>
+              Looks up a localized string similar to Update.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.Resources.Syncfusion_OlapShared_WPF.OlapTools_FilterSorting_FilterCondition">
+            <summary>
+              Looks up a localized string similar to Condition.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.TopLevelFilter">
+            <summary>
+            Interaction logic for Essential WPF RibbonWindow1.xaml
+            </summary>
+            <summary>
+            TopLevelFilter
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.TopLevelFilter.#ctor(Syncfusion.Olap.Manager.IOlapDataManager)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.TopLevelFilter"/> class.
+            </summary>
+            <param name="cubeModel"></param>
+        </member>
+        <member name="F:Syncfusion.Windows.Shared.Olap.TopLevelFilter.MetaTreeNodesProperty">
+            <summary>
+            Gets the Metatreenodes property from the parent Window
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.TopLevelFilter.OnMetaTreeNodesChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [meta tree node value is changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.TopLevelFilter.LoadValuesFromOlapDataManager">
+            <summary>
+            Loads the values from cube model.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.TopLevelFilter.showdatavalues(Syncfusion.Olap.Reports.Items,System.String)">
+            <summary>
+            show the values
+            </summary>
+            <param name="items"></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.TopLevelFilter.PopulateMeasuresCombo(System.Windows.Controls.ComboBox,System.String)">
+            <summary>
+            Populate the measure
+            </summary>
+            <param name="measuresBox"></param>
+            <param name="uniquename"></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.TopLevelFilter.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.TopLevelFilter.MetaTreeNodes">
+            <summary>
+            Gets or sets the meta tree nodes.
+            </summary>
+            <value>Holds the metatreenodes value of type Measures</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.Olap.TopLevelFilter.OlapDataManager">
+            <summary>
+            Gets or sets the cube model.
+            </summary>
+            <value>Holds the OlapDataManager</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Shared.Olap.WaitingDialog">
+            <summary>
+            Interaction logic for WaitingDialog.xaml
+            </summary>
+            <summary>
+            WaitingDialog
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.WaitingDialog.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Shared.Olap.WaitingDialog"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.Olap.WaitingDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

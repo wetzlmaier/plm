@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Server.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Server.WebHandlers.HttpHandlerHelperClass">
+            <summary>
+            Represents the class that handles the Request and Response for uploading
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Server.WebHandlers.HttpHandlerHelperClass.HandleRequest(System.Web.HttpContext,System.String)">
+            <summary>
+            Method that handles the Request for uploading process
+            </summary>
+            <param name="httpcontext">Represents the HttpContext</param>
+            <param name="uploadfilepath">Represents the path of the file</param>
+        </member>
+    </members>
+</doc>

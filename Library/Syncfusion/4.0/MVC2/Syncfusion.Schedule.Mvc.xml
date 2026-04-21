@@ -1,0 +1,2529 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Schedule.Mvc</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Mvc.Schedule.Params">
+            <summary>
+            Declaration of required parameters to receive data from response in Post Action Result.
+            </summary>
+            <remarks>this class is used to receive the required values in post action result</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.CurrentAction">
+            <summary>
+            Gets or sets current action - Save, Edit and Delete of schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.CurrentView">
+            <summary>
+            Gets or sets current action - Save, Edit and Delete of schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.AppID">
+            <summary>
+            Gets or sets the Appointment's unique identifier.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Subject">
+            <summary>
+            Gets or sets the Appointment's Subject.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Location">
+            <summary>
+            Gets or sets the location which is appointment place.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.StartTime">
+            <summary>
+            Gets or sets the appointment's Start Time.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.EndTime">
+            <summary>
+            Gets or sets the appointment's End Time .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Description">
+            <summary>
+            Gets or sets the Appointment's description.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Owner">
+            <summary>
+            Gets or sets the Appointment's Owner Resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Priority">
+            <summary>
+            Gets or sets the Appointment's Priority level.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Recurrence">
+            <summary>
+            Gets or sets the Recurrence.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.RecurrenceType">
+            <summary>
+            Gets or sets the RecurrenceType.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.RecurrenceTypeCount">
+            <summary>
+            Gets or sets the Recurrence Type Count.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.RecurrenceStart">
+            <summary>
+            Gets or sets the Recurrence Start Date.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.RecurrenceEnd">
+            <summary>
+            Gets or sets the Recurrence End Date.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.RecurrenceRules">
+            <summary>
+            Get or sets the Recurrence Pattern Values
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Reminder">
+            <summary>
+            Gets or sets the Appointment's Reminder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.ReminderAppointments">
+            <summary>
+            Gets or sets the Appointment's Reminder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.AllDay">
+            <summary>
+            Gets or sets the AllDay.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.Categorize">
+            <summary>
+            Get set for Custom Appointment Categorize
+            For : Custom Apponitment 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.AppointmentCustomCSS">
+            <summary>
+            Get set for Appointment Custom CSS .
+            For : Custom Apponitment 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Params.CustomCss">
+            <summary>
+            Get set for CustomCss .
+            For : Custom Apponitment 
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleActionResultBase">
+            <summary>
+            Gets the required parameters from ajax and assign to properties of Schedule control.
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            Gets the serialized object values and set the required properties of schedule control.
+            </summary>
+            <param name="context">The context object that receives the serialized object.</param>
+            <remarks>This method used to deserialize the serialized object and set the required properties of schedule control.</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.DataSource">
+            <summary>
+            Gets or sets DataSource object
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.FileName">
+            <summary>
+            Gets or sets FileName
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.exportFileName">
+            <summary>
+            Gets or sets exportFileName
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.RequestArgs">
+            <summary>
+            Gets or sets the values related with the current request
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.ScheduleObject">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleActionResultBase.ScheduleModel">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleHtmlActionResult">
+            <summary>
+            Gets the the serialized object from request and assign to ActionResultBase.
+            </summary>
+            <remarks>This class is used to redefine the schedule control based on user action. </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHtmlActionResult.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            Gets the serialized object values and set the required properties of schedule control.
+            </summary>
+            <param name="context">The context object that receives the serialized object.</param>
+            <remarks>this method used to deserialize the serialized object and set the required properties of schedule control</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHtmlActionResult.AddResponseHeader(System.Web.Mvc.ControllerContext@)">
+            <summary>
+            Attach the additional required fields with response header.
+            </summary>
+            <param name="context">The context object that containes the responce object.</param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleHtmlActionResult.HorizondalSchedule">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleHtmlActionResult.VerticalSchedule">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleHtmlActionResult.MonthSchedule">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleUtils">
+            <summary>
+            Declare variables for request to schedule control.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ID">
+            <summary>
+            pass schedule control id to request.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ScheduleScript">
+            <summary>
+            to Register script file
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ScheduleEventScript">
+            <summary>
+            to Register script file
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ScheduleLocalizationStringScript">
+            <summary>
+            to Register Schedule Localization Script file
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CurrentDate">
+            <summary>
+            pass current schedule mode for navigate and view
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.MinDate">
+            <summary>
+            pass min date for navigate and view
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.MaxDate">
+            <summary>
+            pass min date for navigate and view
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ScheduleMode">
+            <summary>
+            pass current mode for navigate and view
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CurrentTimeZone">
+            <summary>
+            current time zone
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CurrentTimeMode">
+            <summary>
+            current time mode
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.Navigate">
+            <summary>
+            navigate prev or next
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.NavigatingMapper">
+            <summary>
+            store navigate mapping Url
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.HttpRequestType">
+            <summary>
+            mention the request type - post or get
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CurrentView">
+            <summary>
+            mention the current view - day, week or work week
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CurrentAction">
+            <summary>
+            store the current action - Save, Edit and Delete
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.RequestParams">
+            <summary>
+            get request parameters
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AppointmentList">
+            <summary>
+            store the appointments list
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.Resources">
+            <summary>
+            store the Resources list
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowAddNew">
+            <summary>
+            get user rights to add new appointment
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowEdit">
+            <summary>
+            get user rights to edit  appointment
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowDelete">
+            <summary>
+            get user rights to delete  appointment
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowDragAndDrop">
+            <summary>
+            get user rights to drag drop  appointment
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowResize">
+            <summary>
+            get user rights to resize appointment
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowToolTip">
+            <summary>
+            get user rights to view the ToolTip text.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowResourceHeader">
+            <summary>
+            get user rights to view the ToolTip text.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowMultipleResource">
+            <summary>
+            get user rights to allow the multiple resources.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowPriority">
+            <summary>
+            get user rights to allow the priority to appointments.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowRecurrence">
+            <summary>
+            get user rights to allow the Recurrence to appointments.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowReminder">
+            <summary>
+            get user rights to allow the Reminder to appointments.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowTimeZonesButton">
+            <summary>
+            get user rights to allow the TimeZone button to appointments.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ColumnsCollection">
+            <summary>
+            store the Resources list
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowBusinessHours">
+            <summary>
+            get user rights to show Business Hours
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.BusinessStartHour">
+            <summary>
+            get start Business Hour
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.BusinessEndHour">
+            <summary>
+            get business end hour
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.SkinName">
+            <summary>
+            get Skin Name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.Skins">
+            <summary>
+            get Skins
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.SystemTimeZones">
+            <summary>
+            Get All TimeZones
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.Width">
+            <summary>
+            Get Schedule width
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.Height">
+            <summary>
+            Get Schedule height
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CellWidth">
+            <summary>
+            Get cell width
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CellHeight">
+            <summary>
+            Get cell height
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ResourceCellWidth">
+            <summary>
+            Get cell width
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ResourceHeaderHeight">
+            <summary>
+            Get cell width
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.DateHeaderHeight">
+            <summary>
+            Get cell width
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.EnableClientSideEvents">
+            <summary>
+            Get Enable client side events and customizable window
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnAppointmentSelection">
+            <summary>
+            Get appointment selection function
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnActionBegin">
+            <summary>
+            Get Import Click function
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnActionSuccess">
+            <summary>
+            Get Import Complete function
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnContextMenuClick">
+            <summary>
+            Get context menu click function
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnCellUpDblClick">
+            <summary>
+            Get cell click function
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnCellSingleClick">
+            <summary>
+            Get Cell Single click function
+             </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnAppointmentClick">
+            <summary>
+            Get Appointment single click function name.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.OnAppointmentDoubleClick">
+            <summary>
+             Get Appointment double click function name.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowNavigationPane">
+            <summary>
+            get user rights to view Navigation pane.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowContextMenu">
+            <summary>
+            get user rights to view Context Menu.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ContextMenuItems">
+            <summary>
+            store the context menu list
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowDayView">
+            <summary>
+            store the day view visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowWeekView">
+            <summary>
+            store the Week view visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowWorkweekView">
+            <summary>
+            store the Workweek view visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowMonthView">
+            <summary>
+            store the month view visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowTodayView">
+            <summary>
+            store the today view visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowImport">
+            <summary>
+            store the Import visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowExport">
+            <summary>
+            store the Export visible property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AllowInline">
+            <summary>
+            store the AllowInline enable property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ExportMapper">
+            <summary>
+            store the Export Mapper property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ExportHidden">
+            <summary>
+            store the Export Mapper data
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.Localization">
+            <summary>
+            Localization 
+            Add : Localization
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CultureName">
+            <summary>
+            Cultute Name
+            Add : Localization
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.LocalizationPath">
+            <summary>
+            Resource Path
+            Add : Localization
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.StartHour">
+            <summary>
+            store the StartHour property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.EndHour">
+            <summary>
+            store the EndHour property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.FirstDayOfWeek">
+            <summary>
+            store the FirstDayOfWeek property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.BlockTime">
+            <summary>
+            store the BlockTime property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.FirstWeekDate">
+            <summary>
+            store the FirstWeekDate property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.TimeFormat">
+            <summary>
+            store the TimeFormat property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowCategorizeButton">
+            <summary>
+            store the ShowCategorizeButton property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AppointmentCustomCSS">
+            <summary>
+            AppointmentCustomCSS 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.PreviousAppointment">
+            <summary>
+            store the PreviousAppointment property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.NextAppointment">
+            <summary>
+            store the NextAppointment property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowWaitingPopup">
+            <summary>
+            store the ShowWaitingPopup property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowCurrentTime">
+            <summary>
+            store the ShowCurrentTime property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ShowAppointmentIndicator">
+            <summary>
+            store the ShowAppointmentIndicator property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.CustomCss">
+            <summary>
+            Custom Css
+            For : Custom Css
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.HighlightDateCSS">
+            <summary>
+            store the HighlightDateCSS class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ScheduleRenderDates">
+            <summary>
+            store the Schedule RenderDates
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.AppointmentTemplateName">
+            <summary>
+            store the Schedule Appointment Template Name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.DateHeaderTemplateName">
+            <summary>
+            store the Schedule Date Header Template Name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.TimeHeaderTemplateName">
+            <summary>
+            store the Schedule time Header Template Name
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleUtils.ResourceHeaderTemplateName">
+            <summary>
+            store the Schedule Resource Header Template Name
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.ResourceID">
+            <summary>
+            Gets or sets ResourceID for .
+            </summary>
+            <value>integer</value>
+            <remarks>Gets owner ID</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.StartTime">
+            <summary>
+            Gets or sets StartTime.
+            </summary>
+            <value>String</value>
+            <remarks>Gets DateTime in string format</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.EndTime">
+            <summary>
+            Gets or sets EndTime.
+            </summary>
+            <value>String</value>
+            <remarks>Gets DateTime in string format</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.Subject">
+            <summary>
+            Gets or sets the subject to the BlockTime.
+            </summary>
+            <value>String</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.CssClass">
+            <summary>
+            Gets or sets custom CSS class name.
+            </summary>
+            <value>String</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.Daily">
+            <summary>
+            Gets or sets Block the time daily.
+            </summary>
+            <value>bool</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.Block">
+            <summary>
+            Gets or sets Block the appointments in Blocked time.
+            </summary>
+            <value>bool</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.ID">
+            <summary>
+            Gets or sets ID for BlockTime.
+            </summary>
+            <value>string</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.BlockTime.BackColor">
+            <summary>
+            Gets or sets the Back color for BlockTime.
+            </summary>
+            <value>String</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentDelete">
+            <summary>
+              Looks up a localized string similar to Delete.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentDeleteAlert">
+            <summary>
+              Looks up a localized string similar to Are you sure you want to delete this appointment?.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentEndTime">
+            <summary>
+              Looks up a localized string similar to End Time.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentHighImportance">
+            <summary>
+              Looks up a localized string similar to High Importance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentLocation">
+            <summary>
+              Looks up a localized string similar to Location.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentLowImportance">
+            <summary>
+              Looks up a localized string similar to Low Importance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentRecurrence">
+            <summary>
+              Looks up a localized string similar to Recurrence.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentReminder">
+            <summary>
+              Looks up a localized string similar to Reminder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentResource">
+            <summary>
+              Looks up a localized string similar to Resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentStartTime">
+            <summary>
+              Looks up a localized string similar to Start Time.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentSubject">
+            <summary>
+              Looks up a localized string similar to Subject.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentTimeZones">
+            <summary>
+              Looks up a localized string similar to Time Zones.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.AppointmentWindow">
+            <summary>
+              Looks up a localized string similar to Appointment.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ButtonCancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ButtonExport">
+            <summary>
+              Looks up a localized string similar to Export.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ButtonImport">
+            <summary>
+              Looks up a localized string similar to Import.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ButtonOk">
+            <summary>
+              Looks up a localized string similar to Ok.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ButtonRemoveRecurrence">
+            <summary>
+              Looks up a localized string similar to Remove Recurrence.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Day">
+            <summary>
+              Looks up a localized string similar to Day.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.DaycellTooltip">
+            <summary>
+              Looks up a localized string similar to Double click to add appointment.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.MandatoryProperTimeAlert">
+            <summary>
+              Looks up a localized string similar to Enter Proper Time.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.MandatoryRecurrenceCountAlert">
+            <summary>
+              Looks up a localized string similar to Enter Recurrence Count.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.MandatorySubjectAlert">
+            <summary>
+              Looks up a localized string similar to Enter Subject.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Month">
+            <summary>
+              Looks up a localized string similar to Month.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.MonthcellTooltip">
+            <summary>
+              Looks up a localized string similar to Double click to add.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.MustSelectAppointmentAlert">
+            <summary>
+              Looks up a localized string similar to Select Appointment to snooze their Reminder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.MustSelectReminderAlert">
+            <summary>
+              Looks up a localized string similar to Select Reminder Value to snooze their Reminder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.NextReminderTime">
+            <summary>
+              Looks up a localized string similar to Click snooze to be reminded again in.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ProperDataAlert">
+            <summary>
+              Looks up a localized string similar to Enter Proper Data.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceDaily">
+            <summary>
+              Looks up a localized string similar to Daily.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceDeleteAlert">
+            <summary>
+              Looks up a localized string similar to This is Recurrence Appointment, Are you sure you want to delete this appointment?.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceDuration">
+            <summary>
+              Looks up a localized string similar to Appointment Duration.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceEnd">
+            <summary>
+              Looks up a localized string similar to End.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceEndby">
+            <summary>
+              Looks up a localized string similar to End by.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceMonthly">
+            <summary>
+              Looks up a localized string similar to Monthly.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrencePattern">
+            <summary>
+              Looks up a localized string similar to Recurrence Pattern.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceRange">
+            <summary>
+              Looks up a localized string similar to Recurrence Range.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceStart">
+            <summary>
+              Looks up a localized string similar to Start.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceWeekly">
+            <summary>
+              Looks up a localized string similar to Weekly.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceWindow">
+            <summary>
+              Looks up a localized string similar to Recurrence.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.RecurrenceYearly">
+            <summary>
+              Looks up a localized string similar to Yearly.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ReminderDismiss">
+            <summary>
+              Looks up a localized string similar to Dismiss.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ReminderDismissAll">
+            <summary>
+              Looks up a localized string similar to Dismiss All.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ReminderOpenItem">
+            <summary>
+              Looks up a localized string similar to Open Item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ReminderSnooze">
+            <summary>
+              Looks up a localized string similar to Snooze.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.ReminderWindow">
+            <summary>
+              Looks up a localized string similar to Reminder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.SaveAndClose">
+            <summary>
+              Looks up a localized string similar to Save &amp; Close.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.SelectAppointmentAlert">
+            <summary>
+              Looks up a localized string similar to Select Appointment to show their details.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Today">
+            <summary>
+              Looks up a localized string similar to Today.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Week">
+            <summary>
+              Looks up a localized string similar to Week.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Workweek">
+            <summary>
+              Looks up a localized string similar to Workweek.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Controls.Resources.ScheduleResource.Year">
+            <summary>
+              Looks up a localized string similar to Year.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Mvc.Schedule.ScheduleBuilder" -->
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.#ctor(System.String,Syncfusion.Mvc.Schedule.SchedulePropertiesModel,System.Web.Mvc.HtmlHelper)" -->
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ToString">
+            <summary>
+            Render the scheduleModel control.
+            </summary>
+            <returns>returns the html content of scheduleModel control.</returns>
+            <remarks>It is used to render the scheduleModel control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.Render">
+            <summary>
+            To render the schedule control
+            </summary>  
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.DataSource(System.Collections.IEnumerable)">
+            <summary>
+            Get the scheduleModel datasource from view page.
+            </summary>
+            <param name="dataSource">Accept the any IEnumaerable Datasource</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel Datasource</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.Resources(System.Collections.Generic.List{Syncfusion.Mvc.Schedule.ScheduleResource})">
+            <summary>
+            Get the scheduleModel resources from view page.
+            </summary>
+            <param name="resources">Accept the scheduleResource class</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel resources</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.BindList(System.Action{Syncfusion.Mvc.Schedule.IScheduleColumnBuilder})">
+            <summary>
+            Get the scheduleModel fields from view page.
+            </summary>
+            <param name="fields">get all scheduleModel fields with mapping names</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel fields with mapping names</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.Width(System.Int32)">
+            <summary>
+            Get the scheduleModel control width from view page.
+            </summary>
+            <param name="width">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the scheduleModel control width.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.CellWidth(System.Int32)">
+            <summary>
+            Get the scheduleModel control cell width from view page.
+            </summary>
+            <param name="width">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the cell width.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.CellHeight(System.Int32)">
+            <summary>
+            Get the scheduleModel control cell height from view page.
+            </summary>
+            <param name="width">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the cell height.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ResourceCellWidth(System.Int32)">
+            <summary>
+            Get the scheduleModel control resource cell width from view page.
+            </summary>
+            <param name="width">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the scheduleModel control width.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ResourceHeaderHeight(System.Int32)">
+            <summary>
+            Get the scheduleModel control resource cell width from view page.
+            </summary>
+            <param name="width">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the scheduleModel control width.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.DateHeaderHeight(System.Int32)">
+            <summary>
+            Get the scheduleModel control resource cell width from view page.
+            </summary>
+            <param name="width">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the scheduleModel control width.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.Height(System.Int32)">
+            <summary>
+            Get the scheduleModel control height from view page.
+            </summary>
+            <param name="height">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the scheduleModel control height.</remarks>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ScheduleMode(Syncfusion.Mvc.Schedule.ScheduleMode)" -->
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.CurrentView(Syncfusion.Mvc.Schedule.ScheduleViewMode)" -->
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.TimeMode(Syncfusion.Mvc.Schedule.ScheduleTimeMode)" -->
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.TimeZone(Syncfusion.Mvc.Schedule.ScheduleTimeZones)">
+            <summary>
+            Get the scheduleModel time zone from view page to view the scheduleModel with this format - IST, EST, ...
+            </summary>
+            <param name="timeMode">Accepts ScheduleTimeMode enum value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get the scheduleModel time mode property.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.CurrentDate(System.DateTime)">
+            <summary>
+            Get the date to view the scheduleModel with this date.
+            </summary>
+            <param name="date">Accepts DateTime value.</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>It is used to set date to view the scheduleModel.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.Skins(Syncfusion.Mvc.Schedule.ScheduleSkins)">
+            <summary>
+            Get the skins to display the scheduleModel with this skin styles.
+            </summary>
+            <param name="skin">Accepts ScheduleSkins enum value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>It is used to set skins property to change the scheduleModel's appearence.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowCurrentTime(System.Boolean)">
+            <summary>
+            Get the user's rights to show current Time.
+            </summary>
+            <param name="skin">Accepts ScheduleSkins enum value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, Current time will highlight in Time header,otherwise current time will not show.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowAppointmentIndicator(System.Boolean)">
+            <summary>
+            Get the user's rights to show Appointment Indicator.
+            </summary>
+            <param name="skin">Accepts ScheduleSkins enum value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, Appointment Indicator will show, otherwise Appointment Indicator will not show.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowWaitingPopup(System.Boolean)">
+            <summary>
+            Get the user's rights to Show Waiting Popup.
+            </summary>
+            <param name="skin">Accepts ScheduleSkins enum value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, Waiting Popup will show, otherwise Waiting Popup will not show .</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowAddNew(System.Boolean)">
+            <summary>
+            Get the user's rights to add new appointment.
+            </summary>
+            <param name="allowAddNew">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, we can add new appointment, otherwise we can't add new appointment.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowEdit(System.Boolean)">
+            <summary>
+            Get the user's rights to edit an appointment.
+            </summary>
+            <param name="allowEdit">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, we can upate an appointment, otherwise we can't update an appointment.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowDelete(System.Boolean)">
+            <summary>
+            Get the user's rights to delete an appointment.
+            </summary>
+            <param name="allowDelete">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, we can delete an appointment, otherwise we can't delete an appointment.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowResize(System.Boolean)">
+            <summary>
+            Get the user's rights to resizing an appointment.
+            </summary>
+            <param name="allowResize">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, we can resize an appointment, otherwise we can't resize an appointment.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowInline(System.Boolean)">
+            <summary>
+            Get the User's rights to allow inline add edit appointment
+            </summary>
+            <param name="allowInline">If set to <see langword="true"/>, then inline Appointment is enable; otherwise, inline appointment is disable .</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks></remarks>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowDragAndDrop(System.Boolean)" -->
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowMultipleResource(System.Boolean)">
+            <summary>
+            Get the user's rights to allow more than one resources for scheduleModel.
+            </summary>
+            <param name="allowMultipleResource">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows multiple resources, otherwise it allows single resource only.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowPriority(System.Boolean)">
+            <summary>
+            Get the user's rights to allow priority in an appointment.
+            </summary>
+            <param name="allowPriority">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows priority in an appointment, otherwise we can't create/edit an appointment with priority.</remarks>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowRecurrence(System.Boolean)" -->
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AllowReminder(System.Boolean)">
+            <summary>
+            Get the user's rights to set reminder when create/update an appointment.
+            </summary>
+            <param name="allowReminder">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to set reminder in an appointment, otherwise we can't set reminder in an appointment.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowResourceHeader(System.Boolean)">
+            <summary>
+            Get the user's rights to show resource header.
+            </summary>
+            <param name="showResourceHeader">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show resource header, otherwise resource header is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowToolTip(System.Boolean)">
+            <summary>
+            Get the user's rights to show tooltip text on Appointment.
+            </summary>
+            <param name="showTooltip">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show tooltip text on appointment, tooltip text doesn't display.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.HighlightBusinessHours(System.Boolean)">
+            <summary>
+            Get the user's rights to highlight the business hours.
+            </summary>
+            <param name="highlightBusinessHours">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel displays the business hours cell with different color or white.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.BusinessStartHour(System.Int32)">
+            <summary>
+            Get the business start hour.
+            </summary>
+            <param name="startBusinessHour">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>It is used to get the business start hour with 24 hours format.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.BusinessEndHour(System.Int32)">
+            <summary>
+            Get the business end hour.
+            </summary>
+            <param name="endBusinessHour">Accepts integer value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>It is used to get the business end hour with 24 hours format.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowDayView(System.Boolean)">
+            <summary>
+            Get the user's rights to show day view tab in scheduleModel toolbar.
+            </summary>
+            <param name="showDayView">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show day tab, otherwise day tab is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowWeekView(System.Boolean)">
+            <summary>
+            Get the user's rights to show week view tab in scheduleModel toolbar.
+            </summary>
+            <param name="showWeekView">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show week tab, otherwise week tab is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowWorkweekView(System.Boolean)">
+            <summary>
+            Get the user's rights to show Workweek view tab in scheduleModel toolbar.
+            </summary>
+            <param name="showWorkweekView">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show Workweek tab, otherwise Workweek tab is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowMonthView(System.Boolean)">
+            <summary>
+            Get the user's rights to show month view tab in scheduleModel toolbar.
+            </summary>
+            <param name="showMonthView">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show month tab, otherwise month tab is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowTodayView(System.Boolean)">
+            <summary>
+            Get the user's rights to show today view in scheduleModel toolbar.
+            </summary>
+            <param name="showTodayView">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show today option, otherwise today is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowPrint(System.Boolean)">
+            <summary>
+            Get the user's rights to show print icon in scheduleModel toolbar.
+            </summary>
+            <param name="showPrint">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show print icon, otherwise print icon is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowImport(System.Boolean)">
+            <summary>
+            Get the user's rights to show Import in scheduleModel toolbar.
+            </summary>
+            <param name="showImport">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show Import, otherwise Import is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowExport(System.Boolean)">
+            <summary>
+            Get the user's rights to show Export in scheduleModel toolbar.
+            </summary>
+            <param name="showExport">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show Export, otherwise Export is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowTimeZonesButton(System.Boolean)">
+            <summary>
+            Get the user's rights to show time zones icon in appointment toolbar.
+            </summary>
+            <param name="showPrint">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show time zones icon, otherwise time zones icon is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.EnableClientSideEvents(System.Boolean)">
+            <summary>
+            Get the user's rights to enable client side events.
+            </summary>
+            <param name="showPrint">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to nable client side events, otherwise disable the client side events.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnAppointmentSelection(System.String)">
+            <summary>
+            Get the funtion name when select the appointment.
+            </summary>
+            <param name="showPrint">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to nable client side events, otherwise disable the client side events.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnActionBegin(System.String)">
+            <summary>
+            Get the event funtion name triggers on Import Click.
+            </summary>
+            <param name="OnActionBegin">Accepts string value</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnActionSuccess(System.String)">
+            <summary>
+            Get the event funtion name triggers after Import.
+            </summary>
+            <param name="OnImportComplete">Accepts string value</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnCellDoubleClick(System.String)">
+            <summary>
+            Get the funtion name when double click the work cell.
+            </summary>
+            <param name="showPrint">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to nable client side events, otherwise disable the client side events.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnCellSingleClick(System.String)">
+            <summary>
+            Get the function name when double click the work cell 
+             </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnAppointmentClick(System.String)">
+            <summary>
+            Get Clientside Appointment single click event name
+            </summary>
+            <param name="onAppointmentClick"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnAppointmentDoubleClick(System.String)">
+            <summary>
+            Get Clientside Appointment double click event name
+            </summary>
+            <param name="onAppointmentDoubleClick"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowNavigationPane(System.Boolean)">
+            <summary>
+            Get the user's rights to show Navigation pane.
+            </summary>
+            <param name="showNavigationPane">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show navigation pane, otherwise navigation pane is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ShowContextMenu(System.Boolean)">
+            <summary>
+            Get the user's rights to show context menu.
+            </summary>
+            <param name="showNavigationPane">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to show context menu, otherwise context menu is in-visible state.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ContextMenuItems(System.Collections.Generic.List{Syncfusion.Mvc.Schedule.ContextMenuItem})">
+            <summary>
+            Get the scheduleModel context menu items from view page.
+            </summary>
+            <param name="resources">Accept the contextmenuitem class</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel context menu items</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.ClientSideOnContextMenuClick(System.String)">
+            <summary>
+            Get the funtion name when context menu click.
+            </summary>
+            <param name="showPrint">Accepts boolean value</param>
+            <returns>Returns the IScheduleBuilder object.</returns>
+            <remarks>If it is true, scheduleModel allows to nable client side events, otherwise disable the client side events.</remarks>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Schedule.ScheduleBuilder.Localize(System.String)" -->
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.LocalizationPath(System.String)">
+            <summary>
+            Gets or sets the resource location.
+            Add : Localization
+            </summary>
+            <value>The resource location.</value>
+            <example>
+            The following example shows how to use the <b>Localize </b>property
+            <para></para>
+            <code lang="C#">ScheduleBuilder schedulebuild = new ScheduleBuilder();
+             schedulebuild.LocalizationPath="~/App_LocalResources";</code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.StartHour(System.Int32)">
+            <summary>
+            Get the scheduleModel StartHour from view page.
+            </summary>
+            <param name="startHour">Accept the integer(0-24) value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel StartHour</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.EndHour(System.Int32)">
+            <summary>
+            Get the scheduleModel EndHour from view page.
+            </summary>
+            <param name="endHour">Accept the integer(0-24) value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel EndHour</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.FirstDayOfWeek(System.DayOfWeek)">
+            <summary>
+            Get the scheduleModel FirstDayOfWeek from view page.
+            </summary>
+            <param name="firstDayOfWeek">Accept the DayOfWeek value</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel FirstDayOfWeek</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.BlockTime(System.Collections.Generic.List{Syncfusion.Mvc.Schedule.BlockTime})">
+            <summary>
+            Get the scheduleModel BlockTimes from view page.
+            </summary>
+            <param name="blockTimes">Accept the List of BlockTime class</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to get scheduleModel blockTime</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.TimeFormat(System.String)">
+            <summary>
+            Get the scheduleModel TimeFormat from view page.
+            </summary>
+            <param name="timeFormat">Accept the string format for time display</param>
+            <returns>Returns the IScheduleBuilder object</returns>
+            <remarks>It is used to show time in specified format</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleBuilder.AppointmentCustomCSS(System.String)">
+            <summary>
+            Custom Appointmnet CSS class name
+            </summary>
+            <param name="cssClass"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleLocalizationString">
+            <summary>
+            ScheduleLocalizationString Class inheri Syncfusion.Shared.Mvc.LocalizationBase class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleLocalizationString.#ctor">
+            <summary>
+            Constructor with Zero Argument , So pass null value to Culture.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleLocalizationString.#ctor(System.Globalization.CultureInfo)">
+            <summary>
+            Constructor with One Argument , So pass null value to resourcePath parameter.
+            </summary>
+            <param name="culture">culture object</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleLocalizationString.#ctor(System.String,System.Globalization.CultureInfo)">
+            <summary>
+             Constructor with Two Arguments , Call the Base class Constructor with resourcePath and culture parameters.
+            </summary>
+            <param name="resourcePath">Resource Path</param>
+            <param name="culture">culture object</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleLocalizationString.ConvertToJson">
+            <summary>
+            Resource key value convert to Json.
+            </summary>
+            <returns>Resource value with key in IDictionary format</returns>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleLocalizationString.IsDefault">
+            <summary>
+            Check the Default culture.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleMonth.RenderTimeCellsMonth">
+            <summary>
+            Outputs schedule's Time cells for MonthView to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the cells content.</param>
+            <remarks>this method used to render cells of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleMonth.RenderWorkCellsMonth">
+            <summary>
+            Outputs schedule's Work cells for Month to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the cells content.</param>
+            <remarks>this method used to render cells of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleMonth.RenderAppointmentMonth">
+            <summary>
+            Outputs schedule's current view appointments to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the current view appointments content.</param>
+            <remarks>this method used to render current view appointments of schedule control. </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleMonth.RenderingAppointmentMonth(Syncfusion.Mvc.Schedule.ScheduleAppointment,System.Int32,System.Int32,System.Int32,System.Boolean@)">
+            <summary>
+            Renderings the appointment month.
+            </summary>
+            <param name="record">The record.</param>
+            <param name="day">The day.</param>
+            <param name="resource">The resource.</param>
+            <param name="overlapCount">The overlap count.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleVertical.RenderLeftHeader">
+            <summary>
+            Outputs schedule's left Header to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the Header date content.</param>
+            <remarks>this method used to render Header date of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleVertical.RenderHeader">
+            <summary>
+            Outputs schedule's Header date content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the Header date content.</param>
+            <remarks>this method used to render Header date of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleVertical.RenderTimeCells">
+            <summary>
+            Outputs schedule's Time cells to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the cells content.</param>
+            <remarks>this method used to render cells of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleVertical.RenderWorkCells">
+            <summary>
+            Outputs schedule's Work cells to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the cells content.</param>
+            <remarks>this method used to render cells of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleVertical.RenderAppointment">
+            <summary>
+            Outputs schedule's current view appointments to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the current view appointments content.</param>
+            <remarks>this method used to render current view appointments of schedule control. </remarks>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.SchedulePropertiesModel">
+            <summary>
+            Provides the properties for a Syncfusion.Mvc.Schedule control.
+            </summary>
+            <remarks>this class is used to provide the properties for schedule control</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.SchedulePropertiesModel">SchedulePropertiesModel</see>
+            class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.SetCurrentCultureInfo">
+            <summary>
+            Sets the DateTime format for Schedule control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.FieldValue(System.Object,System.String)">
+            <summary>
+            Returns the value of IQueryable data.
+            </summary>
+            <param name="data">The data object that receives the IQueryable data.</param>
+            <param name="columnName">The columnName object that indicates the name of the column.</param>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.httpRequestType">
+            <summary>
+            Gets or sets the HttpRequestType that allows you to handle post action result.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.RequestArgs">
+            <summary>
+            Gets or sets the request values collection.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ScheduleMode">
+            <summary>
+            Gets or sets the Schedule mode property that allows you to view schedule with 2 different modes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CurrentView">
+            <summary>
+            Gets or sets the CurrentView property that allows you to set current view type in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.TimeMode">
+            <summary>
+            Gets or sets the Time Mode(Hours12 and Hours24) of Schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.FileName">
+            <summary>
+            Gets or sets File name to import Ics file.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ExportFileName">
+            <summary>
+            Gets or sets File name to Export Ics file.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.TimeFormat">
+            <summary>
+            Gets or sets TimeFormat to display in Appointment.
+            </summary>
+            <value>String format for time display</value>
+            <remarks>String format for time like {0:hh:mm tt}</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.TimeZone">
+            <summary>
+            Gets or sets time zone for schedule control.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CurrentTimeZone">
+            <summary>
+            Gets or sets time zone for schedule control.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CurrentDate">
+            <summary>
+            Gets or sets the current date for Schedule control.
+            </summary>
+            <remarks>this property is used for navigation in Schedule control</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.DataSource">
+            <summary>
+            Gets or sets the datasource of Schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.Skins">
+            <summary>
+            Gets or sets the skin to apply to the control.
+            </summary>
+            <value>The type of the skin to apply to the control. The default is ScheduleSkins.Office2007Blue.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowMultipleResource">
+            <summary>
+            Gets or sets the resource list for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowPriority">
+            <summary>
+            Gets or sets the appointments priority for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowRecurrence">
+            <summary>
+            Gets or sets the appointments Recurrence for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowReminder">
+            <summary>
+            Gets or sets the appointments Reminder for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.Resources">
+            <summary>
+            Gets or sets the resource list for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowAddNew">
+            <summary>
+            Gets or sets the AllowAddNew property that allows you to add new appointments in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowEdit">
+            <summary>
+            Gets or sets the AllowEdit property that allows you to edit an existing appointments in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowDelete">
+            <summary>
+            Gets or sets the AllowDelete property that allows you to delete an appointments in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowDragAndDrop">
+            <summary>
+            Gets or sets the AllowDragAndDrop property that allows you to dragging an appointments in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowResize">
+            <summary>
+            Gets or sets the AllowResize property that allows you to resizing an appointments in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowToolTip">
+            <summary>
+            Gets or sets the ShowToolTip property that allows you to view an appointments details in ToolTip.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowResourceHeader">
+            <summary>
+            Gets or sets the Show Resource Header property that allows you to view an Resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.HighlightBusinessHours">
+            <summary>
+            Gets or sets the Show Business Hours property that allows you to view an Resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.BusinessStartHour">
+            <summary>
+            Gets or sets the Business Start Hour property that allows you to view an Resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.Width">
+            <summary>
+            Gets or sets the width of the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.Height">
+            <summary>
+            Gets or sets the height of the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.BusinessEndHour">
+            <summary>
+            Gets or sets the Business End Hour property that allows you to view an Resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowDayView">
+            <summary>
+            Gets or sets the Day View Visible property that allows you to show the Day tab in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowWorkweekView">
+            <summary>
+            Gets or sets the Workweek View Visible property that allows you to show the Workweek tab in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowWeekView">
+            <summary>
+            Gets or sets the Week View Visible property that allows you to show the Week tab in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowMonthView">
+            <summary>
+            Gets or sets the Month View Visible property that allows you to show the Month tab in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowTodayView">
+            <summary>
+            Gets or sets the Today View Visible property that allows you to show the ToDay label in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowPrint">
+            <summary>
+            Gets or sets the print icon Visible property that allows you to show the Print icon in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowImport">
+            <summary>
+            Gets or sets the Import icon Visible property that allows you to show the Import icon in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowExport">
+            <summary>
+            Gets or sets the Export icon Visible property that allows you to show the Export icon in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllowInline">
+            <summary>
+            Gets or sets the AllowInline property that allows you to add appointment inline in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.EnableClientSideEvents">
+            <summary>
+            Gets or sets the print icon Visible property that allows you to show the Print icon in schedule Control.
+            </summary>
+            
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowTimeZonesButton">
+            <summary>
+            Gets or sets the time zones enable property  for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CurrentNavigateOption">
+            <summary>
+            Gets or sets the CurrentNavigateOption property that allows you to navigate previous or next in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.NavigatingMapper">
+            <summary>
+            Gets or sets the NavigateMapper that stores the ActionResult method name for schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AppointmentList">
+            <summary>
+            Gets or sets the AppointmentList property that allows you to store appointments in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CellHeight">
+            <summary>
+            Gets or sets the height of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CellWidth">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ToolBarHeight">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.HeaderBarHeight">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.DateHeaderHeight">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AllDayHeaderHeight">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ResourceHeaderHeight">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.TimeCellWidth">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.WorkAreaWidth">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.WorkAreaHeight">
+            <summary>
+            Gets or sets the width of the schedule cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ResourceCellWidth">
+            <summary>
+            Gets or sets the width of the schedule resource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CurrentAction">
+            <summary>
+            Gets or sets the CurrentAction property that allows you to set current view type in schedule Control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.FirstWeekDate">
+            <summary>
+            Returns the first date of the week using CurrentDate property.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.DateRender">
+            <summary>
+            Returns the days count are rendered for the control.
+            </summary>
+            <value>if schedule view is Week, return 7. if schedule view is Work Week, return 5. otherwise, 1</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.BrowserType">
+            <summary>
+            Gets the type of the browser. 
+            </summary>
+            <remarks>This property is used to differentiate browsers by type.</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.BrowserVersion">
+            <summary>
+            Gets the version of the browser. 
+            </summary>
+            <remarks>This property is used to differentiate browser by version.</remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.SkinName">
+            <summary>
+            Gets or sets the skin name to apply to the control.
+            </summary>
+            <value>The name of the skin to apply to the control. The default is ScheduleSkins.Office2007Blue.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowNavigationPane">
+            <summary>
+            Gets or sets the Show Navigation Pane property that allows you to view an Naigating calendar.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowContextMenu">
+            <summary>
+            Gets or sets the Show Context Menu property that allows you to view an show context menu.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowAppointmentIndicator">
+            <summary>
+            Gets or sets the Show Appointment Indicator.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowWaitingPopup">
+            <summary>
+            Gets or sets the Show Waiting Popup.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowCurrentTime">
+            <summary>
+            Gets or sets the Show the current time in time header.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ContextMenuItems">
+            <summary>
+            Gets or sets the ContextMenu it.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.Localize" -->
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.LocalizationPath">
+            <summary>
+            Gets or sets the resource location.
+            Add : Localization
+            </summary>
+            <value>The resource location.</value>
+            <example>
+            The following example shows how to use the <b>Localize </b>property
+            <para></para>
+            <code lang="C#">ScheduleBuilder schedulebuild = new ScheduleBuilder();
+             schedulebuild.LocalizationPath="~/App_LocalResources";</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.StartHour">
+            <summary>
+            Gets or sets the StartHour for the schedule control .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.EndHour">
+            <summary>
+            Gets or sets the EndHour for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.FirstDayOfWeek">
+            <summary>
+            Gets or sets the FirstDayOfWeek for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.BlockTime">
+            <summary>
+            Gets or sets the BlockTime list for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AppointmentCategorize">
+            <summary>
+            Gets or sets the Custom Appointment categorize for the schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.AppointmentCustomCSS">
+            <summary>
+            Gets or set the custom Appointment CSS Class
+            For : Custom Appointment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.ShowCategorizeButton">
+            <summary>
+            Gets or set the custom Appointment CSS Class
+            For : Custom Appointment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.CustomCss">
+            <summary>
+            Gets or Set the Cuatom CSS for scheule Control
+            For : Custom CSS
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.HighlightDateCSS">
+            <summary>
+             Gets or Set the Highlight Appointment Date coustom CSS  for scheule Control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.SchedulePropertiesModel.StringDateRender">
+            <summary>
+            Render date sent to client side.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.Schedule">
+            <summary>
+            Renders all elements of schedule control.
+            </summary>
+            <remarks>This class is used to create all elements of schedule control and register all resources of schedule control</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.#ctor">
+            <summary>
+            Initializes a new instance of the <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.#ctor(System.String,System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the Schedule <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+            <param name="scheduleID">Gets the unique identifier for the schedule control.</param>
+            <param name="schedulePropertiesModel">Gets the model for the schedule control.</param>
+            <param name="helper">Gets the html helper for the schedule control.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.#ctor(System.String,Syncfusion.Mvc.Schedule.SchedulePropertiesModel,System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the Schedule <see
+            cref="T:Syncfusion.Mvc.Schedule.Schedule">Schedule</see> class.
+            </summary>
+            <param name="scheduleID">Gets the unique identifier for the schedule control.</param>
+            <param name="schedulePropertiesModel">Gets the model for the schedule control.</param>
+            <param name="helper">Gets the html helper for the schedule control.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RenderControl">
+            <summary>
+            render schedule control content using a string writer object.
+            </summary>
+            <param name="sw">The string writer that receives the control content.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RegisterResource">
+            <summary>
+            Assigns all resources of the control to the schedule control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.CreateScriptDescriptor">
+            <summary>
+            Assigns all required values to process request.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.CreateControl">
+            <summary>
+            Outputs schedule control content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the control content.</param>
+            <remarks>this method used to integrate all elements of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RenderNavigationPane">
+            <summary>
+            Outputs schedule's NavigationPane content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the NavigationPane content.</param>
+            <remarks>this method used to render Navigation Pane of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RenderToolBar">
+            <summary>
+            Outputs schedule's Toolbar content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the Toolbar content.</param>
+            <remarks>this method used to render Toolbar of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RenderHeaderBar">
+            <summary>
+            Outputs schedule's Headerbar content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the Headerbar content.</param>
+            <remarks>this method used to render Headerbar of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.AppointmentWindow">
+            <summary>
+            Outputs schedule's new appointment window content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the new appointment window content.</param>
+            <remarks>this method used to render new appointment window content of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RenderCategorizeIcon">
+            <summary>
+            For : Custom Appointment
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.ReminderWindow">
+            <summary>
+            Outputs schedule's Reminder window content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the new appointment window content.</param>
+            <remarks>this method used to render new appointment window content of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.RecurrenceWindow">
+            <summary>
+            Outputs schedule's Reminder window content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the new appointment window content.</param>
+            <remarks>this method used to render new appointment window content of schedule control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.Schedule.SetCurrentCultureInfo">
+            <summary>
+            Sets the DateTime format for Schedule control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Schedule.ID">
+            <summary>
+            Gets or sets the programmatic identifier to the schedule control.
+            </summary>
+            <value>the assigned control_id value</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Schedule.DatePickerModel">
+            <summary>
+            Gets or sets a reference to the datepicker model that contains datepicker properties.
+            </summary>
+            <value>The Syncfusion.Mvc.Tools.DatePickerModel instance that contains datepicker control properties.</value>
+            <remarks> datepicker model is used to select start time and end time </remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Schedule.CategorizeItem">
+            <summary>
+            Gets List of menu to add in custom categorize
+            // Add : Custom Appointment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Schedule.ButtonCategorize">
+            <summary>
+            Gets a reference to the Split Button model that contains Spit Button properties.
+            // Add : Custom Appointment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.Schedule.ScheduleModel">
+            <summary>
+            Gets or sets a reference to the schedule model that contains schedule control properties.
+            </summary>
+            <value>The Syncfusion.Mvc.Schedule.SchedulePropertiesModel instance that contains schedule control properties.</value>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHorizondal.RenderLeftHeader">
+            <summary>
+            Outputs scheduleModel's left Header to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the Header date content.</param>
+            <remarks>this method used to render Header date of scheduleModel control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHorizondal.RenderHeader">
+            <summary>
+            Outputs scheduleModel's Header date content to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the Header date content.</param>
+            <remarks>this method used to render Header date of scheduleModel control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHorizondal.RenderResourceCells">
+            <summary>
+            Outputs scheduleModel's Time cells to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the cells content.</param>
+            <remarks>this method used to render cells of scheduleModel control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHorizondal.RenderWorkCells">
+            <summary>
+            Outputs scheduleModel's Work cells to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <returns></returns>
+            <remarks>this method used to render cells of scheduleModel control </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHorizondal.RenderAppointment">
+            <summary>
+            Outputs scheduleModel's current view appointments to a provided System.Web.UI.HtmlTextWriter object.
+            </summary>
+            <param name="writer">The System.Web.UI.HTmlTextWriter object that receives the current view appointments content.</param>
+            <remarks>this method used to render current view appointments of scheduleModel control. </remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleHorizondal.RenderingAppointment(Syncfusion.Mvc.Schedule.ScheduleAppointment,System.Int32,System.Int32)">
+            <summary>
+            Renderings the appointment.
+            </summary>
+            <param name="record">The record.</param>
+            <param name="day">The day.</param>
+            <param name="resource">The resource.</param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Mvc.Schedule.ScheduleMode" -->
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleMode.Vertical">
+            <summary>
+            ScheduleMode = 'Vertical'
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleMode.Horizontal">
+            <summary>
+            ScheduleMode = 'Horizontal'
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleViewMode">
+            <summary>
+            Stores the schedule view types - Day, Week and Work Week.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleViewMode.Day">
+            <summary>
+            Schedule Type='Day'
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleViewMode.Week">
+            <summary>
+             Schedule Type='Week'
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleViewMode.WorkWeek">
+            <summary>
+             Schedule Type='Work Week'
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleViewMode.Month">
+            <summary>
+             Schedule Type='Month'
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleTimeMode">
+            <summary>
+            Stores the schedule Time Mode - Hours12 and Hours24
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleTimeMode.Hours12">
+            <summary>
+            Schedule TimeMode = 'Hours12'
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleTimeMode.Hours24">
+            <summary>
+            Schedule TimeMode = 'Hours24'
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleSkins">
+            <summary>
+            Stores the all schedule skins - Office2007Blue,Office2007Black,Office2007Silver,Vista
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Office2007Blue">
+            <summary>
+            Set Office2007Blue skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Office2007Black">
+            <summary>
+            Set Office2007Black skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Office2007Silver">
+            <summary>
+            Set Office2007Silver skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Vista">
+            <summary>
+            Set Vista skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Midnight">
+            <summary>
+            Set Midnight skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Sandune">
+            <summary>
+            Set Sandune skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.VS2010">
+            <summary>
+            Set VS2010 skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Blend">
+            <summary>
+            Set Blend skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Almond">
+            <summary>
+            Set Almond skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Blueberry">
+            <summary>
+            Set Blueberry skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Olive">
+            <summary>
+            Set Olive skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Turquoise">
+            <summary>
+            Set Turquoise skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Marble">
+            <summary>
+            Set Marble skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Schedule.ScheduleSkins.Monochrome">
+            <summary>
+            Set Monochrome skin 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ContextCommandNames">
+            <summary>
+            Stores the all Context command Names
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleTimeZones">
+            <summary>
+            Stores the all time zones
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleResource">
+            <summary>
+            Schedule Resources that allows the user to create resources for schedule control.
+            </summary>
+            <remarks>This class is used to create resources for schedule control </remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleResource.ResourceID">
+            <summary>
+            Gets or sets the Resource Unique Identifier.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleResource.ResourceName">
+            <summary>
+            Gets or sets the schedule Resource's Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleResource.ResourceAppointmentClass">
+            <summary>
+            Gets or sets the schedule Resource's Appointment Styles CSS
+            // Add : Resource Appointment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleAppointment.AppointmentCategorize">
+             <summary>
+            Gets or sets the Custom Appointment Categorize.
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleAppointment.CustomStyle">
+            <summary>
+            //Add Custom Appointment
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ContextMenuItem">
+            <summary>
+            Schedule Resources that allows the user to create resources for schedule control.
+            </summary>
+            <remarks>This class is used to create resources for schedule control </remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ContextMenuItem.MenuID">
+            <summary>
+            Gets or sets the Menu Unique Identifier.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ContextMenuItem.MenuName">
+            <summary>
+            Gets or sets the schedule Menu's Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ContextMenuItem.CommandName">
+            <summary>
+            Gets or sets the schedule command's Name.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.IEnumerableExtensions">
+            <summary>
+            Allows to the get the extensions for a schedule control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.IEnumerableExtensions.Field(System.Object,System.String)">
+            <summary>
+            Get the field Value from IQueryable Datasource Record
+            </summary>
+            <param name="source">The source object that receives the IQueryable record object.</param>
+            <param name="propertyName">The propertyName object that indicates the name of the property.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.IEnumerableExtensions.ScheduleActions``1(System.Collections.IEnumerable)">
+            <summary>
+            redirect to Action result base with data from Post ActionResult method.
+            </summary>
+            <typeparam name="T">The type parameter object that indicates the schedule html action result class.</typeparam>
+            <param name="dataSource">The dataSource object that containes the IEnumerable datasource.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.IEnumerableExtensions.ScheduleImportActions``1(System.Collections.IEnumerable,System.String)">
+            <summary>
+            redirect to Action result base with data from Post ActionResult method.
+            </summary>
+            <typeparam name="T">The type parameter object that indicates the schedule Import action result class.</typeparam>
+            <param name="dataSource">The dataSource object that containes the IEnumerable datasource.</param>
+            <param name="filename">The filename string that containes the Ical fileName to import.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.IEnumerableExtensions.ScheduleExportActions``1(System.Collections.IEnumerable,System.String)">
+            <summary>
+            redirect to Action result base with data from Post ActionResult method.
+            </summary>
+            <typeparam name="T">The type parameter object that indicates the schedule export action result class.</typeparam>
+            <param name="dataSource">The dataSource object that containes the IEnumerable datasource.</param>
+            <param name="filename">The filename string that containes the fileName of exporting file.</param>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleExtensions">
+            <summary>
+            Gets the control builder extensions for schedule control.
+            </summary>
+            <remarks>This extension that built the control; otherwise, null if no builder was used.</remarks>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleExtensions.IsAjaxCall(System.Web.Mvc.HtmlHelper)">
+            <summary>
+            check whether the current request is Ajax call or not.
+            </summary>
+            <param name="htmlhelper">The html object that receives the html helper content.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleExtensions.Schedule(System.Web.Mvc.HtmlHelper,System.String,Syncfusion.Mvc.Schedule.SchedulePropertiesModel)">
+            <summary>
+            rendering schedule control with 3(html helper, id, Schedule model,) parameters
+            </summary>
+            <param name="html">The html object that receives the html helper content.</param>
+            <param name="id">The id object that receives the schedule control's unique identifier.</param>
+            <param name="scheduleModel">The scheduleModel object that creates instance for the SchedulePropertiesModel class.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleExtensions.Schedule(Syncfusion.Mvc.Shared.ComponentFactory,System.String,Syncfusion.Mvc.Schedule.SchedulePropertiesModel)">
+            <summary>
+            rendering schedule control with 3(html helper, id, Schedule model,) parameters
+            </summary>
+            <param name="factory">Syncfusion Helper object</param>
+            <param name="id">The id object that receives the schedule control's unique identifier.</param>
+            <param name="scheduleModel">The scheduleModel object that creates instance for the SchedulePropertiesModel class.</param>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.InternetCalendaring">
+            <summary>
+            Specifies Internet Calendaring
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.InternetCalendaring.ParseICalendarContent(System.String)">
+            <summary>
+            Parses the content of the calendar.
+            </summary>
+            <param name="sICalendarContent">Content of the calendar.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.InternetCalendaring.IsICalendarContentValid">
+            <summary>
+            Gets or sets a value indicating whether this instance is I calendar content valid.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is I calendar content valid; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.InternetCalendaring.VEventCollectionProperty">
+            <summary>
+            Gets or sets the V event collection property.
+            </summary>
+            <value>The V event collection property.</value>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.InternetCalendaring.ICSBuilder.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleColumnBuilder.CategorizeField(System.String)">
+            <summary>
+            Create Column for Custom Appoiment Categorize
+            </summary>
+            <param name="_categorize"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Schedule.ScheduleColumnBuilder.CustomStyleField(System.String)">
+            <summary>
+            Add : Custom Appointment Style
+            </summary>
+            <param name="_categorize"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mvc.Schedule.ScheduleColumn">
+            <summary>
+            Schedule Resources that allows the user to create resources for schedule control.
+            </summary>
+            <remarks>This class is used to create resources for schedule control </remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleColumn.FieldName">
+            <summary>
+            Gets or sets the Resource Unique Identifier.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Schedule.ScheduleColumn.BindName">
+            <summary>
+            Gets or sets the schedule Resource's Name.
+            </summary>
+        </member>
+    </members>
+</doc>

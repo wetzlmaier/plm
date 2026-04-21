@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2DDD0230-1DCD-4BC4-8F84-A8253EFB147E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EplusE.Inspire.Variantenmanagement</RootNamespace>
+    <AssemblyName>EplusE.Inspire.Variantenmanagement</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <ApplicationIcon>App.ico</ApplicationIcon>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>true</CodeAnalysisFailOnMissingRules>
+    <DocumentationFile>bin\x86\Debug\EplusE.Inspire.Variantenmanagement.XML</DocumentationFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevZest.SplitContainer">
+      <HintPath>..\..\Library\SplitContainer\SplitContainer\bin\Debug\DevZest.SplitContainer.dll</HintPath>
+    </Reference>
+    <Reference Include="Fluent">
+      <HintPath>..\..\Library\Fluent Ribbon Control Suite 2.0\Assembly\Release\Fluent.dll</HintPath>
+    </Reference>
+    <Reference Include="GalaSoft.MvvmLight.Extras.WPF4">
+      <HintPath>..\..\Library\MVVM Light\GalaSoft.MvvmLight.Extras.WPF4.dll</HintPath>
+    </Reference>
+    <Reference Include="GalaSoft.MvvmLight.WPF4">
+      <HintPath>..\..\Library\MVVM Light\GalaSoft.MvvmLight.WPF4.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=5.0.505.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\EnterpriseLibrary.5.0\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Logging, Version=5.0.505.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\EnterpriseLibrary.5.0\Microsoft.Practices.EnterpriseLibrary.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Practices.EnterpriseLibrary.Logging.Database, Version=5.0.505.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\EnterpriseLibrary.5.0\Microsoft.Practices.EnterpriseLibrary.Logging.Database.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationFramework.Classic" />
+    <Reference Include="Syncfusion.Core">
+      <HintPath>..\..\Library\Syncfusion\4.0\Syncfusion.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Diagram.Wpf">
+      <HintPath>..\..\Library\Syncfusion\4.0\Syncfusion.Diagram.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Wpf">
+      <HintPath>..\..\Library\Syncfusion\4.0\Syncfusion.Shared.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Wpf">
+      <HintPath>..\..\Library\Syncfusion\4.0\Syncfusion.Tools.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.VectorImages.Wpf">
+      <HintPath>..\..\Library\Syncfusion\4.0\Syncfusion.VectorImages.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Interactivity, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\MVVM Light\System.Windows.Interactivity.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="Controller\ModuleController.cs" />
+    <Compile Include="Converter\EntityWithBezeichnungToMenuItemHeaderConverter.cs" />
+    <Compile Include="Design\AnweisungEditDesignData.cs" />
+    <Compile Include="Design\AnweisungstypEditDesignData.cs" />
+    <Compile Include="Design\AnweisungstypCollectionDesignData.cs" />
+    <Compile Include="Design\ArbeitsplatzgruppeEditDesignData.cs" />
+    <Compile Include="Design\BeschraenkungEditDesignData.cs" />
+    <Compile Include="Design\BildEditDesignData.cs" />
+    <Compile Include="Design\AuspraegungEditDesignData.cs" />
+    <Compile Include="Design\MerkmalsgruppeEditDesignData.cs" />
+    <Compile Include="Design\ProduktmerkmalEditDesignData.cs" />
+    <Compile Include="Design\EntityWithBezeichnungEditDesignData.cs" />
+    <Compile Include="Design\ProduktmerkmalZuordnungDesignData.cs" />
+    <Compile Include="Design\ProduktversionEditDesignData.cs" />
+    <Compile Include="ViewModel\BeschraenkungEditViewModel.cs" />
+    <Compile Include="ViewModel\BildProviderCollectionViewModel.cs" />
+    <Compile Include="ViewModel\BildProviderEditViewModel.cs" />
+    <Compile Include="ViewModel\AuspraegungEditViewModel.cs" />
+    <Compile Include="ViewModel\AuspraegungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\BeschraenkungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\AnweisungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IAnweisungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IBeschraenkungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IAuspraegungEditViewModel.cs" />
+    <Compile Include="ViewModel\IBeschraenkungEditViewModel.cs" />
+    <Compile Include="ViewModel\IBildProviderEditViewModel.cs" />
+    <Compile Include="ViewModel\IAuspraegungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IMasterDataViewModel.cs" />
+    <Compile Include="ViewModel\IProduktmerkmalZuordnungViewModel.cs" />
+    <Compile Include="ViewModel\IProduktversionCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IProduktversionEditViewModel.cs" />
+    <Compile Include="ViewModel\MasterDataViewModel.cs" />
+    <Compile Include="ViewModel\ProduktmerkmalZuordnungViewModel.cs" />
+    <Compile Include="ViewModel\ProduktversionCollectionViewModel.cs" />
+    <Compile Include="ViewModel\ProduktversionEditViewModel.cs" />
+    <Compile Include="ViewModel\IProduktmerkmalCollectionViewModel.cs" />
+    <Compile Include="ViewModel\ProduktmerkmalCollectionViewModel.cs" />
+    <Compile Include="ViewModel\ProduktmerkmalEditViewModel.cs" />
+    <Compile Include="ViewModel\IProduktmerkmalEditViewModel.cs" />
+    <Compile Include="ViewModel\IProduktCollectionViewModel.cs" />
+    <Compile Include="Design\MainViewDesignData.cs" />
+    <Compile Include="Design\MasterDataCollectionDesignData.cs" />
+    <Compile Include="Design\MasterDataEditDesignData.cs" />
+    <Compile Include="Design\ProduktEditDesignData.cs" />
+    <Compile Include="Design\ProzessmodulEditDesignData.cs" />
+    <Compile Include="ViewModel\AnweisungEditViewModel.cs" />
+    <Compile Include="ViewModel\AnweisungstypCollectionViewModel.cs" />
+    <Compile Include="ViewModel\AnweisungstypEditViewModel.cs" />
+    <Compile Include="ViewModel\ArbeitsplatzgruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\ArbeitsplatzgruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\BaugruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\BaugruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\BildCollectionViewModel.cs" />
+    <Compile Include="ViewModel\BildEditViewModel.cs" />
+    <Compile Include="ViewModel\IAnweisungEditViewModel.cs" />
+    <Compile Include="ViewModel\IAnweisungstypCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IAnweisungstypEditViewModel.cs" />
+    <Compile Include="ViewModel\IArbeitsplatzgruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IArbeitsplatzgruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\IBaugruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IBaugruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\IBildCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IBildEditViewModel.cs" />
+    <Compile Include="ViewModel\IMainViewModel.cs" />
+    <Compile Include="ViewModel\IMerkmalsgruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IMerkmalsgruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\IProduktEditViewModel.cs" />
+    <Compile Include="ViewModel\IProduktgruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IProduktgruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\IProzessmodulCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IProzessmodulEditViewModel.cs" />
+    <Compile Include="ViewModel\ModalEntityEditor.cs" />
+    <Compile Include="ViewModel\ProduktCollectionViewModel.cs" />
+    <Compile Include="ViewModel\ProduktEditViewModel.cs" />
+    <Compile Include="ViewModel\ProzessmodulCollectionViewModel.cs" />
+    <Compile Include="ViewModel\EntityWithBezeichnungCollectionViewModel.cs" />
+    <Compile Include="ViewModel\MasterDataCollectionViewModel.cs" />
+    <Compile Include="ViewModel\MasterDataEditViewModel.cs" />
+    <Compile Include="ViewModel\IMasterDataCollectionViewModel.cs" />
+    <Compile Include="ViewModel\IMasterDataEditViewModel.cs" />
+    <Compile Include="ViewModel\MainViewModel.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ViewModel\MerkmalsgruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\MerkmalsgruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\ProduktgruppeCollectionViewModel.cs" />
+    <Compile Include="ViewModel\ProduktgruppeEditViewModel.cs" />
+    <Compile Include="ViewModel\ProzessmodulEditViewModel.cs" />
+    <Compile Include="View\AnweisungEditView.xaml.cs">
+      <DependentUpon>AnweisungEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\BeschraenkungEditView.xaml.cs">
+      <DependentUpon>BeschraenkungEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\BildProviderEditView.xaml.cs">
+      <DependentUpon>BildProviderEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\AuspraegungEditView.xaml.cs">
+      <DependentUpon>AuspraegungEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ProduktmerkmalEditView.xaml.cs">
+      <DependentUpon>ProduktmerkmalEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\MasterDataCollectionView.xaml.cs">
+      <DependentUpon>MasterDataCollectionView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\EntityWithBezeichnungEditView.xaml.cs">
+      <DependentUpon>EntityWithBezeichnungEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ProduktEditView.xaml.cs">
+      <DependentUpon>ProduktEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ProduktmerkmalZuordnungView.xaml.cs">
+      <DependentUpon>ProduktmerkmalZuordnungView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ProduktversionEditView.xaml.cs">
+      <DependentUpon>ProduktversionEditView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ProzessmodulEditView.xaml.cs">
+      <DependentUpon>ProzessmodulEditView.xaml</DependentUpon>
+    </Compile>
+    <Page Include="View\AnweisungEditView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\BeschraenkungEditView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\BildProviderEditView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\AuspraegungEditView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\ProduktmerkmalEditView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\MasterDataCollectionView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\MainView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="..\GeneralAssemblyInfo.cs">
+      <Link>GeneralAssemblyInfo.cs</Link>
+    </Compile>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="View\MainView.xaml.cs">
+      <DependentUpon>MainView.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="View\EntityWithBezeichnungEditView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ProduktEditView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ProduktmerkmalZuordnungView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ProduktversionEditView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ProzessmodulEditView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="WorkspaceResources.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EplusE.Inspire.BusinessLogic\EplusE.Inspire.BusinessLogic.csproj">
+      <Project>{D581AADD-AEF2-4586-BFB8-EDC4829E071F}</Project>
+      <Name>EplusE.Inspire.BusinessLogic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Common\EplusE.Inspire.Common.csproj">
+      <Project>{74F0A212-5216-4C5A-9DE6-75760DBEFA4E}</Project>
+      <Name>EplusE.Inspire.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Controls\EplusE.Inspire.Controls.csproj">
+      <Project>{71B56811-BE5F-4DAE-A2BB-E41AC2832139}</Project>
+      <Name>EplusE.Inspire.Controls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DataAccess.EntityFramework\EplusE.Inspire.DataAccess.EntityFramework.csproj">
+      <Project>{25B4065A-B0E1-48D9-A49C-005DBB20E7AA}</Project>
+      <Name>EplusE.Inspire.DataAccess.EntityFramework</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DomainModel.EntityFramework\EplusE.Inspire.DomainModel.EntityFramework.csproj">
+      <Project>{06923115-E669-4606-98FC-3E6E19255B06}</Project>
+      <Name>EplusE.Inspire.DomainModel.EntityFramework</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DomainModel\EplusE.Inspire.DomainModel.csproj">
+      <Project>{2B3773D8-EA14-487B-BE75-962FBB77581C}</Project>
+      <Name>EplusE.Inspire.DomainModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Logging\EplusE.Inspire.Logging.csproj">
+      <Project>{8A1D7943-99F2-4D1F-9A69-B8965C46414C}</Project>
+      <Name>EplusE.Inspire.Logging</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.Mvvm\EplusE.Inspire.Mvvm.csproj">
+      <Project>{2ECFDE07-9CDE-4F47-9AEA-9DA7CFD0E9FD}</Project>
+      <Name>EplusE.Inspire.Mvvm</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Model\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="ControlStyles.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="App.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ExampleData.sql">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

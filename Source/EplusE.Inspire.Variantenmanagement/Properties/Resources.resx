@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AnweisungCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="AnweisungCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Anweisungen verwalten</value>
+  </data>
+  <data name="AnweisungEditViewModel_DisplayName" xml:space="preserve">
+    <value>Anweisung bearbeiten</value>
+  </data>
+  <data name="AnweisungEditView_Clipboard" xml:space="preserve">
+    <value>Zwischenablage</value>
+  </data>
+  <data name="AnweisungEditView_Document" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="AnweisungEditView_Edit" xml:space="preserve">
+    <value>Bearbeiten</value>
+  </data>
+  <data name="AnweisungEditView_Insert" xml:space="preserve">
+    <value>Einfügen</value>
+  </data>
+  <data name="AnweisungEditView_Paragraph" xml:space="preserve">
+    <value>Absatz</value>
+  </data>
+  <data name="AnweisungEditView_Table" xml:space="preserve">
+    <value>Tabelle</value>
+  </data>
+  <data name="AnweisungEditView_Templates" xml:space="preserve">
+    <value>Formatvorlagen</value>
+  </data>
+  <data name="AnweisungstypCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="AnweisungstypCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Anweisungstypen verwalten</value>
+  </data>
+  <data name="AnweisungstypEditViewModel_DisplayName" xml:space="preserve">
+    <value>Anweisungstyp bearbeiten</value>
+  </data>
+  <data name="ArbeitsplatzgruppeCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="ArbeitsplatzgruppeCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Arbeitsplatzgruppen verwalten</value>
+  </data>
+  <data name="ArbeitsplatzgruppeEditViewModel_DisplayName" xml:space="preserve">
+    <value>Arbeitsplatzgruppe bearbeiten</value>
+  </data>
+  <data name="AuspraegungCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="AuspraegungCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Ausprägungen verwalten</value>
+  </data>
+  <data name="AuspraegungEditViewModel_DisplayName" xml:space="preserve">
+    <value>Ausprägungen bearbeiten</value>
+  </data>
+  <data name="BaugruppeCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="BaugruppeCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Baugruppen verwalten</value>
+  </data>
+  <data name="BaugruppeEditViewModel_DisplayName" xml:space="preserve">
+    <value>Baugruppe bearbeiten</value>
+  </data>
+  <data name="BeschraenkungCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="BeschraenkungCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Beschränkungen verwalten</value>
+  </data>
+  <data name="BeschraenkungEditViewModel_DisplayName" xml:space="preserve">
+    <value>Beschränkung bearbeiten</value>
+  </data>
+  <data name="BildCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="BildCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Bilder verwalten</value>
+  </data>
+  <data name="BildEditViewModel_DisplayName" xml:space="preserve">
+    <value>Bild bearbeiten</value>
+  </data>
+  <data name="BildProviderEditViewModel_ImageFiles" xml:space="preserve">
+    <value>Bilder</value>
+  </data>
+  <data name="MerkmalsgruppeCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="MerkmalsgruppeCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Merkmalsgruppen verwalten</value>
+  </data>
+  <data name="MerkmalsgruppeEditViewModel_DisplayName" xml:space="preserve">
+    <value>Merkmalsgruppe bearbeiten</value>
+  </data>
+  <data name="Null_DisplayName" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="ProduktCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="ProduktCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Produkte verwalten</value>
+  </data>
+  <data name="ProduktEditViewModel_DisplayName" xml:space="preserve">
+    <value>Produkt bearbeiten</value>
+  </data>
+  <data name="ProduktgruppeCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="ProduktgruppeCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Produktgruppen verwalten</value>
+  </data>
+  <data name="ProduktgruppeEditViewModel_DisplayName" xml:space="preserve">
+    <value>Produktgruppe bearbeiten</value>
+  </data>
+  <data name="ProduktmerkmalCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="ProduktmerkmalCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Produktmerkmale verwalten</value>
+  </data>
+  <data name="ProduktmerkmalEditViewModel_DisplayName" xml:space="preserve">
+    <value>Produktmerkmal bearbeiten</value>
+  </data>
+  <data name="ProduktversionCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="ProduktversionCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Produktversionen verwalten</value>
+  </data>
+  <data name="ProduktversionEditViewModel_DisplayName" xml:space="preserve">
+    <value>Produktversion bearbeiten</value>
+  </data>
+  <data name="ProduktversionEditViewModel_NoAnweisungAssigned" xml:space="preserve">
+    <value>Es wurde keine Anweisung zugewiesen.</value>
+  </data>
+  <data name="ProduktversionEditViewModel_NoProduktmerkmalAssigned" xml:space="preserve">
+    <value>Es wurde kein Produktmerkmal zugewiesen.</value>
+  </data>
+  <data name="ProduktversionEditView_AuspraegungAvailableItemsHeader" xml:space="preserve">
+    <value>Verfügbare Ausprägungen</value>
+  </data>
+  <data name="ProduktversionEditView_AuspraegungSelectedItemsHeader" xml:space="preserve">
+    <value>Ausgewählte Ausprägungen</value>
+  </data>
+  <data name="ProduktversionEditView_ProduktmerkmalAvailableItemsHeader" xml:space="preserve">
+    <value>Verfügbare Produktmerkmale</value>
+  </data>
+  <data name="ProduktversionEditView_ProduktmerkmalSelectedItemsHeader" xml:space="preserve">
+    <value>Ausgewählte Produktmerkmale</value>
+  </data>
+  <data name="ProzessmodulCollectionViewModel_DisplayIndex" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="ProzessmodulCollectionViewModel_DisplayName" xml:space="preserve">
+    <value>Prozessmodule verwalten</value>
+  </data>
+  <data name="ProzessmodulEditViewModel_DisplayName" xml:space="preserve">
+    <value>Prozessmodul bearbeiten</value>
+  </data>
+  <data name="UnhandledException_UnknownError" xml:space="preserve">
+    <value>Unbekannter Anwendungsfehler</value>
+  </data>
+</root>

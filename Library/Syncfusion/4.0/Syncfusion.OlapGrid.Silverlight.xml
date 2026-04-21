@@ -1,0 +1,2442 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapGrid.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell">
+            <summary>
+            OlapGrid Cell
+            </summary>
+            <remarks>
+            This cell allows the user to drill up and down through the OLAP data also it has
+            an ability to render itself as a hyperlink control
+            </remarks>
+            
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.CellDescriptorProperty">
+            <summary>
+            Describes the cell structure
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.IsHyperlinkCellProperty">
+            <summary>
+            Gets or sets weather this instance is Hyperlink cell or not
+            </summary>
+            <remarks>
+            If this property it marked as true then this will have as an hyperlink control
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.#ctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.innerBorder_MouseUp(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseUp event of the innerBorder control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.contextMenu_Opened(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the opened event of the ContextMenu control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.contextMenuItemAdv_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the ContextMenuItemAdv control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.ContextMenuPopulation(Syncfusion.Windows.Shared.ContextMenuAdv)">
+            <summary>
+            Context menu population.
+            </summary>
+            <param name="items">The items.</param>
+            <param name="m_contextMenu">The m_context menu.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.RefreshOnContextMenuItemSelection(System.String,Syncfusion.OlapSilverlight.Reports.Items)">
+            <summary>
+            Refresh control on context menu item selection.
+            </summary>
+            <param name="_headerText">The _header text.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.expandbutton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the expandbutton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.OlapGridExpandHyperlinkCell_MouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseLeftButtonDown event of the OlapGridExpandHyperlinkCell control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.InternalExpander_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the InternalExpander control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.CellValueTextBlock_MouseDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseDown event of the CellValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.CellValueTextBlock_MouseLeave(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseLeave event of the CellValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.CellValueTextBlock_MouseEnter(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseEnter event of the CellValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.ExpanderClicked">
+            <summary>
+            Occurs when the header cell expander clicked.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.LinkClicked">
+            <summary>
+            Occurs when link cell clicked.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.ExpanderStyle">
+            <summary>
+            Gets the Expander Style.
+            </summary>
+            <value>The expander style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.GridControl">
+            <summary>
+            Gets or sets the OlapGrid Control
+            </summary>
+            <value>The grid control.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>The cell descriptor.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.IsHyperlinkCell">
+            <summary>
+            Gets or sets a value indicating whether this instance is hyperlink cell.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is hyperlink cell; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.IsExpanded">
+            <summary>
+            Gets or sets a value indicating whether the Current Cell is expanded.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is expanded; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.HasChildren">
+            <summary>
+            Gets or sets the whether the CellDescriptor has children.
+            </summary>
+            <value>The has children.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.CellValueTextBlock">
+            <summary>
+            Gets or sets the Cell Value Textblock.
+            </summary>
+            <value>The cell value text block.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell.InternalExpander">
+            <summary>
+            Gets or sets the Expander Cell.
+            </summary>
+            <value>The internal expander.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.#ctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.ValueTextBlock_MouseLeave(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseLeave event of the ValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.ValueTextBlock_MouseEnter(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseEnter event of the ValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.ValueTextBlock_PreviewMouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the PreviewMouseLeftButtonDown event of the ValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.GridBase">
+            <summary>
+            Gets or sets the OlapGridBase to get OlapGrid instance
+            </summary>        
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.CellDescriptor">
+            <summary>
+            Gets or sets the associated PivotCellDescriptor for each Cell
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.HAlignment">
+            <summary>
+            Gets the Horizontal alignment of Textblock.
+            </summary>
+            <value>The Horizontal alignment of Textblock.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.ValueTextBlock">
+            <summary>
+            Gets or sets the ValueCell Textblock.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell.LinkClicked">
+            <summary>
+            Occurs when link cell clicked.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCell">
+            <summary>
+            OlapGrid Cell
+            </summary>
+            <remarks>
+            This cell displays the KPI images, based on image type specified in the CellDescriptor
+            </remarks>
+            
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCell.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCell"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCell.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>The cell descriptor.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCell.ImageSource">
+            <summary>
+            Kpi cell images uri
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell.CustomExpander">
+            <summary>
+            Gets or sets the custom expander.
+            </summary>
+            <value>The custom expander.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell.GridControlBase">
+            <summary>
+            Gets or sets the grid control base.
+            </summary>
+            <value>The grid control base.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell.IsExpanded">
+            <summary>
+            Gets or sets a value indicating whether the Current Cell is expanded.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is expanded; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell.ExpanderClicked">
+            <summary>
+            Occurs when the header cell expander clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.ValueCellToolTipConvertor.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Modifies the source data before passing it to the target for display in the UI.
+            </summary>
+            <param name="value">The source data being passed to the target.</param>
+            <param name="targetType">The <see cref="T:System.Type"/> of data expected by the target dependency property.</param>
+            <param name="parameter">An optional parameter to be used in the converter logic.</param>
+            <param name="culture">The culture of the conversion.</param>
+            <returns>
+            The value to be passed to the target dependency property.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.ValueCellToolTipConvertor.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Modifies the target data before passing it to the source object.  This method is called only in <see cref="F:System.Windows.Data.BindingMode.TwoWay"/> bindings.
+            </summary>
+            <param name="value">The target data being passed to the source.</param>
+            <param name="targetType">The <see cref="T:System.Type"/> of data expected by the source object.</param>
+            <param name="parameter">An optional parameter to be used in the converter logic.</param>
+            <param name="culture">The culture of the conversion.</param>
+            <returns>
+            The value to be passed to the source object.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellModel.CalculatePreferredCellSize(System.Int32,System.Int32,Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Windows.Controls.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </summary>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">Vertical or horizontal</param>
+            <returns>The optimal size of the cell.</returns>
+            <overload>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </overload>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellModel.GetFormattedText(Syncfusion.Windows.Controls.Grid.GridStyleInfo,System.Object,System.Int32)">
+            <summary>
+            Gets the formatted text.
+            </summary>
+            <param name="style">The style.</param>
+            <param name="value">The value.</param>
+            <param name="textInfo">The text info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.OnElementMeasured(System.Windows.UIElement,System.Windows.Size)">
+            <summary>
+            Called when [element measured].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="size">The size.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.OnElementArranged(System.Windows.UIElement,System.Windows.Rect)">
+            <summary>
+            Called when [element arranged].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="rect">The rect.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.uiElement_ExpanderClicked(System.Object,Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Handles the ExpanderClicked event of the uiElement control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="!:Syncfusion.Windows.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.uiElement_LinkClicked(System.Object,Syncfusion.Silverlight.Grid.Olap.LinkLabelEventArgs)">
+            <summary>
+            Handles the LinkClicked event of the uiElement control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="!:Syncfusion.Windows.Grid.Olap.LinkLabelEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.UnwireAndWireExpandClicked(Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell)">
+            <summary>
+            Unwires the and wire expand clicked.
+            </summary>
+            <param name="uiElement">The UI element.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.uiElement_CellClicked(System.Object,Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Handles the CellClicked event of the uiElement control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.ProcessCellClick(Syncfusion.OlapSilverlight.Reports.Items,Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Processes the cell click.
+            </summary>
+            <param name="items">The items.</param>
+            <param name="e">The <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.GetMemberElement(Syncfusion.OlapSilverlight.Reports.MemberElementCollection,Syncfusion.OlapSilverlight.Data.Member)">
+            <summary>
+            Gets the previous member element.
+            </summary>
+            <param name="memberElementCollection">The member element collection.</param>
+            <param name="member">The member.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.UnwireAndWireLinkClicked(Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell)">
+            <summary>
+            Unwires the and wire link clicked.
+            </summary>
+            <param name="uiElement">The UI element.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.UnwireLinkClicked(Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCell)">
+            <summary>
+            Unwires the link clicked.
+            </summary>
+            <param name="uiElement">The UI element.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer.PreviousMemberElement">
+            <summary>
+            Gets or sets the previous member element.
+            </summary>
+            <value>The previous member element.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellModel.CalculatePreferredCellSize(System.Int32,System.Int32,Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Windows.Controls.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </summary>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">Vertical or horizontal</param>
+            <returns>The optimal size of the cell.</returns>
+            <overload>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </overload>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellModel.GetFormattedText(Syncfusion.Windows.Controls.Grid.GridStyleInfo,System.Object,System.Int32)">
+            <summary>
+            Gets the formatted text.
+            </summary>
+            <param name="style">The style.</param>
+            <param name="value">The value.</param>
+            <param name="textInfo">The text info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellRenderer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridExpandHyperlinkCellRenderer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellRenderer.UnwireAndWireLinkClicked(Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCell)">
+            <summary>
+            Wire and Unwire the link clicked event
+            </summary>
+            <param name="uiElement">The UI element.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellRenderer.uiElement_LinkClicked(System.Object,Syncfusion.Silverlight.Grid.Olap.LinkLabelEventArgs)">
+            <summary>
+            Handles the LinkClicked event of the uiElement control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="!:Syncfusion.Windows.Grid.Olap.LinkLabelEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellRenderer.OnElementMeasured(System.Windows.UIElement,System.Windows.Size)">
+            <summary>
+            Called when [element measured].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="size">The size.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridHyperlinkCellRenderer.OnElementArranged(System.Windows.UIElement,System.Windows.Rect)">
+            <summary>
+            Called when [element arranged].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="rect">The rect.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCellModel.CalculatePreferredCellSize(System.Int32,System.Int32,Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Windows.Controls.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </summary>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">Vertical or horizontal</param>
+            <returns>The optimal size of the cell.</returns>
+            <overload>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </overload>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCellRenderer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCellRenderer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCellRenderer.OnElementMeasured(System.Windows.UIElement,System.Windows.Size)">
+            <summary>
+            Called when [element measured].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="size">The size.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridKpiCellRenderer.OnElementArranged(System.Windows.UIElement,System.Windows.Rect)">
+            <summary>
+            Called when [element arranged].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="rect">The rect.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellModel.CalculatePreferredCellSize(System.Int32,System.Int32,Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Windows.Controls.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </summary>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">Vertical or horizontal</param>
+            <returns>The optimal size of the cell.</returns>
+            <overload>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </overload>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellModel.GetFormattedText(Syncfusion.Windows.Controls.Grid.GridStyleInfo,System.Object,System.Int32)">
+            <summary>
+            Gets the formatted text.
+            </summary>
+            <param name="style">The style.</param>
+            <param name="value">The value.</param>
+            <param name="textInfo">The text info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer.UnwireAndWireExpandClicked(Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCell)">
+            <summary>
+            Unwires the and wire expand clicked.
+            </summary>
+            <param name="uiElement">The UI element.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer.uiElement_ExpanderClicked(System.Object,Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Handles the ExpanderClicked event of the uiElement control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="!:Syncfusion.Windows.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer.OnElementMeasured(System.Windows.UIElement,System.Windows.Size)">
+            <summary>
+            Called when [element measured].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="size">The size.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridTemplateCellRenderer.OnElementArranged(System.Windows.UIElement,System.Windows.Rect)">
+            <summary>
+            Called when [element arranged].
+            </summary>
+            <param name="el">The el.</param>
+            <param name="rect">The rect.</param>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle">
+            <summary>
+            light weight custom type for defining the olap grid cell style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.NotifyPropertyChanged(System.String)">
+            <summary>
+            Notifies the property changed.
+            </summary>
+            <param name="info">The info.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnBackgroundChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [background changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnFontFamilyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [font family changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnFontSizeChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [font size changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnFontWeightChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [font weight changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnForegroundChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [foreground changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnIsHyperlinkCellChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is hyperlink cell changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.OnStyleChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [style changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.PropertyChanged">
+            <summary>
+            Occurs when a property value changes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.Background">
+            <summary>
+            Gets or sets the background.
+            </summary>
+            <value>The background.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.FontFamily">
+            <summary>
+            Gets or sets the font family.
+            </summary>
+            <value>The font family.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.FontSize">
+            <summary>
+            Gets or sets the size of the font.
+            </summary>
+            <value>The size of the font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.FontWeight">
+            <summary>
+            Gets or sets the font weight.
+            </summary>
+            <value>The font weight.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.Foreground">
+            <summary>
+            Gets or sets the foreground.
+            </summary>
+            <value>The foreground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.IsHyperlinkCell">
+            <summary>
+            Gets or sets a value indicating whether this instance is hyperlink cell.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is hyperlink cell; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle.InternalSourceStyle">
+            <summary>
+            Gets or sets the internal source style.
+            </summary>
+            <value>The internal source style.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity">
+            <summary>
+            Custom type for defining the cell style type identity
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.#ctor(Syncfusion.Windows.Controls.Grid.GridVolatileCellStyles,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity"/> class.
+            </summary>
+            <param name="data">The data.</param>
+            <param name="rowIndex">Index of the row.</param>
+            <param name="colIndex">Index of the col.</param>
+            <param name="offline">if set to <c>true</c> [offline].</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.#ctor(Syncfusion.Windows.Controls.Grid.GridVolatileCellStyles,Syncfusion.Windows.Controls.Cells.RowColumnIndex,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity"/> class.
+            </summary>
+            <param name="data">The data.</param>
+            <param name="pos">The pos.</param>
+            <param name="offline">if set to <c>true</c> [offline].</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.#ctor(Syncfusion.Windows.Controls.Grid.GridVolatileCellStyles,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity"/> class.
+            </summary>
+            <param name="data">A reference to <see cref="!:VolatileData"/>.</param>
+            <param name="rowIndex">Row index.</param>
+            <param name="colIndex">Column index.</param>
+            <overload>
+            Initializes a <see cref="T:Syncfusion.Windows.Controls.Grid.GridStyleInfoIdentity"/>.
+            </overload>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.#ctor(Syncfusion.Windows.Controls.Grid.GridVolatileCellStyles,Syncfusion.Windows.Controls.Cells.RowColumnIndex)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity"/> class.
+            </summary>
+            <param name="data">The data.</param>
+            <param name="pos">The pos.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>The cell descriptor.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.Data">
+            <summary>
+            Reference to <see cref="!:VolatileData"/>.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.IsHyperlinkCell">
+            <summary>
+            Gets or sets a value indicating whether this instance is hyperlink cell.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is hyperlink cell; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity.Style">
+            <summary>
+            Gets or sets the style.
+            </summary>
+            <value>The style.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGrid">
+            <summary>
+            OlapGrid Type
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.VisualStyleProperty">
+            <summary>
+            Visual Style Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SelectedCellProperty">
+            <summary>
+            Selected Cell Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridStyleInfoProperty">
+            <summary>
+            GridStyleInfo Depenedency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.DataProviderProperty">
+            <summary>
+            DataProvider Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ServiceUriProperty">
+            <summary>
+            Service Uri Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.CurrentReportProperty">
+            <summary>
+            Current Report Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OlapDataManagerProperty">
+            <summary>
+            OlapDataManager Dependency Property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGrid"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.WireEvent">
+            <summary>
+            Wires the event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OlapDataManager_CellSetChanged(System.Object,Syncfusion.OlapSilverlight.Manager.CellSetChangedEventArgs)">
+            <summary>
+            Handles the CellSetChanged event of the OlapDataManager control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.OlapSilverlight.Manager.CellSetChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OnOlapDataManagerChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [cube model changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OnVisualStyleChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [Visual Style Changed]
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OnServiceUriChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [Service Uri changed]
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OnCurrentReportChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [Current Report changed]
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.DataBind">
+            <summary>
+            Binds a data source to the invoked control and all its child controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ShowStyleDialog">
+            <summary>
+            Displays a dialog which provides option to change the appearance of Grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GetGridAppearanceSettings">
+            <summary>
+            Gets the grid appearance settings.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SetGridAppearanceSettings(Syncfusion.OlapSilverlight.Reports.GridAppearanceSettings)">
+            <summary>
+            Sets the grid appearance settings.
+            </summary>
+            <param name="gridSettings">The grid settings.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ApplyStylesToGrid">
+            <summary>
+            Applies the styles to grid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.HexStringToColor(System.String)">
+            <summary>
+            Converts the Hexadecimal string to Color object .
+            </summary>
+            <param name="hexString">The hex string.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.RaiseAfterDrillDown(Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Raises the after drill down.
+            </summary>
+            <param name="args">The <see cref="!:Syncfusion.Windows.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.RaiseBeforeDrillDown(Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Raises the before drill down.
+            </summary>
+            <param name="args">The <see cref="!:Syncfusion.Windows.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGrid.RaiseSelectionEvent(Syncfusion.Silverlight.Grid.Olap.OlapGridSelectionChangedEventArgs)">
+            <summary>
+            Raises the Grid Selection event.
+            </summary>
+            <param name="SelectionChangingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.OlapGrid.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGrid.AfterRefresh">
+            <summary>
+            Occurs when [after refresh].
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGrid.BeforeRefresh">
+            <summary>
+            Occurs when [before refresh].
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGrid.LinkClick">
+            <summary>
+            Occurs when [link click].
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SelectionChanged">
+            <summary>
+            Occurs when [selection changed].
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ExpanderStyle">
+            <summary>
+            Gets or sets the Expander Style.
+            </summary>
+            <value>The expander style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridArea">
+            <summary>
+            Gets or sets the grid area.
+            </summary>
+            <value>The grid area.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.OlapDataManager">
+            <summary>
+            Gets or sets OlapDataManager.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ShowProcessingBar">
+            <summary>
+            Show/Hide Grid ProcessingBar
+            </summary>
+            <value><c>true</c> if [show processing bar]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.DefaultReport">
+            <summary>
+            Gets or Sets the Temporary Report
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridProgressBar">
+            <summary>
+            Progress bar popup
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridProgressBarPopup">
+            <summary>
+            Grid processing progress bar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.IsProcessing">
+            <summary>
+            Gets or sets a value indicating whether grid controls is processing.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is processing; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.InternalGrid">
+            <summary>
+            Gets or sets the internal grid.
+            </summary>
+            <value>The internal grid.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridStyleInfo">
+            <summary>
+            Gets or sets the grid style info.
+            </summary>
+            <value>The grid style info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.Window">
+            <summary>
+            Gets or sets the window.
+            </summary>
+            <value>The window.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.IsDataBindCalled">
+            <summary>
+            Gets or sets a value indicating whether this instance is data bind called.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is data bind called; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.Layout">
+            <summary>
+            Gets or sets the layout.
+            </summary>
+            <value>The layout.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ColumnHeaderStyle">
+            <summary>
+            Gets or sets the column header style.
+            </summary>
+            <value>The column header style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SummaryRowStyle">
+            <summary>
+            Gets or sets the summary row style.
+            </summary>
+            <value>The summary row style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SummaryColumnStyle">
+            <summary>
+            Gets or sets the summary column style.
+            </summary>
+            <value>The summary column style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.RowHeaderStyle">
+            <summary>
+            Gets or sets the row header style.
+            </summary>
+            <value>The row header style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ValueCellStyle">
+            <summary>
+            Gets or sets the value cells style.
+            </summary>
+            <value>The value cells style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.FreezeHeaders">
+            <summary>
+            Gets or sets a value indicating whether [freeze headers].
+            </summary>
+            <value><c>true</c> if [freeze headers]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ShowValueCellToolTip">
+            <summary>
+            Gets or sets a value indicating whether [show value cells tool tip].
+            </summary>
+            <value>
+            	<c>true</c> if [show value cells tool tip]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ServiceUri">
+            <summary>
+            Gets or Sets the Service Path for OlapGrid
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.CurrentReport">
+            <summary>
+            Gets or Sets the CurrentReport for OlapDataManager
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.DataProvider">
+            <summary>
+            Gets or Sets DataProvider
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.AllowSelection">
+            <summary>
+            Gets or sets a value indicating whether [allow selection].
+            </summary>
+            <value><c>true</c> if [allow selection]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SelectedItems">
+            <summary>
+            Gets or sets the Selected items which is an IEnumerable collection of Columns, Rows and Value.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ValueCellTextAlignment">
+            <summary>
+            Gets or sets the value cell text alignment.
+            </summary>
+            <value>The value cell text alignment.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridLineStroke">
+            <summary>
+            Gets or sets the GridLineStroke.
+            </summary>
+            <value>The GridLineStroke.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridLineThickness">
+            <summary>
+            Gets or sets the border thickness of a control.
+            </summary>
+            <value></value>
+            <returns>A thickness value; the default is a thickness of 0 on all four sides.</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.VisualStyle">
+            <summary>
+            Gets or Sets the VisualStyle of OlapGrid
+            </summary>
+            <value>The Visual Style</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.SelectedCell">
+            <summary>
+            Gets or Sets the SelecedCell of OlapGrid
+            </summary>
+            <value>Selected Cell</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ResizeColumnsToFit">
+            <summary>
+            Gets or sets a value indicating whether to resize columns to fit.
+            </summary>
+            <value><c>true</c> if [resize columns to fit]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ResizeRowsToFit">
+            <summary>
+            Gets or sets a value indicating whether to resize rows to fit.
+            </summary>
+            <value><c>true</c> if [resize rows to fit]; otherwise, <c>false</c>.</value>    
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.AllowResizeColumns">
+            <summary>
+            Gets or sets a value indicating whether to [allow resize columns].
+            </summary>
+            <value><c>true</c> if [allow resize columns]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.AllowResizeRows">
+            <summary>
+            Gets or sets a value indicating whether [allow resize rows].
+            </summary>
+            <value><c>true</c> if [allow resize rows]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.EnableColumnHeaderContextMenu">
+            <summary>
+            Gets or sets a value indicating whether to enable context menu for column header.
+            NOTE: Applicable only for OLAP cube information.
+            </summary>
+            <value>
+            	<c>true</c> if [enable column header context menu]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.EnableRowHeaderContextMenu">
+            <summary>
+            Gets or sets a value indicating whether to enable context menu for row header.
+            NOTE: Applicable only for OLAP cube information.
+            </summary>
+            <value>
+            	<c>true</c> if [enable row header context menu]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ConditionalFormats">
+            <summary>
+            Gets or sets the conditional formats to be applied for OlapGrid.
+            </summary>
+            <value>The conditional formats.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.ShowConditionalFormats">
+            <summary>
+            Gets or sets a value indicating whether [show conditional formats].
+            </summary>
+            <value>
+            	<c>true</c> if [show conditional formats]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGrid.GridSettings">
+            <summary>
+            Gets or sets the grid settings.
+            </summary>
+            <value>The grid settings.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridException">
+            <summary>
+            OlapGrid Exception class
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridException.#ctor(System.String,System.Exception)">
+            <summary>
+            Initializes a new instance of the <see cref="!:OlapGridExceptoin"/> class.
+            </summary>
+            <param name="message">The message.</param>
+            <param name="innerException">The inner exception.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridException.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="!:OlapGridExceptoin"/> class.
+            </summary>
+            <param name="message">The message.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridException.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:OlapGridExceptoin"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridException.#ctor(System.Exception)">
+            <summary>
+            Initializes a new instance of the <see cref="!:OlapGridExceptoin"/> class.
+            </summary>
+            <param name="innerException">The inner exception.</param>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle">
+            <summary>
+            Specifies the Visual Style for OlapGrid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle.Blend">
+            <summary>
+            Provide Blend Style for OlapGrid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle.Metro">
+            <summary>
+            Provide Metro Style for OlapGrid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle.Default">
+            <summary>
+            Provide Default Style for OlapGrid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle.Office2007Blue">
+            <summary>
+            Provide Office 2007 Blue Style for OlapGrid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle.Office2007Black">
+            <summary>
+            Provide Office 2007 Black Style for OlapGrid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridVisualStyle.Office2007Silver">
+            <summary>
+            Provide Office 2007 Silver Style for OlapGrid
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridBase">
+            <summary>
+            OlapGrid Renderer
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridBase"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.OlapGridBase_SelectionChanging(System.Object,Syncfusion.Windows.Controls.Grid.GridSelectionChangingEventArgs)">
+            <summary>
+            Handles the SelectionChanging event of the OlapGridBase control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridSelectionChangingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.Style_PropertyChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            Handles the PropertyChanged event of the Style control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.UnwireAndWireEvents(Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle)">
+            <summary>
+            Unwires the and wire events.
+            </summary>
+            <param name="cellStyle">The cell style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.RaiseLabelClick(Syncfusion.Silverlight.Grid.Olap.LinkLabelEventArgs)">
+            <summary>
+            Raises the label click.
+            </summary>
+            <param name="args">The <see cref="!:Syncfusion.Windows.Grid.Olap.LinkLabelEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.RaiseBeforeRefresh(Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Raises the before refresh.
+            </summary>
+            <param name="args">The <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.RaiseAfterRefresh(Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Raises the after refresh.
+            </summary>
+            <param name="args">The <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.OnResizingColumns(Syncfusion.Windows.Controls.Grid.GridResizingColumnsEventArgs)">
+            <summary>
+            Raises the <see cref="E:ResizingColumns"/> event.
+            </summary>
+            <param name="args">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridResizingColumnsEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.OnResizingRows(Syncfusion.Windows.Controls.Grid.GridResizingRowsEventArgs)">
+            <summary>
+            Raises the <see cref="E:ResizingRows"/> event.
+            </summary>
+            <param name="args">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridResizingRowsEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.DataBind">
+            <summary>
+            Binds the data and renders the OlapGrid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.FillSelectedItems(Syncfusion.Windows.Controls.Grid.GridRangeInfo)">
+            <summary>
+            Fills the selected items with appropriate Column, Row and Value based on the Specified Range
+            </summary>
+            <param name="gridRangeInfo">The grid range info.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.GetColumnList(System.Int32)">
+            <summary>
+            Gets the column list.
+            </summary>
+            <param name="gridRangeInfo">The grid range info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.GetRowList(System.Int32)">
+            <summary>
+            Gets the row list.
+            </summary>
+            <param name="gridRangeInfo">The grid range info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.GetParentCell(Syncfusion.OlapSilverlight.Engine.PivotCellDescriptor)">
+            <summary>
+            Gets the parent cell.
+            </summary>
+            <param name="pivotCellDescriptor">The pivot cell descriptor.</param>
+            <returns></returns>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.AfterRefresh">
+            <summary>
+            Event triggers before refreshing the data
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.BeforeRefresh">
+            <summary>
+            Event triggers after refreshing the data
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.LinkClick">
+            <summary>
+            Event triggers when the hyperlink cell is been clicked
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.FreezeHeaders">
+            <summary>
+            Gets or sets a value indicating whether header cells are freezed
+            </summary>
+            <remarks>
+            This property enable you to freeze or unfreeze the header cells
+            </remarks>
+            <value>
+            <see langword="true" /> if ; otherwise, <see langword="false" />.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ValueCellTextAlignment">
+            <summary>
+            Gets or sets the value cell text alignment.
+            </summary>
+            <value>The value cell text alignment.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.GridLineStroke">
+            <summary>
+            Gets or sets the GridLineStroke.
+            </summary>
+            <value>The GridLineStroke.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.GridLineThickness">
+            <summary>
+            Gets or sets the border thickness of a control.
+            </summary>
+            <value></value>
+            <returns>A thickness value; the default is a thickness of 0 on all four sides.</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.SelectedItems">
+            <summary>
+            Gets or sets the selected items.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.DataManager">
+            <summary>
+            Gets or sets the data manager.
+            </summary>
+            <value>The data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.Model">
+            <summary>
+            Gets or sets the model.
+            </summary>
+            <value>The model.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ColumnHeaderStyle">
+            <summary>
+            Gets or sets the column header style.
+            </summary>
+            <value>The column header style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.RowHeaderStyle">
+            <summary>
+            Gets or sets the row header style.
+            </summary>
+            <value>The row header style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.SummaryColumnStyle">
+            <summary>
+            Gets or sets the summary column style.
+            </summary>
+            <value>The summary column style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.SummaryRowStyle">
+            <summary>
+            Gets or sets the summary row style.
+            </summary>
+            <value>The summary row style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ValueCellStyle">
+            <summary>
+            Gets or sets the value cells style.
+            </summary>
+            <value>The value cells style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ShowValueCellToolTip">
+            <summary>
+            Gets or sets a value indicating whether [show value cells tool tip].
+            </summary>
+            <value>
+            	<c>true</c> if [show value cells tool tip]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ShowHeaderCellsToolTip">
+            <summary>
+            Gets or sets a value indicating whether [show header cells tool tip].
+            </summary>
+            <value>
+            	<c>true</c> if [show header cells tool tip]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ShowMemberPropertiesToolTip">
+            <summary>
+            Gets or sets a value indicating whether [show member properties tool tip].
+            </summary>
+            <value>
+            	<c>true</c> if [show member properties tool tip]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.AllowSelection">
+            <summary>
+            Gets or sets a value indicating whether [allow selection].
+            </summary>
+            <value><c>true</c> if [allow selection]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ResizeColumnsToFit">
+            <summary>
+            Gets or sets a value indicating whether to Resize columns to fit.
+            </summary>
+            <value><c>true</c> if [resize columns to fit]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.ResizeRowsToFit">
+            <summary>
+            Gets or sets a value indicating whether to Resize rows to fit.
+            </summary>
+            <value><c>true</c> if [resize rows to fit]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.IsProcessing">
+            <summary>
+            Gets or sets a value indicating whether this drill processing is on progress
+            </summary>
+            <value>
+            <see langword="true" /> if this instance ; otherwise, <see langword="false" />.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.IsResizeColumnsUpdated">
+            <summary>
+            Gets or sets a value indicating whether this instance is resize columns updated.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is resize columns updated; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridBase.OlapGrid">
+            <summary>
+            Gets or sets the OlapGridControl
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridModel">
+            <summary>
+             The GridModel class for OlapGrid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridModel"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.#ctor(Syncfusion.Silverlight.Grid.Olap.OlapGridBase)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridModel"/> class.
+            </summary>
+            <param name="grid">The grid.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.bgWorker_RunWorkerCompleted(System.Object,System.ComponentModel.RunWorkerCompletedEventArgs)">
+            <summary>
+            Handles the RunWorkerCompleted event of the bgWorker control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.ComponentModel.RunWorkerCompletedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.op_Completed(System.Object,System.EventArgs)">
+            <summary>
+            Handles the Completed event of the op control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.ProcessCellClick(Syncfusion.OlapSilverlight.Engine.PivotCellDescriptor,Syncfusion.Silverlight.Grid.Olap.OlapGridBase,Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Processes the cell click.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <param name="gridBase">The grid base.</param>
+            <param name="e">The <see cref="!:Syncfusion.Windows.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.ResetVisibleRowColCount">
+            <summary>
+            Resets the visible row col count.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.Reset">
+            <summary>
+            Resets this instance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.GetGridCellStyleInfo(Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle)">
+            <summary>
+            Gets the grid cell style info.
+            </summary>
+            <param name="gridCellStyle">The grid cell style.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.GridExpanderClick(Syncfusion.OlapSilverlight.Engine.PivotCellDescriptor,Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs)">
+            <summary>
+            Grids the expander click.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <param name="e">The <see cref="!:Syncfusion.Windows.Grid.Olap.OlapGridDrillDownEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.InvalidateDisplay">
+            <summary>
+            Invalidates the display.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.OnQueryCellInfo(Syncfusion.Windows.Controls.Grid.GridQueryCellInfoEventArgs)">
+            <summary>
+            Raises the <see cref="E:QueryCellInfo"/> event.
+            </summary>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridQueryCellInfoEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.Refresh">
+            <summary>
+            Refreshes this instance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.UpdateCellStyle(Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle,Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyleInfoIdentity)">
+            <summary>
+            Updates the cell style.
+            </summary>
+            <param name="gridStyleInfo">The grid style info.</param>
+            <param name="gridCellStyle">The grid cell style.</param>
+            <param name="cellIdentity">The cell identity.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.Engine">
+            <summary>
+            Gets or sets the engine.
+            </summary>
+            <value>The engine.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridModel.Grid">
+            <summary>
+            Gets or sets the grid.
+            </summary>
+            <value>The grid.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.SelectedItems">
+            <summary>
+            This class defines the IEnumerable collection of SelectedItem in Grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.SelectedItems.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.SelectedItems"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.SelectedItem">
+            <summary>
+            This class represents the Column, Row and Value of SelectedItem
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.SelectedItem.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.SelectedItem"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.SelectedItem.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.SelectedItem.Column">
+            <summary>
+            Gets the column.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.SelectedItem.Row">
+            <summary>
+            Gets or sets the row.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.SelectedItem.ColumnList">
+            <summary>
+            Gets or sets the list of column of Selected Item.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.SelectedItem.RowList">
+            <summary>
+            Gets or sets the list of row of Selected Item.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.SelectedItem.Value">
+            <summary>
+            Gets or sets the value of Selected Item.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.SelectedItem.FormattedValue">
+            <summary>
+            Gets or sets the formatted value.
+            </summary>
+            <value>The formatted value.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat">
+            <summary>
+            Defines the conditional formatting setting for <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGrid"/>
+            </summary>            
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.NameProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.Name"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.StyleProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.CellStyle"/> property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.ApplyFormat(Syncfusion.OlapSilverlight.Engine.PivotCellDescriptor,System.String)">
+            <summary>
+            Checks whether the current cell qualifies for conditional formatting
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.GetCompliedDelegate(Syncfusion.OlapSilverlight.Engine.PivotCellDescriptor,System.String)">
+            <summary>
+            Gets the complied delegate.
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <param name="associatedMeasure">The associated measure.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.Predicate(System.Linq.Expressions.ParameterExpression,Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType,System.Object)">
+            <summary>
+            Returns the Predicate based on ConditionType and Parameter Expression
+            </summary>
+            <param name="paramExp">The param exp.</param>
+            <param name="pivotGridDataConditionType">Type of the Olap grid data condition.</param>
+            <param name="value">The value.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.CellStyle">
+            <summary>
+            Gets or sets the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridCellStyle"/> for the specified condition.
+            </summary>
+            <value>The style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionalFormat.Conditions">
+            <summary>
+            Gets or sets the conditions.
+            </summary>
+            <value>The conditions.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition">
+            <summary>
+            Define the condition settings for <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGrid"/> to apply.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.OlapGridDataConditionTypeProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.ConditionType"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.ValueProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.Value"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.PredicateTypeProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.PredicateType"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.MeasureElementProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.MeasureElement"/> property.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.ConditionType">
+            <summary>
+            Gets or sets the type of the condition.
+            </summary>
+            <value>The type of the condition.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.Value">
+            <summary>
+            Gets or sets the value.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.PredicateType">
+            <summary>
+            Gets or sets the type of the predicate.
+            </summary>
+            <value>The type of the predicate.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDataCondition.MeasureElement">
+            <summary>
+            Gets or sets the name of measure element for which formatting need to be applied.
+            </summary>
+            <value>The name of the measure element.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType">
+            <summary>
+            Specifies the type of condition to be used in Conditional Formatting.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType.Equals">
+            <summary>
+            Performs an Equals opertion on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType.NotEquals">
+            <summary>
+            Performs a NotEquals operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType.LessThan">
+            <summary>
+            Performs a LessThan operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType.LessThanOrEqual">
+            <summary>
+            Performs a LessThanOrEqual operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType.GreaterThan">
+            <summary>
+            Performs a GreatherThan operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.OlapGridDataConditionType.GreaterThanOrEqual">
+            <summary>
+            Performs a GreaterThanOrEqual operation on the operands.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs">
+            <summary>
+            OlapGridDrillDownEventArgs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs.#ctor(System.Windows.UIElement)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs"/> class.
+            </summary>
+            <param name="gridArea">The grid area.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs.GridArea">
+            <summary>
+            Gets or sets the waiting dialog.
+            </summary>
+            <value>The waiting dialog.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs.ShowDefaultIndicator">
+            <summary>
+            Gets or sets a value indicating whether [show default indicator].
+            </summary>
+            <value>
+            <c>true</c> if [a default waiting dialog will be displayed on drill down]; user can customize the dialog, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>The cell descriptor.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridDrillDownEventArgs.CurrentCursor">
+            <summary>
+            Gets or sets the current cursor.
+            </summary>
+            <value>The current cursor.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.LinkLabelEventArgs.#ctor(Syncfusion.OlapSilverlight.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.LinkLabelEventArgs"/> class.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.LinkLabelEventArgs.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>The cell descriptor.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridSelectionChangedEventArgs.#ctor(Syncfusion.Windows.Controls.Grid.GridRangeInfo,Syncfusion.Silverlight.Grid.Olap.SelectedItems,Syncfusion.Windows.Controls.Grid.GridSelectionReason)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridSelectionChangedEventArgs"/> class.
+            </summary>
+            <param name="RangeInfo">The range info.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridSelectionChangedEventArgs.CellRangeInfo">
+            <summary>
+            Gets or sets the Cell Range Information.
+            </summary>
+            <value>The Cell range info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridSelectionChangedEventArgs.SelectedItems">
+            <summary>
+            Gets or sets the Selected items in the IEnumerable form of Columns, Rows and Value.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.OlapGridSelectionChangedEventArgs.SelectionReason">
+            <summary>
+            Gets or sets the Selection reason.
+            </summary>
+            <value>The selection reason.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.OlapGridUtils">
+            <summary>
+            OlapGridUtils
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridUtils.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Grid.Olap.OlapGridUtils"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.OlapGridUtils.GetDefaultTable">
+            <summary>
+            Gets the default table.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper">
+            <summary>
+            ResourceWrapper is used to apply the static resource to Silverlight-Components
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.Loading">
+            <summary>
+            Gets or Sets the Loading for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.HeaderStyle">
+            <summary>
+            Gets or Sets the HeaderStyle for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.ColumnHeader">
+            <summary>
+            Gets or Sets the ColumnHeader for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.Background">
+            <summary>
+            Gets or Sets the Background for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.Foreground">
+            <summary>
+            Gets or Sets the Foreground for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.RowHeader">
+            <summary>
+            Gets or Sets the RowHeader for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.HeaderFont">
+            <summary>
+            Gets or Sets the HeaderFont for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.FontSize">
+            <summary>
+            Gets or Sets the FontSize for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.FontName">
+            <summary>
+            Gets or Sets the FontName for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.SummaryStyle">
+            <summary>
+            Gets or Sets the SummaryStyle for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.ColumnSummary">
+            <summary>
+            Gets or Sets the ColumnSummary for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.RowSummary">
+            <summary>
+            Gets or Sets the RowSummary for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.SummaryFont">
+            <summary>
+            Gets or Sets the SummaryFont for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.CellStyles">
+            <summary>
+            Gets or Sets the CellStyles for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.FontStyle">
+            <summary>
+            Gets or Sets the FontStyle for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.FontColor">
+            <summary>
+            Gets or Sets the FontColor for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.Common">
+            <summary>
+            Gets or Sets the Common for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.CommonStyles">
+            <summary>
+            Gets or Sets the CommonStyles for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.GridlineColor">
+            <summary>
+            Gets or Sets the GridlineColor for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.Button_OK">
+            <summary>
+            Gets or Sets the Button_OK for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.Button_Cancel">
+            <summary>
+            Gets or Sets the Button_Cancel for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.TooltipMeasure">
+            <summary>
+            Gets or Sets the TooltipMeasure for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.TooltipValue">
+            <summary>
+            Gets or Sets the TooltipValue for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.TooltipColumn">
+            <summary>
+            Gets or Sets the TooltipColumn for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.TooltipRow">
+            <summary>
+            Gets or Sets the TooltipRow for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.ResourceWrapper.CellFontStyles">
+            <summary>
+            Gets or Sets the CellFontStyles for localization use.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.#ctor">
+            <summary>
+            Intialize the type SR
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetLocalizedResourceManager(System.Reflection.Assembly)">
+            <summary>
+            Returns the local ResourceManager according to the input assembly
+            </summary>
+            <param name="controlAssembly">Assembly</param>
+            <returns>ResourceManager</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.ReleaseResources">
+            <summary>
+            Free up all the resource related instances.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetLoader">
+            <summary>
+            Returns the instances of own.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetString(System.Globalization.CultureInfo,System.String,System.Object[])">
+            <summary>
+            Returns the localized string to the corresponding culture and name.
+            </summary>
+            <param name="culture">CultureInfo</param>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetString(System.String)">
+            <summary>
+            Returns the localized string according to the name.
+            </summary>
+            <param name="name">string</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetString(System.String,System.Object[])">
+            <summary>
+            Returns the localized string according the name
+            </summary>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetString(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized string
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized String</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetObject(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetObject(System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetBoolean(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetBoolean(System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetByte(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetByte(System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetChar(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetChar(System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetDouble(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetDouble(System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetFloat(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetFloat(System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetInt(System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetInt(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetLong(System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetLong(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetShort(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Resources.SR.GetShort(System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.LoadingIndicator_Loading">
+            <summary>
+              Looks up a localized string similar to Loading.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_BackgroundColor">
+            <summary>
+              Looks up a localized string similar to Background Color.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_Button_Cancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_Button_OK">
+            <summary>
+              Looks up a localized string similar to OK.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_CellFontStyle">
+            <summary>
+              Looks up a localized string similar to Cell Font Styles.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_CellStyles">
+            <summary>
+              Looks up a localized string similar to Cell Styles.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_ColumnHeader">
+            <summary>
+              Looks up a localized string similar to Column Header.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_ColumnSummary">
+            <summary>
+              Looks up a localized string similar to Column Summary.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_Common">
+            <summary>
+              Looks up a localized string similar to Common.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_CommonStyles">
+            <summary>
+              Looks up a localized string similar to Common Styles.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_FontColor">
+            <summary>
+              Looks up a localized string similar to Font Color.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_FontName">
+            <summary>
+              Looks up a localized string similar to Font Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_FontSize">
+            <summary>
+              Looks up a localized string similar to Font Size.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_FontStyle">
+            <summary>
+              Looks up a localized string similar to Font Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_ForegroundColor">
+            <summary>
+              Looks up a localized string similar to Foreground Color.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_GridlineColor">
+            <summary>
+              Looks up a localized string similar to Gridline Color.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_HeaderFont">
+            <summary>
+              Looks up a localized string similar to Header Font.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_HeaderStyle">
+            <summary>
+              Looks up a localized string similar to Header Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_RowHeader">
+            <summary>
+              Looks up a localized string similar to Row Header.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_RowSummary">
+            <summary>
+              Looks up a localized string similar to Row Summary.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_SummaryFont">
+            <summary>
+              Looks up a localized string similar to Summary Font.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_SummaryStyle">
+            <summary>
+              Looks up a localized string similar to Summary Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_StyleDialog_Title">
+            <summary>
+              Looks up a localized string similar to Choose Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_ToolTip_Column">
+            <summary>
+              Looks up a localized string similar to Column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_ToolTip_Measure">
+            <summary>
+              Looks up a localized string similar to Measure.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_ToolTip_Row">
+            <summary>
+              Looks up a localized string similar to Row.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Resources.Syncfusion_OlapGrid_Silverlight.OlapGrid_ToolTip_Value">
+            <summary>
+              Looks up a localized string similar to Value.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.FormattingWindow">
+            <summary>
+            Formatting window provides options to customize the apperance of grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.#ctor(Syncfusion.Silverlight.Grid.Olap.OlapGrid)">
+            <summary>
+            Constructor to initialize the window
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.OKButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the OK Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.CancelButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the CancelButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.BindStyles">
+            <summary>
+            Bind fontstyle combo box controls  
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.InitializeStyles">
+            <summary>
+            Initial selected items
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.ApplyStylesToGrid">
+            <summary>
+            Applies the styles to grid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.SetStyles">
+            <summary>
+            Set styles for Grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.DefaultStyles">
+            <summary>
+            Default style for exporting files
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.Convert(System.Windows.Media.Color)">
+            <summary>
+            Converts the specified System.Windows.Media.Color to SolidColorBrush.
+            </summary>
+            <param name="value">System.Windows.Media.Color.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.GridStyleInfo">
+            <summary>
+            Gets or sets the grid style info.
+            </summary>
+            <value>The grid style info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.FormattingWindow.Grid">
+            <summary>
+            Gets or sets the OlapGrid.
+            </summary>
+            <value>The grid.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.GroupBox">
+            <summary>
+            Implements a GroupBox control
+            </summary>
+        </member>
+    </members>
+</doc>

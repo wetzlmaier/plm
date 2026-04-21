@@ -1,0 +1,1429 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.GridConverter.Windows</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.GridExcelConverter.GridExcelConverterBase">
+            <summary>
+            GridExcelConverterBase is a base class for specific Grid to Excel Converter controls.
+            Provides Support for Importing the Grid with data's from the spreadsheet.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_GENERAL_FORMAT">
+            <summary>
+            General format.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_NUMBER_FORMAT">
+            <summary>
+            Default number format in Grid cell
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_GENERAL_FORMAT">
+            <summary>
+            General format in Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_CURRENCY_FORMAT">
+            <summary>
+            Currency format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_DECIMAL_FORMAT">
+            <summary>
+            Decimal format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_SCIENTIFIC_FORMAT">
+            <summary>
+            Scientific format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_FIXEDPOINT_FORMAT">
+            <summary>
+            Fixed-point format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_NUMBER_FORMAT">
+            <summary>
+            Number format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_PERCENT_FORMAT">
+            <summary>
+            Percent format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_DATE_FORMAT">
+            <summary>
+            Date format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL_HEX_FORMAT">
+            <summary>
+            Hex format index in the MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_MAX_COLUMN_ZERO_INDEX">
+            <summary>
+            Maximum zero-based index of the column in MS Exce.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_MAX_COLUMN_ONE_INDEX">
+            <summary>
+            Maximum one-based index of the column in MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_MAX_ROW_ZERO_INDEX">
+            <summary>
+            Maximum zero-based index of the row in MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_MAX_ROW_ONE_INDEX">
+            <summary>
+            Maximum one-based index of the row in MS Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL2007_MAX_COLUMN_COUNT">
+            <summary>
+            Maximum one-based index of the column in MS Excel 2007.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_EXCEL2007_MAX_ROW_COUNT">
+            <summary>
+            Maximum one-based index of the row in MS Excel 2007.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_CURRENCY">
+            <summary>
+            Currency format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_DATE">
+            <summary>
+            Date format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_SCIENTIFIC">
+            <summary>
+            Sceintific format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_FIXEDPOINT">
+            <summary>
+            Fixed point format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_GENERAL">
+            <summary>
+            General format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_NUMBER">
+            <summary>
+            Number format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_PERCENT">
+            <summary>
+            Percent format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CHAR_HEX">
+            <summary>
+            Hexadecimal format in the .Net.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_DEFAULT_HALIGNMENT">
+            <summary>
+            Default horizontal alignment.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_DEFAULT_VALIGNMENT">
+            <summary>
+            Default vertical alignment.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_RIGHT_ANGLE">
+            <summary>
+            Right angle value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_MAXIMUM_ANGLE">
+            <summary>
+            Maximum possible angle value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_MINIMUM_SUPPORTED_ANGLE">
+            <summary>
+            Angle that corresponds to 90 rotation value in the XlsIO.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_COLOR_MASK">
+            <summary>
+            Color mask to remove Alpha component.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEFAULT_COLOR">
+            <summary>
+            Default color (white).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.EXCEL_DEFAULT_COLOR">
+            <summary>
+            Excel default color.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_PATTERN_STYLE">
+            <summary>
+            Pattern style with corresponding ExcelPattern value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.PatternStyleToExcelPattern">
+            <summary>
+            PatternStyle - to - ExcelPattern hashtable.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.DEF_CURRENCY_NUMBER_FORMATS">
+            <summary>
+            Array with default currency number formats.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.#cctor">
+            <summary>
+            Static constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.#ctor">
+            <summary>
+            Default constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CreateEngine">
+            <summary>
+            Creates excel engine.
+            </summary>
+            <returns>Newly created ExcelEngine.</returns>
+            <remarks>
+            The caller of this method is responsible for calling
+            Dispose on the created ExcelEngine after all workbooks
+            have been closed and the caller is finished with the engine.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyRowHeightFromGrid(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet)">
+            <summary>
+            Copies row height settings from grid model into excel worksheet.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="sheet">Destination worksheet.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyRowHeightFromGrid(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet,System.Int32)">
+            <summary>
+            Copies row height settings from grid model into excel worksheet.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="iStartGridRow">Start row in the grid.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyColumnWidthFromGrid(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet)">
+            <summary>
+            Copies column width settings from grid model into excel worksheet.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="sheet">Destination worksheet.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyColumnWidthFromGrid(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet,System.Int32)">
+            <summary>
+            Copies column width settings from grid model into excel worksheet.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="iStartGridColumn">Start column in the grid.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyStyles(Syncfusion.Windows.Forms.Grid.GridModel,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies style of grid cell into excel cell.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="iRow">Source cell row index.</param>
+            <param name="iColumn">Source cell column index.</param>
+            <param name="range">Destination range.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyStyle(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies style from grid style into range style.
+            </summary>
+            <param name="gridStyle">Grid style to copy.</param>
+            <param name="destRange">Destination range.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetNumberFormatIndex(Syncfusion.XlsIO.IRange,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Sets number format index for a range from specified grid style.
+            </summary>
+            <param name="range">Range to add format to.</param>
+            <param name="gridStyle">Style to get number format from.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyBrush(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies brush settings from grid cell into excel cell.
+            </summary>
+            <param name="gridCell">Source grid cell.</param>
+            <param name="range">Destination excel cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyFont(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies font settings from grid cell into excel cell.
+            </summary>
+            <param name="gridCell">Source grid cell.</param>
+            <param name="range">Destination excel cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyBorders(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies borders settings from grid cell into excel cell.
+            </summary>
+            <param name="gridCell">Source grid cell.</param>
+            <param name="range">Destination excel cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyAlignment(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies alignment settings from grid cell into excel cell..
+            </summary>
+            <param name="gridCell">Source grid cell.</param>
+            <param name="range">Destination excel cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyBorder(Syncfusion.Windows.Forms.Grid.GridBorder,Syncfusion.XlsIO.IBorder)">
+            <summary>
+            Copies border settings from grid border into excel border.
+            </summary>
+            <param name="cellBorder">Grid border to copy.</param>
+            <param name="rangeBorder">Destination excel border.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineStyles(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combines two styles.
+            </summary>
+            <param name="destinationStyle">Style which is primary and in which result will be accumulated.</param>
+            <param name="baseStyle">Style to combine.</param>
+            <returns>Value indicating that not all properties were set.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineBorders(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combine borders information if necessary.
+            </summary>
+            <param name="destBorders">Destination style.</param>
+            <param name="baseBorders">Source style.</param>
+            <returns>True if not all borders in destBorders were set.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineFont(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combine fonts if necessary.
+            </summary>
+            <param name="destFont">Destination style.</param>
+            <param name="baseFont">Source style.</param>
+            <returns>True if not all font properties in destFont were set.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineBrush(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combines brushes if necessary.
+            </summary>
+            <param name="destStyle">Destination style.</param>
+            <param name="baseStyle">Source style.</param>
+            <returns>True if not the Interior property in destStyle is set.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineAlignment(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combines alignment options if necessary.
+            </summary>
+            <param name="destStyle">Destination style.</param>
+            <param name="baseStyle">Source style.</param>
+            <returns>True if not all font properties in destFont were set.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineFormat(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combines format options if necessary.
+            </summary>
+            <param name="destStyle">Destination style.</param>
+            <param name="baseStyle">Source style.</param>
+            <returns>True if not all format properties in destFont were set.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CombineCellType(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combines CellType if necessary.
+            </summary>
+            <param name="destStyle">Destination style.</param>
+            <param name="baseStyle">Source style.</param>
+            <returns>True if success</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetClosestExcelPattern(Syncfusion.Drawing.PatternStyle)">
+            <summary>
+            Converts PatterStyle into ExcelPattern.
+            </summary>
+            <param name="gridPattern">PatternStyle to convert.</param>
+            <returns>Corresponding ExcelPattern.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetClosestExcelHorizontalAlignment(Syncfusion.Windows.Forms.Grid.GridHorizontalAlignment)">
+            <summary>
+            Converts GridHorizontalAlignment into ExcelHAlign.
+            </summary>
+            <param name="gridHAlign">GridHorizontalAlignment to convert.</param>
+            <returns>Corresponding ExcelHAlign.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetClosestExcelVerticalAlignment(Syncfusion.Windows.Forms.Grid.GridVerticalAlignment)">
+            <summary>
+            Converts GridVerticalAlignment into ExcelVAlign.
+            </summary>
+            <param name="gridVAlign">GridVerticalAlignment to convert.</param>
+            <returns>Corresponding ExcelVAlign.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetExcelLineStyle(Syncfusion.Windows.Forms.Grid.GridBorderStyle)">
+            <summary>
+            Converts GridBorderStyle into ExcelLineStyle.
+            </summary>
+            <param name="gridLineStyle">GridBorderStyle to convert.</param>
+            <returns>Corresponding ExcelLineStyle.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetExcelLineStyle(Syncfusion.Windows.Forms.Grid.GridBorder)">
+            <summary>
+            Converts GridBorder into ExcelLineStyle. 
+            </summary>
+            <remarks>
+            This method also considers GridBorderWeight.
+            </remarks>
+            <param name="gridBorder">GridBorder to convert.</param>
+            <returns>Corresponding ExcelLineStyle.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ConvertFormatFromGridToExcel(Syncfusion.XlsIO.IWorkbook,System.String)">
+            <summary>
+            Converts grid number format into excel number format.
+            </summary>
+            <param name="strGridFormat">Grid format to convert.</param>
+            <returns>Index to the excel format.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExcelToGrid(System.String,Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            A method that converts excel file into GridControl.
+            </summary>
+            <param name="strFileName">File to convert.</param>
+            <param name="grid">Grid which will get converted data.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExcelToGrid(Syncfusion.XlsIO.IWorksheet,Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            A method that exports data from excel worksheet into grid.
+            </summary>
+            <param name="sheet">Worksheet to export from.</param>
+            <param name="grid">Grid to export into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExcelToGrid(System.String,System.Int32[],Syncfusion.Windows.Forms.Grid.GridModel[])">
+            <summary>
+            A method that converts excel workbook into array of grid models.
+            </summary>
+            <param name="strFileName">File to convert.</param>
+            <param name="arrIndexes">Worksheet's indexes to convert.</param>
+            <param name="arrModels">Array of models to convert into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExcelToGrid(System.String,Syncfusion.GridExcelConverter.IndexRange[],Syncfusion.Windows.Forms.Grid.GridModel[])">
+            <summary>
+            A method that converts excel workbook into array of grid models.
+            </summary>
+            <param name="strFileName">File to convert.</param>
+            <param name="arrRanges">Array of worksheet ranges to convert.</param>
+            <param name="arrModels">Array of GridModels to convert into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExcelToGrid(System.String)">
+            <summary>
+            A method that converts excel file into array of grid models.
+            </summary>
+            <param name="strFileName">File name to convert.</param>
+            <returns>Corresponding grid models.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExcelToGrid(Syncfusion.XlsIO.IWorkbook)">
+            <summary>
+            A method that converts excel workbook into array of grid models.
+            </summary>
+            <param name="book">Source workbook to convert.</param>
+            <returns>Corresponding grid models.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ConvertExcelRangeToGrid(Syncfusion.XlsIO.IRange,Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            Puts data from IRange into GridControl.
+            </summary>
+            <param name="rangeToConvert">Range to convert.</param>
+            <param name="grid">Grid to convert into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetCellStyle(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Sets grid cell style based on excel style.
+            </summary>
+            <param name="excelStyle">Source style.</param>
+            <param name="cell">Destination cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetNumberFormat(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Copies number format from excel style into grid cell.
+            </summary>
+            <param name="excelStyle">Source style.</param>
+            <param name="cell">Destination cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetOrientation(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Copies orientation settings from excel style into grid cell.
+            </summary>
+            <param name="excelStyle">Source cell style.</param>
+            <param name="cell">Destination grid cell.</param>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterBase.SkipMergeCellCheckOnSetBorders">
+            <summary>
+            After v6.1 ExcelToGrid Convertion will check for Merged cells when importing borders. 
+            When there is no merged cells this can be set to true to avoid cehcking for MergeCells on 
+            importing borders from exccel cells.
+            <para/>Default value is false.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetBorders(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Sets grid cell borders based on excel style.
+            </summary>
+            <param name="excelStyle">Source style.</param>
+            <param name="cell">Destination cell.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.ConvertExcelBorder(Syncfusion.XlsIO.IBorder)">
+            <summary>
+            Converts excel border into grid border.
+            </summary>
+            <param name="border">Border to convert.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetGridBorderStyle(Syncfusion.XlsIO.ExcelLineStyle)">
+            <summary>
+            Converts ExcelLineStyle into GridBorderStyle.
+            </summary>
+            <param name="excelLineStyle">Line style to convert.</param>
+            <returns>Converted value.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetGridBorderWeight(Syncfusion.XlsIO.ExcelLineStyle)">
+            <summary>
+            Converts ExcelLineStyle into GridBorderWeight.
+            </summary>
+            <param name="excelLineStyle">Line style to convert.</param>
+            <returns>Covnerted value.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetAlignment(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Sets alignment of the GridStyleInfo.
+            </summary>
+            <param name="excelStyle">Excel style to get alignment block from.</param>
+            <param name="cell">GridStyleInfo to set alignment block in.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetGridHAlign(Syncfusion.XlsIO.ExcelHAlign)">
+            <summary>
+            Converts ExcelHAling into GridHorizontalAlignment.
+            </summary>
+            <param name="align">Alignment to convert.</param>
+            <returns>Covnerted value.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetGridVAlign(Syncfusion.XlsIO.ExcelVAlign)">
+            <summary>
+            Converts ExcelVAling into GridVerticalAlignment.
+            </summary>
+            <param name="align">Alignment to convert.</param>
+            <returns>Converted value.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetFont(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Sets font for the cell based on ExcelRW style.
+            </summary>
+            <param name="excelStyle">ExcelRW style to get font setting from.</param>
+            <param name="cell">Cell style to set font.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetClosestNamedColor(System.Drawing.Color)">
+            <summary>
+            Used internally.
+            </summary>
+            <param name="c">color to be parsed for nearest color.</param>
+            <returns>name of the nearest color.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.SetBrush(Syncfusion.XlsIO.IStyle,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Sets cell's brush.
+            </summary>
+            <param name="excelStyle">Excel style containing information about brush.</param>
+            <param name="cell">Style info to set brush in.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.GetClosestGridPattern(Syncfusion.XlsIO.ExcelPattern)">
+            <summary>
+            Converts ExcelPattern into PatternStyle.
+            </summary>
+            <param name="pattern">ExcelPattern to convert.</param>
+            <returns>Converted value.</returns>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyRowHeightToGrid(Syncfusion.XlsIO.IWorksheet,Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            Copies row height information from excel worksheet into grid.
+            </summary>
+            <param name="sheet">Sheet to copy from.</param>
+            <param name="grid">Grid to copy into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyColumnWidthToGrid(Syncfusion.XlsIO.IWorksheet,Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            Copies column width information from excel worksheet into grid.
+            </summary>
+            <param name="sheet">Sheet to copy from.</param>
+            <param name="grid">Grid to copy into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.CopyMergesToGrid(Syncfusion.XlsIO.IWorksheet,Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            Copies merged ranges into grid.
+            </summary>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="grid">Source grid.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.RaiseQueryImportExportCellInfo(Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs)">
+            <summary>
+            Initiates call to <see cref="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.OnQueryImportExportCellInfo(Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs)"/>.
+            </summary>
+            <param name="e">The event arguments.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterBase.OnQueryImportExportCellInfo(Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs)">
+            <summary>
+            Raises the <see cref="E:Syncfusion.GridExcelConverter.GridExcelConverterBase.QueryImportExportCellInfo"/> event.
+            </summary>
+            <param name="e">A <see cref="T:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs"/> that contains the event data.</param>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterBase.UseDefaultAlignment">
+            <summary>
+            Indicates whether default alignment setting should be used when alignment
+            wasn't set. Read-only.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterBase.HeaderBackColor">
+            <summary>
+            A property that gets or sets the exported header cell's back color in worksheet.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExportBorders">
+            <summary>
+            A Virtual property that gets or sets a value indicating whether the cell borders should be exported.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterBase.ExportStyle">
+            <summary>
+            A Virtual property that gets or sets a value indicating whether the styles should get exported.
+            The default value is true.
+            </summary>
+            <remarks>
+            With version 5.1 the GridExcelConverter has been enhanced. 
+            Since it export all style properties, the time taken to export a huge
+            grid will be more relative to below versions GridConverter.
+            If you dont want to export styles this can be set to false.
+            </remarks>
+        </member>
+        <member name="E:Syncfusion.GridExcelConverter.GridExcelConverterBase.QueryImportExportCellInfo">
+            <summary>
+            Occurs for each cell before the <see cref="T:Syncfusion.GridExcelConverter.GridExcelConverterControl"/>
+            imports/ exports and let users customize the cell info.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GridExcelConverter.GridConverterAction">
+            <summary>
+            Specifies the current action of the <see cref="T:Syncfusion.GridExcelConverter.GridExcelConverterControl"/>.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridConverterAction.Import">
+            <summary>
+            Specifies that the event is triggered on importing Excel into GridControl.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridConverterAction.Export">
+            <summary>
+            Specifies that the event is triggered on exporting GridControl to Excel.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventHandler">
+            <summary>
+            Defines the method that handles a <see cref="E:Syncfusion.GridExcelConverter.GridExcelConverterBase.QueryImportExportCellInfo"/> event.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">A <see cref="T:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs"/> that contains the event data.</param>
+        </member>
+        <member name="T:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs">
+            <summary>
+            A sealed class that defines data about the GridImportExportCellInfo event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs.#ctor(Syncfusion.XlsIO.IRange,Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.GridExcelConverter.GridConverterAction,System.Int32,System.Int32)">
+            <summary>
+            Initializes a new object with excel cell and grid cell style info to import/ export.
+            </summary>
+            <param name="excelCell">Excel cell style.</param>
+            <param name="gridCell">Grid cell stlye.</param>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs.GridCell">
+            <summary>
+            A readonly property that gets the style information for the grid cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs.ExcelCell">
+            <summary>
+            A readonly property that gets the style information of excel cell to import/ export.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridImportExportCellInfoEventArgs.Action">
+            <summary>
+            A property that gets an action specifying the current action of <see cref="T:Syncfusion.GridExcelConverter.GridExcelConverterControl"/>.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GridExcelConverter.ConverterOptions">
+            <summary>
+            Enum defining options for exporting data from grid/grouping grid to Excel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.ConverterOptions.Default">
+            <summary>
+            Default options - row / column headers won't be exported
+            and all columns of grid will be exported.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.ConverterOptions.Visible">
+            <summary>
+            Lets you Convert only the visible Columns of Grid to a SpreadSheet format.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.ConverterOptions.ColumnHeaders">
+            <summary>
+            Lets you convert grid column headers into spreadsheet.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.ConverterOptions.RowHeaders">
+            <summary>
+            Lets you convert grid row headers into spreadsheet.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GridExcelConverter.GridExcelConverterControl">
+             <summary>
+             GridExcelConverterControl class provides support for Exporting datas from a gridControl into an Excel spreadsheet
+             for verification and/or computation. This Control automatically Copies the Grid's Styles, Formats 
+             to Excel. 
+             The GridExcelConverter Control  is derived from 
+            <see cref="T:Syncfusion.GridExcelConverter.GridExcelConverterBase"/>.
+             </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterControl.m_bAutoFitColumns">
+            <summary>
+            Indicates whether converter should autofit columns.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.GridExcelConverterControl.m_bAutoFitRows">
+            <summary>
+            Indicates whether converter should autofit rows.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.#cctor">
+            <summary>
+            Static constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.#ctor">
+            <summary>
+            Default constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.SelectedExport(Syncfusion.Windows.Forms.Grid.GridModel,System.String,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that exports selected range from grid model passed in.
+            </summary>
+            <param name="model">The grid model.</param>
+            <param name="FileName">Name of the file to which the grid is to be exported.</param>
+            <param name="options">The converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.ExportRange(Syncfusion.Windows.Forms.Grid.GridRangeInfo,Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that exports specified range to excel from GridModel object passed in.
+            </summary>
+            <param name="range">Range of type <see cref="T:Syncfusion.Windows.Forms.Grid.GridRangeInfo"/> to be exported.</param>
+            <param name="model">The grid model.</param>
+            <param name="sheet">Excel sheet to which data is to be exported.</param>
+            <param name="options">The converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.ExportRange(Syncfusion.Windows.Forms.Grid.GridRangeInfo,Syncfusion.Windows.Forms.Grid.GridModel,System.String,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that exports specified range to excel from GridModel object passed in.
+            </summary>
+            <param name="range">Range of type <see cref="T:Syncfusion.Windows.Forms.Grid.GridRangeInfo"/> to be exported.</param>
+            <param name="model">The grid model.</param>
+            <param name="FileName">Name of the file to which the grid is to be exported.</param>
+            <param name="options">The converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridControl,System.String)">
+            <summary>
+            Converts grid into excel file.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="fileName">File to export into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridControl,System.String,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            Converts grid into excel file.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="fileName">File to export into.</param>
+            <param name="options">Converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridControl,Syncfusion.XlsIO.IWorksheet)">
+            <summary>
+            A method that converts grid into excel file.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridControl,Syncfusion.XlsIO.IWorksheet,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that converts grid into excel file.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="options">Converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridModel,System.String)">
+            <summary>
+            A method that converts grid into excel file.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="fileName">File to export into.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridModel,System.String,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that converts grid into excel file.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="fileName">File to export into.</param>
+            <param name="options">Converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet)">
+            <summary>
+            A method that converts grid into excel worksheet.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridToExcel(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that converts grid into excel worksheet.
+            </summary>
+            <param name="grid">Grid to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="options">Convert options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.CopyMergesFromGrid(Syncfusion.Windows.Forms.Grid.GridModel,Syncfusion.XlsIO.IWorksheet,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            Copies merged ranges.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="options">Converter options.</param>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.GridExcelConverterControl.GridCellToExcel(Syncfusion.Windows.Forms.Grid.GridModel,System.Int32,System.Int32,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Copies one grid cell into excel cell.
+            </summary>
+            <param name="grid">Source grid.</param>
+            <param name="iRow">Grid cell row index to copy.</param>
+            <param name="iColumn">Grid cell column index to copy.</param>
+            <param name="range">Destination excel range.</param>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterControl.MessageStrings">
+            <summary>
+            Gets a string array that holds strings used with MessageBoxes that display error conditions.
+            </summary>
+            <example>Here is the code that initializes this string array so you can see what strings occupy
+            which positions in the array.
+            <code lang="C#">
+            public string[] MessageStrings
+            {
+                get 
+                {
+                    if (messageStrings == null)
+                    {
+                        messageStrings = new string[4]
+                        {
+                            "No range is currently selected. Please select a range to export and try again. Exporting terminated", //0
+                            "Exporting Error", //1
+                            "Empty Range can't be exported. Please input a valid range to export. Exporting terminated", //2
+                            "Exporting Error" //3
+                        };
+                    }
+                    return messageStrings; 
+                }
+            }
+            </code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterControl.AutoFitColumns">
+            <summary>
+            Indicates whether converter should autofit columns.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.GridExcelConverterControl.AutoFitRows">
+            <summary>
+            Indicates whether converter should autofit rows.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl">
+             <summary>
+             GroupingGridExcelConverterControl class provides support for Exporting datas from a GroupingGridControl into an Excel spreadsheet
+             for verification and/or computation. This Control automatically Copies the Grid's Styles, Formats 
+             to Excel. 
+             The GroupingGridExcelConverter Control  is derived from 
+            <see cref="T:Syncfusion.GridExcelConverter.GridExcelConverterBase"/>.
+             </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.#ctor">
+            <summary>
+            Default constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GroupingGridToExcel(Syncfusion.Windows.Forms.Grid.Grouping.GridGroupingControl,System.String,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that converts grouping grid into excel file. Grid will accept .Net format Strings (Such as "F4" for a number with four decimal places)
+            that are not valid with excel. Hence they will be exported as string instead of format like if you specify the format "F3", then 
+            the cell will have the string "F3".
+            </summary>
+            <param name="grouping">Source grouping grid.</param>
+            <param name="strFileName">Destination worksheet.</param>
+            <param name="options">Convert options.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GroupingGridToExcel(Syncfusion.Windows.Forms.Grid.Grouping.GridGroupingControl,Syncfusion.XlsIO.IWorksheet,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            A method that converts grouping grid into excel file.
+            </summary>
+            <param name="grouping">Source grouping grid.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="options">Convert options.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.CopyColumnWidthFromGrid(Syncfusion.Windows.Forms.Grid.Grouping.GridTableDescriptor,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Copies column width settings from grid model into excel worksheet.
+            </summary>
+            <param name="td">GridTableDescriptor.</param>
+            <param name="sheet">Destination WorkSheet.</param>
+            <param name="startColIndex">Starting grid column index from which width should be set.</param>
+            <param name="colCount">Visible column count.</param>
+            <param name="iStartIndex">Start column index in sheet.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportElements(System.Collections.IList,Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32)">
+            <summary>
+            Exports collection of elements into worksheet.
+            </summary>
+            <param name="arrElements">Collection of elements to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Starting zero-based index to the first row.</param>
+            <param name="options">Convert options.</param>
+            <param name="iGroupLevel">Group Level.</param>
+            <returns>Index to the row after last exported element.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportColumnHeader(Syncfusion.Windows.Forms.Grid.Grouping.GridColumnHeaderRow,Syncfusion.XlsIO.IWorksheet,Syncfusion.Grouping.Element,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32,System.Int32@)">
+            <summary>
+            Exports column header.
+            </summary>
+            <param name="headerRow">Header row to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="element">Element to export.</param>
+            <param name="index">One-based row index.</param>
+            <param name="options">Convert options.</param>
+            <param name="iGroupLevel">Group level - one-based column index.</param>
+            <param name="iSkipCount">Number of elements to skip.</param>
+            <returns>Number of exported (used) rows.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportColumnSet(Syncfusion.Windows.Forms.Grid.Grouping.GridColumnDescriptorCollection,Syncfusion.Windows.Forms.Grid.Grouping.GridColumnSetDescriptor,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Int32@,Syncfusion.Windows.Forms.Grid.Grouping.GridTableDescriptor)">
+            <summary>
+            Exports header column set into excel.
+            </summary>
+            <param name="arrColumns">Columns collection.</param>
+            <param name="columnSet">Column set to export.</param>
+            <param name="sheet">Worksheet to export data into.</param>
+            <param name="iRowIndex">Row index to export to.</param>
+            <param name="iColumnIndex">Style of the exported cells.</param>
+            <param name="table">GridTableDescriptor.</param>
+            <returns>Number of rows used by column set.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportStackedHeader(Syncfusion.Windows.Forms.Grid.Grouping.GridStackedHeaderRow,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Int32)">
+            <summary>
+            Export StackedHeader.
+            </summary>
+            <param name="stackHeaderRow">StackedHeaderRow to export.</param>
+            <param name="sheet">WorkSheet to export data into.</param>
+            <param name="iGroupLevel">GroupLevel of the StackHeaderRow element.</param>
+            <param name="iRowIndex">Row index to export to.</param>
+            <returns>No. of row exported.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportEmptyCells(Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,Syncfusion.Windows.Forms.Grid.Grouping.GridTableCellStyleInfo,System.Int32,System.Int32)">
+            <summary>
+            Exports empty cells.
+            </summary>
+            <param name="sheet">Sheet to export cells into.</param>
+            <param name="index">Zero-based row index.</param>
+            <param name="options">Converter options.</param>
+            <param name="style">Style of the cells to export.</param>
+            <param name="iColumnCount">Number of columns to export.</param>
+            <param name="iGroupLevel">Group level.</param>
+            <returns>Number of used rows.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportSummaryRow(Syncfusion.Windows.Forms.Grid.Grouping.GridSummaryRow,Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Exports summary row into excel worksheet.
+            </summary>
+            <param name="summary">Summary to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Zero-based index to first row of the summary.</param>
+            <param name="options">Converter options.</param>
+            <param name="iGroupLevel">GroupLevel.</param>
+            <param name="style">Summary row style.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.CombineGridTableBorders(Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Combines Borders from entire style hierarchy.
+            </summary>
+            <param name="style">Destination Style</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.AdjustGroupingLevel(System.Collections.Stack,System.Int32@,System.Int32,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Boolean,System.Int32)">
+            <summary>
+            Performs all necessary operations (grouping necessary rows, etc.)
+            to set current group level to the desired level.
+            </summary>
+            <param name="stackStartIndexes">Stack with starting index of previously found groups.</param>
+            <param name="iCurLevel">Current group level.</param>
+            <param name="iGroupLevel">Group level to set.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Current row zero-based index.</param>
+            /// <param name="bStartNewGroup">Indicates whether new group should be started at index.</param>
+            <param name="summaryRowCount">SummaryRowCount of the parent table.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportRecordRow(Syncfusion.Grouping.RecordRow,Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32,System.Int32,System.Int32@)">
+            <summary>
+            Exports record row into excel worksheet.
+            </summary>
+            <param name="row">RecordRow to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Zero-based index to first row of the record.</param>
+            <param name="options">Converter options.</param>
+            <param name="iIndexInGroup"></param>
+            <param name="iGroupLevel">GroupLevel.</param>
+            <param name="iSkipRecordRows">Skiped RecordRow Count.</param>
+            <returns>Number of exported records.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ByteArrayToImage(System.Byte[])">
+            <summary>
+            Converts byte array to image
+            </summary>
+            <param name="byteArray">Byte array</param>
+            <returns>Converted image from byte array</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.AddPictureToExcelCell(Syncfusion.XlsIO.IRange,System.Drawing.Image)">
+            <summary>
+            Adds a picture to the given range's Worksheet
+            </summary>
+            <param name="range">IRange</param>
+            <param name="bmp">Image</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportColumnSet(Syncfusion.Windows.Forms.Grid.Grouping.GridColumnSetDescriptor,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Int32,System.Int32@,Syncfusion.Grouping.FieldDescriptorCollection,Syncfusion.Grouping.RecordRow,Syncfusion.Windows.Forms.Grid.Grouping.GridTableDescriptor)">
+            <summary>
+            Exports column set into excel.
+            </summary>
+            <param name="columnSet">Column set to export.</param>
+            <param name="sheet">Worksheet to export data into.</param>
+            <param name="iIndexInGroup"></param>
+            <param name="iRowIndex">Row index to export to.</param>
+            <param name="iColumnIndex">Column index to export to.</param>
+            <param name="arrFields">FieldDescriptorCollections.</param>
+            <param name="row">RecordRow.</param>
+            <param name="table">GridTableDescriptor.</param>
+            <returns>Number of rows used by column set.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportCellStyle(Syncfusion.Grouping.Element,Syncfusion.Grouping.FieldDescriptor,Syncfusion.XlsIO.IRange,Syncfusion.GridExcelConverter.ConverterOptions)">
+            <summary>
+            Export cell style.
+            </summary>
+            <param name="sourceElement">Source element to export.</param>
+            <param name="sourceField">Source field descriptor.</param>
+            <param name="destRange">Destination range.</param>
+            <param name="options">Convert options.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportCaption(Syncfusion.Windows.Forms.Grid.Grouping.GridCaptionRow,Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32,System.Collections.Stack,System.Int32)">
+            <summary>
+            Exports caption row.
+            </summary>
+            <param name="captionRow">Source caption row.</param>
+            <param name="sheet">Destionation worksheet.</param>
+            <param name="index">Capiton's zero-based row index in the worksheet.</param>
+            <param name="options">Convert options.</param>
+            <param name="iCurrentGroupLevel">Current group level.</param>
+            <param name="stackStartIndexes">A stack object to maintain the start group indexes.</param>
+            <param name="summaryRowCount">SummaryRowCount.</param>
+            <returns>Zero-based row index that point to the row after caption.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportCaptionSummaryRow(Syncfusion.Windows.Forms.Grid.Grouping.GridCaptionRow,Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32,System.Collections.Stack,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Exports caption summary row.
+            </summary>
+            <param name="captionRow">Source caption row.</param>
+            <param name="sheet">Destionation worksheet.</param>
+            <param name="index">Capiton's zero-based row index in the worksheet.</param>
+            <param name="options">Convert options.</param>
+            <param name="iCurrentGroupLevel">Current group level.</param>
+            <param name="stackStartIndexes">A stack object to maintain the start group indexes.</param>
+            <param name="summaryRowCount">SummaryRowCount.</param>
+            <param name="childTableGroupLevel">Child Table Group level.</param>
+            <param name="style">Caption summary row style.</param>
+            <returns>Zero-based row index that point to the row after caption.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportFormats(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.XlsIO.IRange)">
+            <summary>
+            Sets number format index for a range from specified grid style.
+            </summary>
+            <param name="range">Range to add format to.</param>
+            <param name="style">Style to get number format from.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportGroup(Syncfusion.Windows.Forms.Grid.Grouping.GridGroup,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Int32)">
+            <summary>
+            Exports group to the excel worksheet.
+            </summary>
+            <param name="group">Group to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Zero-based row index.</param>
+            <param name="iGroupLevel">Element GroupLevel.</param>
+            <returns>Zero-based row index that point to the row after group rows.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportNestedTable(Syncfusion.Grouping.NestedTable,Syncfusion.XlsIO.IWorksheet,System.Int32,Syncfusion.GridExcelConverter.ConverterOptions,System.Int32)">
+            <summary>
+            Exports nested table.
+            </summary>
+            <param name="table">Source table to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Capiton's zero-based row index in the worksheet.</param>
+            <param name="options">Convert options.</param>
+            <param name="iGroupLevel">GroupLevel.</param>
+            <returns>Zero-based row index that point to the row after caption.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportPreviewRow(Syncfusion.Grouping.Element,Syncfusion.XlsIO.IWorksheet,System.Int32,System.Int32)">
+            <summary>
+            Exports preview row into excel worksheet.
+            </summary>
+            <param name="element">PreviewRow element to export.</param>
+            <param name="sheet">Destination worksheet.</param>
+            <param name="index">Index of the preview row element in the Elements collection.</param>
+            <param name="iRowIndex">Row index to export to.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GetForeignKeyCellText(Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Grouping.FieldDescriptor,Syncfusion.Grouping.Element,System.Object)">
+            <summary>
+            Gets the ForeignKeyCell Formatted Text.
+            </summary>
+            <param name="style">Column Style.</param>
+            <param name="field">FieldDescriptor.</param>
+            <param name="element">Record.</param>
+            <param name="value">Field Value.</param>
+            <returns>ForeignKeyCell Formatted Text.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.RaiseQueryExportPreviewRowInfo(Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs)">
+            <summary>
+            Initiates call to OnQueryExportPreviewRowInfo
+            </summary>
+            <param name="e">The event arguments.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.OnQueryExportPreviewRowInfo(Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs)">
+            <summary>
+            Raises the QueryExportPreviewRowInfo event.
+            </summary>
+            <param name="e">An GroupingGridExportPreviewRowInfoEventArgs that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.RaiseExportElement(Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs)">
+            <summary>
+            Initiates call to OnExportElement.
+            </summary>
+            <param name="e">The event arguments.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.OnExportElement(Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs)">
+            <summary>
+            Raises the ExportElement event.
+            </summary>
+            <param name="e">An GridExportElementEventArgs that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.RaiseQueryCaptionText(Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs)">
+            <summary>
+            Initiates call to OnQueryCaptionText.
+            </summary>
+            <param name="e">The event arguments.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.OnQueryCaptionText(Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs)">
+            <summary>
+            Raises the QueryCaptionText event.
+            </summary>
+            <param name="e">An GridQueryCaptionTextEventArgs that contains the event data.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GetCaptionText(Syncfusion.Windows.Forms.Grid.Grouping.GridCaptionRow)">
+            <summary>
+            Retrieves caption text from caption row.
+            </summary>
+            <param name="caption">Caption row to get text from.</param>
+            <returns>Caption text.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GetGroupCaptionText(Syncfusion.Grouping.Group)">
+            <summary>
+            Retrieves caption text for group.
+            </summary>
+            <param name="group">Group to get caption text from.</param>
+            <returns>Caption text.</returns>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GetGroupCaptionDisplayText(Syncfusion.Grouping.Group,System.String)">
+            <summary>
+            Gets caption text for a group.
+            </summary>
+            <param name="group">The group to get caption text for.</param>
+            <param name="format">Caption format.</param>
+            <returns>Caption text for the group.</returns>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ApplyExcelFilter">
+            <summary>        
+            This is specifically used to show the empty filter in excel sheet while exporting.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.UseDefaultAlignment">
+            <summary>
+            Indicates whether default alignment setting should be used when alignment
+            wasn't set. Read-only.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.CaptionBackColor">
+            <summary>
+            A property that gets or sets the caption cell's back color in the worksheet.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportCaptionSummary">
+            <summary>
+            A property that gets or sets whether the caption summary row if enabled, can be exported to excel. Default is true.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportRecordPlusMinus">
+            <summary>
+            A property that gets or sets a value indicating whether the Record with related tables should be exported as Excel Group.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportGroupPlusMinus">
+            <summary>
+            A property that gets or sets a value indicating whether the  Grouping.Group should be exported as Excel Group.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportPreviewRows">
+            <summary>
+            A property that gets or sets a value indicating whether the  PreviewRows should be exported.
+            The default value is false.
+            </summary>
+            <remarks>
+            When you are not exporting with <see cref="F:Syncfusion.GridExcelConverter.ConverterOptions.Visible"/> option
+            then, the <see cref="E:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.QueryExportPreviewRowInfo"/> event must be handled.        
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportStyle">
+            <override/>
+            <summary>
+            An Overridden property that gets or sets the export style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.IsGroupingGrid">
+            <summary>
+            An Overridden readonly property that gets the value whether it is a grouping grid.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GroupingGrid">
+            <summary>
+            A property that gets or sets the grouping grid.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.QueryExportPreviewRowInfo">
+            <summary>
+            Occurs for each preview row element before the <see cref="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl"/>
+            exports and lets users customize the preview row.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.ExportElement">
+            <summary>
+            Occurs for each element before the <see cref="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl"/>
+            exports and lets users to cancel exporting the element.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.QueryCaptionText">
+            <summary>
+            Occurs for each CaptionRow before the <see cref="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl"/>
+            exports and lets users customize the CaptionText.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GridTableDictionary">
+            <summary>
+            Maintain all GridTables in a hash table with hierarchy level.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GridTableDictionary.#ctor">
+            <summary>
+            Initializes a new hash table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GridTableDictionary.Add(System.Object,System.Object)">
+            <summary>
+            Adds an element with the specified key and value into the System.Collections.Hashtable.
+            </summary>
+            <param name="key">The key of the element to add.</param>
+            <param name="value">The value of the element to add. The value can be null.</param>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GridTableDictionary.GetGridTable(System.String)">
+            <summary>
+            Retrieves the GridTable from the hashtable collection.
+            </summary>
+            <param name="tableName">Name of the table to be retrieved.</param>
+            <returns>GridTable</returns>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GroupInfo">
+            <summary>
+            Holds information about summary row count in a group that need to be calculated
+            while grouping in rows in worksheet.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GroupingGridExportPreviewRowQueryInfoEventHandler">
+            <summary>
+            Represents a method that handles an event with <see cref="!:GroupingGridExportElementQueryInfoEventArgs"/>.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The event data.</param>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GridExportElementEventHandler">
+            <summary>
+            Represents a method that handles an event with <see cref="T:Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs"/>.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The event data.</param>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExcelConverterControl.GridQueryCaptionTextEventHandler">
+            <summary>
+            Represents a method that handles an event with <see cref="T:Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs"/>.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The event data.</param>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs">
+            <summary>
+            Provides data about the QueryCaptionEvent event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs.#ctor(Syncfusion.Grouping.CaptionRow,System.String)">
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs"/>
+            </summary>
+            <param name="caption">The CaptionRow to be exported.</param>
+            <param name="text">The text to be displayed in CaptionRow.</param>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs.Caption">
+            <summary>
+            A readonly property that gets the CaptionRow whose display text you can modify.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GridQueryCaptionTextEventArgs.Text">
+            <summary>
+            A property that gets or sets the string that will be exported for the CaptionRow.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs">
+            <summary>
+            Provides data about the ExportElement event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs.#ctor(Syncfusion.Grouping.Element,System.Int32)">
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs"/>
+            </summary>
+            <param name="element">The element to be exported.</param>
+            <param name="rowIndex">The rowindex of the element.</param>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs.Element">
+            <summary>
+            The element to get exported to the worksheet.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GridExportElementEventArgs.RowIndex">
+            <summary>
+            A readonly property that gets Worksheet rowindex to which the Element will get exported.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs">
+            <summary>
+            A sealed class that defines data about the GroupingGridExportPreviewRowQueryInfo event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs.#ctor(Syncfusion.Grouping.Element,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+             Initializes the object with Element to export and the GridStyleInfo.
+            </summary>
+            <param name="el">Element to export.</param>
+            <param name="style">Style Object.</param>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs.Style">
+            <summary>
+            A readonly property that gets the Style object.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs.Element">
+            <summary>
+            A readonly property to get the element to export.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs.Result">
+            <summary>
+            A property that gets or sets the result. True if the preview row should get exported, false otherwise.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GroupingGridExcelConverter.GroupingGridExportPreviewRowQueryInfoEventArgs.Handled">
+            <summary>
+            A property that gets or sets whether the event has been handled and no further processing of this event should happen.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.GridExcelConverter.IndexRange">
+            <exclude/>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.IndexRange.m_iFirstIndex">
+            <summary>
+            First index of the range.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.GridExcelConverter.IndexRange.m_iLastIndex">
+            <summary>
+            Last index of the range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.IndexRange.#ctor">
+            <summary>
+            Default constuctor was made private to prevent user
+            from creating instances without arguments.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.GridExcelConverter.IndexRange.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Initializes new instance of the IndexRange and sets its first index and last index.
+            </summary>
+            <param name="iFirstIndex">First index of the range.</param>
+            <param name="iLastIndex">Last index of the range.</param>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.IndexRange.FirstIndex">
+            <summary>
+            First index of the range. Read-only.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.GridExcelConverter.IndexRange.LastIndex">
+            <summary>
+            Last index of the range. Read-only.
+            </summary>
+        </member>
+    </members>
+</doc>

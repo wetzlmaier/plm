@@ -1,0 +1,973 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PivotAnalysis.Base.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper">
+            <summary>
+            This class encapsulates support for computing filter values and expressions. It is primarily intended
+            as a internal use class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.#ctor">
+            <summary>
+            Constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.AddFilterExpression(System.String,System.String)">
+            <summary>
+            Adds a FilterExpression.
+            </summary>
+            <param name="name">The name of this expression.</param>
+            <param name="expression">A string holding a well-formed logical expression</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.RemoveFilterExpression(Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression)">
+            <summary>
+            Removes a FilterExpression.
+            </summary>
+            <param name="name">The name of the FilterExpression to be removed.</param>
+            <returns>True if the expression was successfully removed, false otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.Clear">
+            <summary>
+            Clears all FilterExpressions.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.CaseSensitive">
+            <summary>
+            Gets or sets whether comparisons are case sensitive. The default is true.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.Count">
+            <summary>
+            Gets the count of the filters currently in this helper class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper.Item(System.Int32)">
+            <summary>
+            Gets an particular FilterExpression in the order that the expressions have been added.
+            </summary>
+            <param name="i">The index of desired FilterExpression.</param>
+            <returns>The FilterExpression.</returns>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression">
+            <summary>
+            This class encapsulates the information needed to define a filter.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.#ctor(System.String,System.String)">
+            <summary>
+            Constructor.
+            </summary>
+            <param name="expression">The well formed logical expression defining the filter.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.ComputedValue(System.Object)">
+            <summary>
+            Use this method to retrieve the computed value of this expression on an object.
+            </summary>
+            <param name="component">The object to be evaluated.</param>
+            <returns>The computed value.</returns>
+            <remarks>
+            The first time this method is call, a delegate for the FilterExpression is created, and then this delegate
+            is calls passing in the component. Subsequent calls to this method just result into the existing delegate call.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.Error">
+            <summary>
+            Gets the last error that was logged during the compilation and calculation phases.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.ErrorString">
+            <summary>
+            Gets a descriptive string for the last error raised.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.Name">
+            <summary>
+            Gets or sets the name of this FilterExpression.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.Expression">
+            <summary>
+            Gets or sets the well-formed logical expression that defines this FilterExpression.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression.CaseSensitive">
+            <summary>
+            Gets or sets whether ths expression should be treated in a case sensitive manner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.CalulationExtensions.TokenizeStrings(System.String,Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionError@)">
+            <summary>
+            Replaces strings in formulas with tokens so string remain immutable during parsing.
+            </summary>
+            <param name="formula">The formula with quoted strings.</param>
+            <param name="strings">A dictonary that maps tokens to raw string values.</param>
+            <param name="error">Error code if any.</param>
+            <returns>A string that represnts the formula with quoted strings replaced by tokens.</returns>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.CalulationExtensions.DynamicPropertyTypeTable">
+            <summary>
+            Gets or sets a collection of property types associated with an ExpandoObject/dynamic object available in .NET 4.0.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo">
+            <summary>
+            This class holds the information needed for the calculations that appear in a Pivot Grid. For each calculation seen, there is an associated
+            PivotComputationInfo object that is added to the <see cref="!:Syncfusion.PivotAnalysis.Base.PivotCalculations"/> collection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.GetSummaryInstance(Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType)">
+            <summary>
+            Returns a <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase"/> object of the specified <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.SummaryType"/>.
+            </summary>
+            <param name="st">The SummaryType.</param>
+            <returns>A SummaryBase object.</returns>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.GetComputationTypes">
+            <summary>
+            Returns a sorted list of computation names based on the <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.SummaryType"/> enumerations.
+            </summary>
+            <returns>A list of computation names.</returns>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.FieldName">
+            <summary>
+            Gets or sets the name of the property to be used in this calculation.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.FieldHeader">
+            <summary>
+            Gets or sets the title you want to see in the header for this pivot item.
+            </summary>
+            <value>The field header.</value>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.Description">
+            <summary>
+            Gets or sets a description of the calculation.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.CalculationName">
+            <summary>
+            Gets or sets what is displayed in the pivot table if more than one calculation is included in the Pivot Grid.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.AllowRunTimeGroupByField">
+            <summary>
+            Gets or sets the value to enable/disable grouping for this pivot item. Default value is true.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.Summary">
+            <summary>
+            Gets or sets the <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase"/> object that is used to define this calculation. This value is altomatically set 
+            when you specify any non-custom value of <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.SummaryType"/>. If you specify SummaryType.Custom, then you are required
+            to set Summary to be an instance of your custom SummaryBase derived object.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.SummaryType">
+            <summary>
+            Gets or sets the SummaryType enumeration for this calculation. Setting it to any value of than Custom
+            will also properly set Summary.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.CalculationType">
+            <summary>
+            Gets or sets the CalculationType enumeration for this computation object.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.BaseField">
+            <summary>
+            Gets or sets the Base Field value for calculations.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.Format">
+            <summary>
+            Gets of sets the format string to be used to format this calculation results in the Pivot Grid. Default format string is #.##
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo.DefaultValue">
+            <summary>
+            Gets or sets the default value to be used if this summary calculation gets null value.
+            </summary>        
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType">
+            <summary>
+            Enumerates the summary types availabe for use as calculations in the Pivot Grid.
+            </summary>
+            <remarks>
+            If you use the value Custom in a ComputationInfo object, then you are required to explicitly set the ComputationInfo.Summary value.
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DoubleTotalSum">
+            <summary>
+            Computes the sum of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DoubleAverage">
+            <summary>
+            Computes the simple average of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DoubleMaximum">
+            <summary>
+            Computes the maximum of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DoubleMinimum">
+            <summary>
+            Computes the minimum of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DoubleStandardDeviation">
+            <summary>
+            Computes the standard deviation of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DoubleVariance">
+            <summary>
+            Computes the variance of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.Count">
+            <summary>
+            Computes the count of double or integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.DecimalTotalSum">
+            <summary>
+            Computes the sum of decimal values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.IntTotalSum">
+            <summary>
+            Computes the sum of integer values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType.Custom">
+            <summary>
+            Specifies that you are using a custom SummaryBase object to define the calculation.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType">
+            <summary>
+            Calculation type defines the view for a particular computational object (Or value field).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.NoCalculation">
+            <summary>
+            Remove the custom calculations and restore to original values (Default value).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.PercentageOfGrandTotal">
+            <summary>
+            Displays a value cell as a percentage of grand total of all value cells of Pivot Engine.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.PercentageOfColumnTotal">
+            <summary>
+            Displays all value cells in each column as a percentage of its corresponding column total.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.PercentageOfRowTotal">
+            <summary>
+            Displays all value cells in each row as a percentage of its corresponding row total.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.PercentageOfParentColumnTotal">
+            <summary>
+            Displays a value cell as a percentage of parent column item values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.PercentageOfParentRowTotal">
+            <summary>
+            Displays a value cell as a percentage of parent row item values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.PercentageOfParentTotal">
+            <summary>
+            Displays a value cell as a percentage of Base Field (Parent Row/Column Total).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.CalculationType.Index">
+            <summary>
+            Displays a value cell as an index value based on PivotEngine generation.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase">
+            <summary>
+            This class is an abstract class that defines the necessary functionality to do pivot calculations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase.Combine(System.Object)">
+            <summary>
+            Use this method to combine a value from an object in the Pivot Grid's data source with the accumulation values held in this instance.
+            </summary>
+            <param name="other">The value to be included in the compuation.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase.Reset">
+            <summary>
+            Resets all internal values so the calculations begins anew.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase.GetResult">
+            <summary>
+            Returns the calculation value.
+            </summary>
+            <returns>The calculation value.</returns>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase.GetInstance">
+            <summary>
+            Provides a new instance of this SummaryBase object.
+            </summary>
+            <returns>New instance of this SummaryBase.</returns>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase.CombineSummary(Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase)">
+            <summary>
+            Use this method to combine another SummaryBase object with the accumulation values held in this instance.
+            </summary>
+            <param name="other">The other SummaryBase object.</param>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryBase.ShowNullAsBlank">
+            <summary>
+            Gets or sets whether the PivotGrid cell should display Null value as blank instead of 0(which is the default behavior)
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.IAdjustable">
+            <summary>
+            Use this interface to enable short cut calculations to adjust a summary when an underlying
+            value changes. The idea is to avoid recomputing the summary from scratch. For example, if 
+            your summary computes the total of a set of values, you can quickly adjust this computed
+            total when a value changes by subtracting the old value and adding the new value without
+            having to recompute the total from scratch. Not all types of calculations lend themselves
+            to this short cut behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.IAdjustable.AdjustForNewContribution(System.Object)">
+            <summary>
+            Adjusts the summary for a change in one of its underlying values.
+            </summary>
+            <param name="newContribution">The new value of the changed field.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.IAdjustable.AdjustForOldContribution(System.Object)">
+            <summary>
+            Adjusts the summary for a change in one of its underlying values.
+            </summary>
+            <param name="oldContribution">The old value of the changed field.</param>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine">
+            <summary>
+            This class encapsulates pivoting calculation support. To use it, you first populate the <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotColumns"/> and 
+            <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotRows"/> collections to define the properties being pivoted. You then populate the <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotCalculations"/>
+            collection to define the values you would like to see populated.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.AddFilter(Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression)">
+            <summary>
+            Adds a <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression"/> to the pivot schema for this engine.
+            </summary>
+            <param name="exp">The FIlterExpression.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.InsertFilter(System.Int32,Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression)">
+            <summary>
+            Inserts a <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression"/> to the pivot schema for this engine at a specified Index
+            </summary>
+            <param name="index">The index.</param>
+            <param name="exp">The FilterExpression.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.RemoveFilter(Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression)">
+            <summary>
+            Removes a <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression"/> from the pivot schema for this engine.
+            </summary>
+            <param name="exp">The FIlterExpression.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ClearFilters">
+            <summary>
+            Clears all FilterExpressions from the pivot schema for this engine.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.FindFilterByName(System.String)">
+            <summary>
+            Finds a <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression"/> in <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.Filters"/> given its name.
+            </summary>
+            <param name="filterName">The name of the desired FilterExpression.</param>
+            <returns>The FilterExpression.</returns>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.SuspendComputations">
+            <summary>
+            Suspends calculations as pivot items are added or removed from either the RowPivots or ColumnPivots 
+            collections, or when pivot calculations are added or removed from the PivotCalcualtions collection.
+            </summary>
+            <remarks>
+            By default, calculations are always suspended. Once you have populated all the appropriate collections
+            to define your pivot table, you call <see cref="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.Populate"/> to tell the engine to generate the pivot
+            table contents that you can access by indexing the engine.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ResumeComputations">
+            <summary>
+            Resumes calculations after a call to SuspendComputations without resetting the pivot table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ResumeComputations(System.Boolean)">
+            <summary>
+            Resumes calculations after a call to SuspendComputations with the option of resetting the pivot table.
+            </summary>
+            <param name="resetPivotCollections">True if the pivot table should be recomputed, false otherwise.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.Populate">
+            <summary>
+            Use this method to populate the values of the current pivot table.
+            </summary>
+            <remarks>
+            Once you have populated the PivotColumns, PivotRows, and PivotCalculations collections, you
+            call this method to actually populate this engine with the pivot calculations. After this call,
+            you can then access information on the contents of any cell by indexing the engine object. The 
+            indexers are zero based.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.Reset">
+            <summary>
+            Resets the pivot table and all its collections to an empty status.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.AddPivotCalculation(Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo)">
+            <summary>
+            Adds a calculation to the PivotCalculations collection.
+            </summary>
+            <param name="info"></param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.InsertPivotCalculation(System.Int32,Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo)">
+            <summary>
+            Inserts the pivot calculation at a specified index
+            </summary>
+            <param name="index">The index.</param>
+            <param name="info">The info.</param>        
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.RemovePivotCalculation(Syncfusion.PivotAnalysis.Base.Silverlight.PivotComputationInfo)">
+            <summary>
+            Removes a calculation from the PivotCalculations collection.
+            </summary>
+            <param name="info">The PivotComputationInfo object to be removed.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.AddRowPivot(Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Adds a PivotItem to the PivotRows collection.
+            </summary>
+            <param name="pivotItem">The item to be added.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.InsertRowPivot(System.Int32,Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Inserts a PivotItem to the PivotRows collection to a specified index
+            </summary>
+            <param name="index">The index.</param>
+            <param name="pivotItem">The pivot item.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.RemoveRowPivot(Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Removes a PivotItem from the PivotRows collection.
+            </summary>
+            <param name="pivotItem">The item to be removed.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.AddColumnPivot(Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Adds a PivotItem to the PivotColumns collection.
+            </summary>
+            <param name="pivotItem">The item to be added.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.InsertColumnPivot(System.Int32,Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Inserts a PivotItem to the PivotColumns collection at a specified Index
+            </summary>
+            <param name="index">The index.</param>
+            /// <param name="pivotItem">The item to be added.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.RemoveColumnPivot(Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Removes a PivotItem from the PivotColumns collection.
+            </summary>
+            <param name="pivotItem">The item to be removed.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PopulateValueCells">
+            <summary>
+            Populates the value cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.OnPivotSchemaChanged(Syncfusion.PivotAnalysis.Base.Silverlight.PivotSchemaChangedArgs)">
+            <summary>
+            Raises the <see cref="E:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotSchemaChanged"/> event.
+            </summary>
+            <param name="e">The event argument.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.RaisePivotSchemaChangedEvent(Syncfusion.PivotAnalysis.Base.Silverlight.PivotSchemaChangedArgs)">
+            <summary>
+            Raises the <see cref="E:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotSchemaChanged"/> event.
+            </summary>
+            <param name="e">The event argument.</param>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.IsDataDynamic">
+            <summary>
+            Gets or sets whether the DataSource is a collection of dynamic objects supported in the .Net 4.0 framework.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ShowGrandTotals">
+            <summary>
+            Gets or sets whether grand total calculations should be completed by the engine.
+            </summary>
+            <remarks>
+            The default value is true.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.EnableOnDemandCalculations">
+            <summary>
+            Gets of sets whether the calculations are postponed until the value is requested through the Indexer on PivotEngine. The default value is false.
+            </summary>
+            <remarks>
+            The default calculation behavior is for all the value cells to be populated during the call to PivotEngine.Calculate. When EnableOnDemandCalculations
+            is set true, then the calculations are postponed until there is a initial request for a calculated value. At that time, the calculation is completed
+            and stored. Subsequent requests for a value return the stored value instead of redoing the calculations.
+            
+            Setting the EnableOnDemandCalculations allows the initial display of a large pivot table as only the visible cells will need to be calculated. This
+            speed up in initial display, does come at the cost of a slight degradation in first-time scrolling performance as the cells that are newly made visible
+            through the scrolling require a calculation to be completed.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ShowNullAsBlank">
+            <summary>
+            Gets or sets whether the PivotGrid cell should display Null value as blank instead of 0(which is the default behavior)
+            </summary>
+            <remarks>
+            The default value is false.
+            </remarks>       
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.RowCount">
+            <summary>
+            Gets the number of rows in this pivot table.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ColumnCount">
+            <summary>
+            Gets the number of columns in this pivot table;
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.CoveredRanges">
+            <summary>
+            Gets a list of <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange"/> objects that specify
+            the cells that need to be covered.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.Filters">
+            <summary>
+            Gets a List holding <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.FilterExpression"/> values that
+            specify any filters that need to be applied to this pivot table.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.SummaryLibrary">
+            <summary>
+            Gets a dictionary of SummaryBase computations available in this PivotEngine.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotValues">
+            Gets the underlying object collection represented in the PivotEngine. 
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.Item(System.Int32,System.Int32)">
+            <summary>
+            Gets the <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo"/> object associated with a particular cell
+            in the pivot table. The PivotCellInfo contains Value and FormattedText properties
+            that hold this cell's contents.
+            </summary>
+            <param name="rowIndex">The 0-based row index of the cell.</param>
+            <param name="columnIndex">The 0-based column index of the cell.</param>
+            <returns>A PivotCellInfo object that contains information on the cell contents.</returns>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotRows">
+            <summary>
+            Gets or set a collection of row pivot properties.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotColumns">
+            <summary>
+            Gets or sets a collection of column pivot properties.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotCalculations">
+            <summary>
+            Gets or sets a collection of pivot calculations.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.UseDescriptionInCalculationHeader">
+            <summary>
+            Gets or sets whether the <see cref="!:PivotComputation.FieldName"/> or the
+            <see cref="!:PivotComputation.Description"/> is displayed in the header cell
+            when more than one calculation is being used. The default behavior is to use
+            the FieldName.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.EmptyPivot">
+            <summary>
+            Gets whether a pivot results contains any items.
+            <remarks>For example, if you apply a filter which filters
+            out all items in the underlying data source, then this
+            EmptyPivot property will be set true. The RowCount and ColumnCount will
+            be set to one, and the Engine[0, 0] will hold the value
+            <see cref="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.EmptyPivotString"/>.</remarks>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.EmptyPivotString">
+            <summary>
+            Gets or sets the string that appears when no items are present in a pivot result.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.GrandString">
+            <summary>
+            Gets or sets the prefix string for the collection-wide totals that appear below and to the right of the pivot table.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ShowCalculationsAsColumns">
+            <summary>
+            Gets or sets whether the calculations should appear as rows or columns. THe default behavior is 
+            for the calculations to appear as columns.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ShowEmptyCells">
+            <summary>
+            Gets or sets a value indicating whether show empty value cell if summary value has null value.
+            By default true.
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.DataSource">
+            <summary>
+            Gets or sets source of data for this pivot table. This object should be either 
+            an IEnumerable list, or a DataTable.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.DataSourceList">
+            <summary>
+            Used internally. Gets or sets an IEnumerable list that is used as the data for the
+            pivot table. The default behavior is to initailize this list from DataSource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ItemType">
+            <summary>
+            Gets of sets the type of the objects in the DataSource. This property is usually initialized
+            directly from the DataSource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.ItemProperties">
+            <summary>
+            Gets a collection of dictionary objects describing the type of the underlying data item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.AllowedFields">
+            <summary>
+            Gets a collection of <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.FieldInfo"/> objects that hold field names that you want
+            to be visible in the engine. The names can be either public property names of the underlying data
+            objects, or they can be expression field.
+            </summary>
+            <remarks>
+            If your data contains fields that you do not want exposed to the pivoting process,
+            then add the names of the properties you want to include to this list. All other
+            fields will be excluded. 
+            
+            If you leave this collection empty, the default behavior will be to make all public
+            properties available for use in the pivot table.
+            
+            To add an expression field, set the FieldInfo.FieldType to FieldsType.Expression and set FieldInfo.Expression
+            to be a string holding a well formed expression defining the value that should appear in this field.</remarks>
+        </member>
+        <member name="E:Syncfusion.PivotAnalysis.Base.Silverlight.PivotEngine.PivotSchemaChanged">
+            <summary>
+            Event raised whenever the pivot schema for the engine changed.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem">
+            <summary>
+            Enacapulates the information needed to define a pivot item, for either a row or column pivot.
+            </summary>
+            <remarks>
+            A pivot item is a property in the underlying data objects 
+            that is used to grouped the data in a pivot table. You can add pivot items to both the 
+            PivotColumns and PivotRows collection in a mutually exclusive manner.</remarks>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem.FieldMappingName">
+            <summary>
+            Gets or sets the property's mappingname.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem.FieldHeader">
+            <summary>
+            Gets or sets the title you want to see in the header for this pivot item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem.TotalHeader">
+            <summary>
+            Gets or sets the string you want appended to the pivot item's summary cells.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem.AllowRunTimeGroupByField">
+            <summary>
+            Gets or sets the value to enable/disable grouping for this pivot item. Default value is true.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryPivotItem">
+            <summary>
+            This class is primarily for internal use. It is used to generate the rows and columns that hold summaries of pivot calculations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryPivotItem.CompareTo(System.Object)">
+            <summary>
+            IComparable implementation using the Keys.
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryPivotItem.RowIndex">
+            <summary>
+            Gets or sets the row index of this item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryPivotItem.ColIndex">
+            <summary>
+            Gets or sets the column index of this item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryPivotItem.Values">
+            <summary>
+            Gets or sets the list of calculations in the pivot item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.SummaryPivotItem.Keys">
+            <summary>
+            Gets or sets row/column key values for an indexed look-up of this item.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange">
+            <summary>
+            This class defines a set of four integers that define a covered range in the zero-based coordinate system of a pivot table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Contructor.
+            </summary>
+            <param name="top"></param>
+            <param name="left"></param>
+            <param name="bottom"></param>
+            <param name="right"></param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange.ToString">
+            <summary>
+            overridden.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange.Top">
+            <summary>
+            Gets or sets the top index.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange.Left">
+            <summary>
+            Gets or sets the left indeex.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange.Bottom">
+            <summary>
+            Gets or sets the bottom index.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.CoveredCellRange.Right">
+            <summary>
+            Gets or sets the right index.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo">
+            <summary>
+            This class provides information about a specific cell in a pivot table.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.DoubleValue">
+            <summary>
+            Gets the double value.
+            </summary>
+            <value>The double value.</value>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.Value">
+            <summary>
+            Gets or sets the value in the cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.CellRange">
+            <summary>
+            Gets or sets any covered range associated with this cell. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.CellType">
+            <summary>
+            Gets or sets the <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType"/> of this cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.FormattedText">
+            <summary>
+            Gets or sets the formatted text displayed in this cell.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.ParentCell">
+            <summary>
+            Gets or sets the parent cell.
+            </summary>
+            <value>The parent cell.</value>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo.UniqueText">
+            <summary>
+            Gets or sets the unique text.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType">
+            <summary>
+            Enumerates the possible pivot cell types.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.ValueCell">
+            <summary>
+            Cell holds a summary value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.ExpanderCell">
+            <summary>
+            Cell is a row/column header that holds an expander.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.HeaderCell">
+            <summary>
+            Cell is a non-expander row or column header.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.TopLeftCell">
+            <summary>
+            Cell is the top left portion of the pivot table.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.TotalCell">
+            <summary>
+            Cell is a row/column header that marks a total row or column.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.CalculationHeaderCell">
+            <summary>
+            Cell is a header cell holding a calculation name.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.RowHeaderCell">
+            <summary>
+            Cell is row header
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.ColumnHeaderCell">
+            <summary>
+            Cell is column header
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellType.GrandTotalCell">
+            <summary>
+            Cell is a grand total cell.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotSchemaChangedEventHandler">
+            <summary>
+            Event handler for the <see cref="!:PivotSchemaChanged"/> event.
+            </summary>
+            <param name="sender">The PivotEngine raising the event.</param>
+            <param name="e">The event arguments.</param>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.PivotSchemaChangedArgs">
+            <summary>
+            Event argument for the <see cref="!:PivotSchemaChanged"/> event.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotSchemaChangedArgs.ChangeHints">
+            <summary>
+            Gets or sets <see cref="T:Syncfusion.PivotAnalysis.Base.Silverlight.SchemaChangeHints"/> regarding the schema information changed.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.PivotSchemaChangedArgs.OverrideDeferLayoutUpdate">
+            <summary>
+            Gets or sets weather should override the defer layout update settings
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.SchemaChangeHints">
+            <summary>
+            Enumerates information on what changes have occurred in the pivot schema.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SchemaChangeHints.None">
+            <summary>
+            No specific information available about the change. The entire engine should be populated to ensure the change is properly reflected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SchemaChangeHints.GrandTotalVisibility">
+            <summary>
+            Indicate the engine's <see cref="!:ShowGrandTotals"/> property has changed.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SchemaChangeHints.RowAdded">
+            <summary>
+            Indicate that the engine should refresh because of a new row being added.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysis.Base.Silverlight.SchemaChangeHints.CalculationChanged">
+            <summary>
+            Indicate that the engine should re-populate based on selected calculation type.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor">
+            <summary>
+            A class that illustrates the expression field support along with filtering in PivotEngine.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.#ctor(System.String,System.Attribute[],System.String,System.String,Syncfusion.PivotAnalysis.Base.Silverlight.FilterHelper)">
+            <summary>
+            A Constructor that initializes the attributes of ExpressionPropertyDescriptor object.
+            </summary>
+            <param name="name">Name of the Expression Field.</param>
+            <param name="attributes">Attributes</param>
+            <param name="expression">Expression</param>
+            <param name="format">Format</param>
+            <param name="helper">An object that holds attributes to compute filter values and expressions.</param>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.GetValue(System.Object)">
+            <summary>
+            Gets the computed value of the expression.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.Expression">
+            <summary>
+            Gets or sets the expression.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.Exp">
+            <summary>
+            Gets or sets the logical expression for filtering.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.Name">
+            <summary>
+            Gets or sets the name of the expression field.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.Format">
+            <summary>
+            Gets or sets the display format of the computed value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.Helper">
+            <summary>
+            For internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Base.Silverlight.ExpressionPropertyDescriptor.PropertyType">
+            <summary>
+            Gets the type of the property. For internal use.
+            </summary>
+        </member>
+    </members>
+</doc>

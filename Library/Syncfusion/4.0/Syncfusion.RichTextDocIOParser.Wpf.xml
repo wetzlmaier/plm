@@ -1,0 +1,173 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.RichTextDocIOParser.WPF</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxExporting.ConvertToDocument(Syncfusion.Windows.Tools.Controls.DocumentAdv,System.IO.Stream,System.String)">
+            <summary>
+            Return the Document from the DocumentAdv in RTE
+            </summary>
+            <param name="richText"></param>
+            <param name="fileStream"></param>
+            <param name="type"></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxExporting.GetParagraphTextAlignment(System.Windows.TextAlignment)">
+            <summary>
+            Get the Horizontal alignment based upon the TextAlignment
+            </summary>
+            <param name="align"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxExporting.SaveAsDocx(Syncfusion.DocIO.DLS.WordDocument,System.IO.Stream)">
+            <summary>
+            Save the Document as Docx format
+            </summary>
+            <param name="saveDocument"></param>
+            <param name="stream"></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxExporting.SaveAsDoc(Syncfusion.DocIO.DLS.WordDocument,System.IO.Stream)">
+            <summary>
+            Save the Document as the Doc format.
+            </summary>
+            <param name="saveDocument"></param>
+            <param name="stream"></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxExporting.ConvertHighlightColor(System.Windows.Media.Color)">
+            <summary>
+            Convert the color into the correct format
+            </summary>
+            <param name="convertingColor"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.ConvertToDocumentAdv(System.IO.Stream,System.String)">
+            <summary>
+            Converts XAML to DocumentAdv 
+            </summary>
+            <param name="stream"></param>
+            <param name="Officeversion"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.ParseStream(Syncfusion.DocIO.DLS.WordDocument)">
+            <summary>
+            Returns the DocumentAdv from WordDocument
+            </summary>
+            <param name="doc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetParagrpahAdvfromParagraphs(Syncfusion.DocIO.DLS.WParagraph,Syncfusion.Windows.Tools.Controls.SectionAdv)">
+            <summary>
+            Get the paragraphAdv if it founds the entity type as Paragraphs
+            </summary>
+            <param name="paragraph"></param>
+            <returns></returns>
+            <summary>
+            Get the paragraphAdv if it founds the entity type as Paragraphs
+            </summary>
+            <param name="paragraph"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetParagraphAdvfromTables(Syncfusion.DocIO.DLS.WTable,Syncfusion.Windows.Tools.Controls.SectionAdv)">
+            <summary>
+            Get the ParagraphAdv if it founds the Table as the Entity type.
+            </summary>
+            <param name="table"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetPargraphAdv(Syncfusion.DocIO.DLS.ParagraphItem,Syncfusion.Windows.Tools.Controls.ParagraphAdv)">
+            <summary>
+            Gets the PargraphAdv.
+            </summary>
+            <param name="paragraphitem">The paragraphitem.</param>
+            <param name="paragraph">The paragraph.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetParagraphIndentSpacing(Syncfusion.DocIO.DLS.WParagraph,Syncfusion.Windows.Tools.Controls.ParagraphAdv)">
+            <summary>
+            Get the Paragraph's Left, Right indent and Before,After spacing
+            </summary>
+            <param name="wordparagraph"></param>
+            <param name="local_paragraph"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetTableIndentSpacing(Syncfusion.DocIO.DLS.WTable,Syncfusion.Windows.Tools.Controls.ParagraphAdv)">
+            <summary>
+            Get the Table's Left, Right indent and Before,After spacing
+            </summary>
+            <param name="wordtable"></param>
+            <param name="local_paragraph"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetformattedSpanAdv(Syncfusion.DocIO.DLS.WParagraph,Syncfusion.DocIO.DLS.WCharacterFormat,Syncfusion.Windows.Tools.Controls.SpanAdv)">
+            <summary>
+            Get the formatted the SpanAdv input span
+            </summary>
+            <param name="format"></param>
+            <param name="spanAdv"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetFormattedHyperlinkAdv(Syncfusion.DocIO.DLS.WCharacterFormat,Syncfusion.Windows.Tools.Controls.HyperlinkAdv)">
+            <summary>
+            Get the formatted HyperlinkAdv
+            </summary>
+            <param name="format"></param>
+            <param name="hyperlink"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetStrikeThrough(Syncfusion.DocIO.DLS.WCharacterFormat)">
+            <summary>
+            Get the strike through for paragraph from the character format.
+            </summary>
+            <param name="charcterformat"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetFontWeight(Syncfusion.DocIO.DLS.WCharacterFormat)">
+            <summary>
+            Get the FontWeight from the given charcterformat.
+            </summary>
+            <param name="charformat"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetFontStyle(Syncfusion.DocIO.DLS.WCharacterFormat)">
+            <summary>
+            Get the FontStyle from the given charcter format.
+            </summary>
+            <param name="fontstyleformat"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetParagraphAlignment(Syncfusion.DocIO.DLS.HorizontalAlignment)">
+            <summary>
+            Returns the Paragraph's TextAlignment in the RTE
+            </summary>
+            <param name="horizontalalign"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetParagraphAlignment(Syncfusion.DocIO.DLS.RowAlignment)">
+            <summary>
+            Get the Paragraphs alignment from the RowAlignment
+            </summary>
+            <param name="horizontalalign"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.GetBaseLine(Syncfusion.DocIO.DLS.SubSuperScript)">
+            <summary>
+            Gets the Sub or Super script format.
+            </summary>
+            <param name="baseline"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.ConvertByteArrayToImage(System.Byte[])">
+            <summary>
+            Converts the byte[] to Image
+            </summary>
+            <param name="byteArray"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.DocxImporting.LineSpaceConverter(System.Single)">
+            <summary>
+            Line space converter.
+            </summary>
+            <param name="lineSpace"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

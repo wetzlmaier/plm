@@ -1,0 +1,2555 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapClient.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Common.GetServerConnectionString(System.String,System.String,System.String,System.String)">
+            <summary>
+            Gets the server connection string.
+            </summary>
+            <param name="serverName">Name of the server.</param>
+            <param name="databaseName">Name of the database.</param>
+            <param name="userId">The user id.</param>
+            <param name="passWord">The password.</param>
+            <returns>connection string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Common.GetServerConnectionString(System.String,System.String)">
+            <summary>
+            Gets the server connection string.
+            </summary>
+            <param name="serverName">Name of the server.</param>
+            <param name="databaseName">Name of the database.</param>
+            <returns>connection string</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Client.Olap.GridLayoutConverter">
+            <summary>
+            Converter class to change the Grid layout image.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Client.Olap.ChartTypeConverter">
+            <summary>
+            Converter class to change the Chart types image.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Client.Olap.ChartPaletteConverter">
+            <summary>
+            Converter class to change the Chart palettes image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Client.Olap.OlapClient"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.CornerRadiusProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.DisplayModeProperty">
+            <summary>
+            DisplayMode dependency Property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnShowReportButtonsPropertyChanged(System.Object,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [show report buttons property changed].
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.AutoExecuteProperty">
+            <summary>
+            Using a DependencyProperty as the backing store for AutoExecute
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnAutoExecuteChanged(System.Object,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [execute button visibility changed].
+            </summary>
+            <param name="dependencyobj">The dependencyobj.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnIsNonSSASDataPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [Is non SSAS data property changed].
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.HeaderHoverBackgroundProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.HeaderHoverBorderBrushProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.ButtonStyleProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.TreeViewItemStyleProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.VisualStyleProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnEnablePagingChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [enable paging changed].
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnNewConnectionOptionChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [new connection option changed].
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapDataManagerExProperty">
+            <summary>
+            OlapDataManager Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.ServiceUriProperty">
+            <summary>
+            ServiceUri dependency property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.OlapClient.CurrentReportProperty">
+            <summary>
+            CurrentReport dependency property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.DataBind">
+            <summary>
+            Binds the OlapData with OlapClient and display the report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.TagManagerEvents">
+            <summary>
+            Tags events related to OlapDataManager 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.BindManagerToControls">
+            <summary>
+            Binds the OlapDataManager to internal controls.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdatePagerVisibility">
+            <summary>
+            Updates the visibility of OLAP Pager control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.SetDisplayMode(Syncfusion.Silverlight.Client.Olap.OlapClient)">
+            <summary>
+            Sets the display mode.
+            </summary>
+            <param name="client">The client.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapClient_Loaded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Loaded event of the OlapClient control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes 
+            (such as a rebuilding layout pass) call <see cref="M:System.Windows.Controls.Control.ApplyTemplate"/>.
+            In simplest terms, this means the method is called just before a UI element displays in an application. For more information, see Remarks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdateClientToolBarLayout">
+            <summary>
+            Update the OlapClient tool bar layout.
+            </summary>
+            
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ShowMdx">
+            <summary>
+            Shows MDX query for current Report
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdateGridToolBarLayout">
+            <summary>
+            Update the OlapGrid tool bar layout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdateChartToolBarLayout">
+            <summary>
+            Update OlapChart tool bar layout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnGridStyle_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnGridStyle button to show the Style dialog of OlapGrid
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnFrzHeader_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnFrzHeader button to Freeze the Headers of OlapGrid.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnValueTooltip_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnValueTooltip button to enable or disable the value cell tool tip.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnGridWrd_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnGridWrd button to Export the OlapGrid to Word.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnGridExl_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnGridExl button to Export the OlapGrid to Excel.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnGridPdf_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnGridPdf to Export the OlapGrid to Excel.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ShowGridStyleDialog">
+            <summary>
+            Shows the grid style dialog.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ExportGridToWord">
+            <summary>
+            Exports the grid to word.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ExportGridToExcel">
+            <summary>
+            Exports the grid to excel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ExportGridToPdf">
+            <summary>
+            Exports the grid to PDF.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.gridLayout_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the gridLayout combo box.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnShowLegend_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnShowLegend button to show/hide the chart legends.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.cmbxChartPalette_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the cmbxChartPalette combo box to change the chart color palette.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnShowChartToolTip_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnShowChartToolTip button to enable or disable the series tool tip.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.cmbxChartTypes_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the cmbxChartTypes combo box to change the chart type.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CellSetChanged(System.Object,Syncfusion.OlapSilverlight.Manager.CellSetChangedEventArgs)">
+            <summary>
+            Handles the CellsSet changed event
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:Syncfusion.OlapSilverlight.Manager.CellSetChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CellSetChanging(System.Object,Syncfusion.OlapSilverlight.Manager.CellSetChangingEventArgs)">
+             <summary>
+            Handles the CellsSet changing event.
+             </summary>
+             <param name="sender">The sender.</param>
+             <param name="e">The <see cref="T:Syncfusion.OlapSilverlight.Manager.CellSetChangingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnEnablePaging_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnEnablePaging control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnShowExpander_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnShowExpander button to show/hide the expanders.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnAutoExecute_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnAutoExecute control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.btnTogglePivot_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btnTogglePivot control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.Load_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Load report button to load a report.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.Save_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Save button to save the report.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.NewReport_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the NewReport button to create a new session.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.AddReport_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the AddReport button to add a new report.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ReName_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the ReName button to rename the current report.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.RemoveReport_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the RemoveReport button to remove the current report.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ShowOrHideExpander">
+            <summary>
+            Shows/Hide expander buttons in Chart and Grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.TogglePivot">
+            <summary>
+            Swap the categorical and series element in the result set.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ReportList_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the ReportList combo box to change the current report of OlapDataManager.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.LoadReportDefinition">
+            <summary>
+            Loads the report definition.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.LoadAlertClosed(System.Object,Syncfusion.Windows.Tools.Controls.ClosedEventArgs)">
+            <summary>
+            Handles the Alert window closed event.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Tools.Controls.ClosedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.LoadReports">
+            <summary>
+            Loads the reports set from xml file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.SaveReport">
+            <summary>
+            Saves the report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.SaveReports">
+            <summary>
+            Saves the report
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CreateNewSession">
+            <summary>
+            Creates the new session.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.NewSessionAlertClosed(System.Object,Syncfusion.Windows.Tools.Controls.ClosedEventArgs)">
+            <summary>
+            Handles the Alert window closed event.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Tools.Controls.ClosedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.Save">
+            <summary>
+            Invokes save report method
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CreateNewReportSet">
+            <summary>
+            Creates the new report set.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.AddReport">
+            <summary>
+            Add a report to the report set.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdateConnection(System.String)">
+            <summary>
+            Updates the connection.
+            </summary>
+            <param name="newConnectionString">The new connection string.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdateConnection(System.String,Syncfusion.OlapSilverlight.Manager.Providers)">
+            <summary>
+            Update the connection based on connection string and provider details.
+            </summary>
+            <param name="newConnectionString">The new connection string.</param>
+            <param name="providerName">The provider name.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ResetClient">
+            <summary>
+            Resets the client.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.RenameReport">
+            <summary>
+            Rename the current report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.RemoveReport">
+            <summary>
+            Removes the current report from report set.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient._reportNameGetter_Closed(System.Object,Syncfusion.Windows.Tools.Controls.ClosedEventArgs)">
+            <summary>
+            Handles the closed event of add/rename report.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.AddReport(System.String)">
+            <summary>
+            Adds the report.
+            </summary>
+            <param name="reportName">Name of the report.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.AddCustomReport(System.String,Syncfusion.OlapSilverlight.Reports.OlapReport)">
+            <summary>
+            Adds the new report.
+            </summary>
+            <param name="reportName">Name of the report.</param>
+            <param name="newReport">The new report.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.ReNameReport(System.String,System.String)">
+            <summary>
+            Res the name report.
+            </summary>
+            <param name="oldName">The old name.</param>
+            <param name="newName">The new name.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.UpdateReportButtons">
+            <summary>
+            Updates the report buttons.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.FullScreenButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the FullScreen button.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.FullScreenButton_MouseEvent(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseEvent event of the FullScreen button.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CubeInfoCollectionChanged(System.Object,Syncfusion.OlapSilverlight.Manager.CubeInfoCollectionChangedEventArgs)">
+            <summary>
+            Handles the CubeInfo collection changed event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CubeSelector_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the CubeSelector control.
+            </summary>
+            <param name="sender">The source of the event (CubeSelector).</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.CubeChanged(System.Object,Syncfusion.OlapSilverlight.Manager.CubeChangedEventArgs)">
+            <summary>
+            Handles the CubeChanged event of the OlapDataManager control.
+            </summary>
+            <param name="sender">The source of the event(OlapDataManager).</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Mouse move event handler for drag and drop support
+            </summary>
+            <param name="e">The data for the event.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.OlapClient.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Mouse left button up event handler for drag and drop support
+            </summary>
+            <param name="e">The data for the event.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.CornerRadius">
+            <summary>
+            Gets or sets the corner radius.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.DisplayMode">
+            <summary>
+            Gets or sets the display mode.
+            </summary>
+            <value>The display mode.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.ShowReportButtons">
+            <summary>
+            Gets or sets a value indicating whether [show report buttons].
+            </summary>
+            <value><c>true</c> if [show report buttons]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.AutoExecute">
+            <summary>
+            Gets or sets whether the elements will automatically execute the query.
+            </summary>
+            <value><c>true</c> if [auto execute]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.IsNonSSASData">
+            <summary>
+            Gets or sets a value indicating whether this instance is non SSAS data.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is non SSAS data; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.HeaderHoverBackground">
+            <summary>
+            Gets or sets the HeaderBackground.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.HeaderHoverBorderBrush">
+            <summary>
+            Gets or sets the VisualStyle.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.ButtonStyle">
+            <summary>
+            Gets or sets the VisualStyle.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.TreeViewItemStyle1">
+            <summary>
+            Gets or sets the VisualStyle.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.VisualStyle">
+            <summary>
+            Gets or sets the VisualStyle.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapPager">
+            <summary>
+            Gets or sets the olap pager.
+            </summary>
+            <value>The olap pager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.EnablePaging">
+            <summary>
+            Gets or sets a value indicating whether [enable paging].
+            </summary>
+            <value><c>true</c> if [enable paging]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.ConnectionString">
+            <summary>
+            Gets or sets the connection string.
+            </summary>
+            <value>The connection string.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.ProviderName">
+            <summary>
+            Gets or sets the name of the service provider.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.EnabledConnectionOption">
+            <summary>
+            Gets or sets a value indicating whether [enabled connection option].
+            </summary>
+            <value>
+            	<c>true</c> if [enabled connection option]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.IsCalculatedMembersEnabled">
+            <summary>
+            Gets or sets a value indicating whether the calculated members are to be enabled.
+            </summary>
+            <value>
+            <c>true</c>if calculated members are enabled; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapDataManager">
+            <summary>
+            Gets or sets the olap data manager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.ServiceUri">
+            <summary>
+            Gets or Sets the Service Path for the OlapClient
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.CurrentReport">
+            <summary>
+            Gets or Sets the CurrentReport for OlapDataManager of OlapClient
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.TempReport">
+            <summary>
+            Gets or Sets the Temporary Report
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.DataProvider">
+            <summary>
+            Gets or Sets the DataProvider
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.AxisElementBuilderColumn">
+            <summary>
+            Gets or sets the axis element builder column.
+            </summary>
+            <value>The axis element builder column.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.AxisElementBuilderRow">
+            <summary>
+            Gets or sets the axis element builder row.
+            </summary>
+            <value>The axis element builder row.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.AxisElementBuilderSlicer">
+            <summary>
+            Gets or sets the axis element builder slicer.
+            </summary>
+            <value>The axis element builder slicer.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.ReportList">
+            <summary>
+            Gets or sets the report list.
+            </summary>
+            <value>The report list.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapTabControl">
+            <summary>
+            Gets or sets the olap tab control.
+            </summary>
+            <value>The olap tab control.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapChartTab">
+            <summary>
+            Gets or sets the olap chart tab.
+            </summary>
+            <value>The olap chart tab.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapGridTab">
+            <summary>
+            Gets or sets the olap grid tab.
+            </summary>
+            <value>The olap grid tab.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapClientToolBar">
+            <summary>
+            Gets or sets the olap client tool bar.
+            </summary>
+            <value>The olap client tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapGridToolBar">
+            <summary>
+            Gets or sets the olap grid tool bar.
+            </summary>
+            <value>The olap grid tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapChartToolBar">
+            <summary>
+            Gets or sets the olap chart tool bar.
+            </summary>
+            <value>The olap chart tool bar.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.CubeSelector">
+            <summary>
+            Gets or sets the cube selector.
+            </summary>
+            <value>The cube selector.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapGrid">
+            <summary>
+            Gets or sets the olap grid.
+            </summary>
+            <value>The olap grid.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.OlapChart">
+            <summary>
+            Gets or sets the olap chart.
+            </summary>
+            <value>The olap chart.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.OlapClient.CubeDimensionBrowser">
+            <summary>
+            Gets or sets the cube dimension browser.
+            </summary>
+            <value>The cube dimension browser.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Client.Olap.DisplayModes">
+            <summary>
+            DisplayModes of OlapClient
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.DisplayModes.ChartOnly">
+            <summary>
+            Diplay client, only with OlapChart control
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.DisplayModes.GridOnly">
+            <summary>
+            Display client, only with OlapGrid control
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Client.Olap.DisplayModes.Both">
+            <summary>
+            Display client with both OlapChart and OlapGrid
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper">
+            <summary>
+            ResourceWrapper is used to apply the static resource to Silverlight-Components
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.#ctor">
+            <summary>
+            Initialize a new instance of Syncfusion.OlapClient.Silverlight.Resources.ResourceWrapper class
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Close">
+            <summary>
+            Gets or Sets the Close for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.CopyMDX">
+            <summary>
+            Gets or Sets the CopyMDX for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Loading">
+            <summary>
+            Gets or Sets the Loading for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Caption">
+            <summary>
+            Gets or Sets the Caption for localization use
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Expression">
+            <summary>
+            Gets or Sets the Expression for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.MemberType">
+            <summary>
+            Gets or Sets the MemberType for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.FormatString">
+            <summary>
+            Gets or Sets the FormatString for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.MoveUp">
+            <summary>
+            Gets or Sets the MoveUp for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.MoveDown">
+            <summary>
+            Gets or Sets the MoveDown for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Delete">
+            <summary>
+            Gets or Sets the Delete for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.MemberEditor_CheckAll">
+            <summary>
+            Gets or Sets the MemberEditor_CheckAll for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Mdx_Copy">
+            <summary>
+            Gets or Sets the Mdx_Copy for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Connection_OK">
+            <summary>
+            Gets or Sets the Connection_OK for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Connection_Cancel">
+            <summary>
+            Gets or Sets the Connection_Cancel for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Server">
+            <summary>
+            Gets or Sets the Server for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ServerName">
+            <summary>
+            Gets or Sets the ServerName for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.DatabaseName">
+            <summary>
+            Gets or Sets the DatabaseName for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Credentials">
+            <summary>
+            Gets or Sets the Credentials for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.UserName">
+            <summary>
+            Gets or Sets the UserName for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Password">
+            <summary>
+            Gets or Sets the Password for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ConnectionString">
+            <summary>
+            Gets or Sets the ConnectionString for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ConnectionDialogTitle">
+            <summary>
+            Gets or Sets the ConnectionDialogTitle for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ReportName">
+            <summary>
+            Gets or Sets the ReportName for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Report_AddReport">
+            <summary>
+            Gets or Sets the Report_AddReport for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Report_RenameReport">
+            <summary>
+            Gets or Sets the Report_RenameReport for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.Report_NewReport">
+            <summary>
+            Gets or Sets the Report_NewReport for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapChart_TabHeader">
+            <summary>
+            Gets or Sets the OlapChart_TabHeader for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapChart_ShowToolTip">
+            <summary>
+            Gets or Sets the OlapChart_ShowToolTip for localization use.
+            </summary> 
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapChart_ShowLegends">
+            <summary>
+            Gets or Sets the OlapChart_ShowLegends for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapChart_ChartTypes">
+            <summary>
+            Gets or Sets the OlapChart_ChartTypes for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapChart_ColorPalette">
+            <summary>
+            Gets or Sets the OlapChart_ColorPalette for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_TabHeader">
+            <summary>
+            Gets or Sets the OlapGrid_TabHeader for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_StyleDialog">
+            <summary>
+            Gets or Sets the OlapGrid_StyleDialog for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_FreezeHeader">
+            <summary>
+            Gets or Sets the OlapGrid_FreezeHeader for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_CellToolTip">
+            <summary>
+            Gets or Sets the OlapGrid_CellToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_ExportWord">
+            <summary>
+            Gets or Sets the OlapGrid_ExportWord for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_ExportExcel">
+            <summary>
+            Gets or Sets the OlapGrid_ExportExcel for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_ExportPDF">
+            <summary>
+            Gets or Sets the OlapGrid_ExportPDF for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.OlapGrid_Layouts">
+            <summary>
+            Gets or Sets the OlapGrid_Layouts for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.CategoricalAxis">
+            <summary>
+            Gets or Sets the CategoricalAxis for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.SeriesAxis">
+            <summary>
+            Gets or Sets the SeriesAxis for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.SlicerAxis">
+            <summary>
+            Gets or Sets the SlicerAxis for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.CubeSelector">
+            <summary>
+            Gets or Sets the CubeSelector for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.CubeDimensionBrowser">
+            <summary>
+            Gets or Sets the CubeDimensionBrowser for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.NewReportToolTip">
+            <summary>
+            Gets or Sets the NewReportToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.NewSessionToolTip">
+            <summary>
+            Gets or Sets the NewSessionToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.LoadReportToolTip">
+            <summary>
+            Gets or Sets the LoadReportToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.SaveReportToolTip">
+            <summary>
+            Gets or Sets the SaveReportToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.AddReportToolTip">
+            <summary>
+            Gets or Sets the AddReportToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.RemoveReportToolTip">
+            <summary>
+            Gets or Sets the RemoveReportToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.RenameReportToolTip">
+            <summary>
+            Gets or Sets the RenameReportToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.TogglePivotToolTip">
+            <summary>
+            Gets or Sets the TogglePivotToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.AutoExecuteToolTip">
+            <summary>
+            Gets or Sets the AutoExecuteToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.EnablePagingToolTip">
+            <summary>
+            Gets or Sets the EnablePagingToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ShowMdxToolTip">
+            <summary>
+            Gets or Sets the ShowMdxToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ShowExpanderToolTip">
+            <summary>
+            Gets or Sets the ShowExpanderToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ReportListToolTip">
+            <summary>
+            Gets or Sets the ReportListToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.CalcMeasureToolTip">
+            <summary>
+            Gets or Sets the CalcMeasureToolTip for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderHeader">
+            <summary>
+            Gets or sets the localized header text for provider name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderSSAS">
+            <summary>
+            Gets or sets the localized text for SSAS provider.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderMondrian">
+            <summary>
+            Gets or sets the localized text for Mondrian provider.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderActivePivot">
+            <summary>
+            Gets or sets the localized text for Active Pivot provider.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderSSASToolTip">
+            <summary>
+            Gets or set the localized ToolTip text for SSAS service.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderMondrianToolTip">
+            <summary>
+            Gets or sets the localized ToolTip text for Mondrian service.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.ResourceWrapper.ProviderActivePivotToolTip">
+            <summary>
+            Gets or sets the localized ToolTip text for the Active Pivot service.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.#ctor">
+            <summary>
+            Initialize the type SR
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetLocalizedResourceManager(System.Reflection.Assembly)">
+            <summary>
+            Returns the local ResourceManager according to the input assembly
+            </summary>
+            <param name="controlAssembly">Assembly</param>
+            <returns>ResourceManager</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.ReleaseResources">
+            <summary>
+            Free up all the resource related instances.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetLoader">
+            <summary>
+            Returns the instances of own.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetString(System.Globalization.CultureInfo,System.String,System.Object[])">
+            <summary>
+            Returns the localized string to the corresponding culture and name.
+            </summary>
+            <param name="culture">CultureInfo</param>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetString(System.String)">
+            <summary>
+            Returns the localized string according to the name.
+            </summary>
+            <param name="name">string</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetString(System.String,System.Object[])">
+            <summary>
+            Returns the localized string according the name
+            </summary>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetString(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized string
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized String</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetObject(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetObject(System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetBoolean(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetBoolean(System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetByte(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetByte(System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetChar(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetChar(System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetDouble(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetDouble(System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetFloat(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetFloat(System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetInt(System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetInt(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetLong(System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetLong(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetShort(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Client.Olap.Resources.SR.GetShort(System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_AndMoreThanOneMeasureCouldNotBeDroppedInSlicer">
+            <summary>
+              Looks up a localized string similar to and more than one Measure could not be dropped in slicer.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_CaptionTextShouldBeNonEmpty">
+            <summary>
+              Looks up a localized string similar to Caption text should be non-empty..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_EitherTheCaptionTextIsEmptyOrAlreadyExist">
+            <summary>
+              Looks up a localized string similar to Either the caption text is empty or already exist..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_ErrorWhileDragandDrop">
+            <summary>
+              Looks up a localized string similar to Error While Drag and Drop.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_ErrorWhileLoadingReportItems">
+            <summary>
+              Looks up a localized string similar to Error While Loading Report Items.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_ExpressionTextShouldBeNonEmpty">
+            <summary>
+              Looks up a localized string similar to Expression text should be non-empty..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_MeasureAndKPIShouldComeUnderSameAxis">
+            <summary>
+              Looks up a localized string similar to Measure and KPI should come under same axis.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_MoreThanOneMeasureCouldNotBeDropInSlicer">
+            <summary>
+              Looks up a localized string similar to More than one measure could not be drop in slicer.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_NamedSetCannotBePresentInSlicerIfTheParentDimensionExistsInAnyOtherAxis">
+            <summary>
+              Looks up a localized string similar to Named Set cannot be present in Slicer if the parent Dimension exists in any other axis.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_PleaseSelectTheParentDimension">
+            <summary>
+              Looks up a localized string similar to Please select the parent dimension..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_PleaseSpecifyTheCubeNameInTheReport">
+            <summary>
+              Looks up a localized string similar to Please specify the cube name in the report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_PleaseSpecifyTheReportNameInTheReport">
+            <summary>
+              Looks up a localized string similar to Please specify the report name in the report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_SinceKPIisACalculatedMeasureItCannotBeSliced">
+            <summary>
+              Looks up a localized string similar to Since KPI is a calculated measure it cannot be sliced.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_ThisElementIsAlreadyExistInTheCurrentAxis">
+            <summary>
+              Looks up a localized string similar to This element is already exist in the current axis.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Exception_UpdateError">
+            <summary>
+              Looks up a localized string similar to Update Error.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_Error">
+            <summary>
+              Looks up a localized string similar to Error.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_PleaseEnterTheConnectionString">
+            <summary>
+              Looks up a localized string similar to Please enter the Connection String.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_PleaseEnterTheDatabaseName">
+            <summary>
+              Looks up a localized string similar to Please enter the database name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_PleaseEnterTheServerName">
+            <summary>
+              Looks up a localized string similar to Please enter the server name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_ReportNameAlreadyExists">
+            <summary>
+              Looks up a localized string similar to Report name already exists..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_ReportNameCouldNotBeEmpty">
+            <summary>
+              Looks up a localized string similar to Report name could not be empty..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Message_SecurityException">
+            <summary>
+              Looks up a localized string similar to Security exception.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapChart_ComboBox_ChartTypes_ToolTip">
+            <summary>
+              Looks up a localized string similar to Chart Types.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapChart_ComboBox_ColorPalette_ToolTip">
+            <summary>
+              Looks up a localized string similar to Color Palette.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapChart_OlapToolBarButton_ShowLegends_ToolTip">
+            <summary>
+              Looks up a localized string similar to Show/Hide Legends.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapChart_OlapToolBarButton_ShowToolTip_ToolTip">
+            <summary>
+              Looks up a localized string similar to Show/Hide ToolTip.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_AxisElementBuilder_Categorical">
+            <summary>
+              Looks up a localized string similar to Categorical.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_AxisElementBuilder_Series">
+            <summary>
+              Looks up a localized string similar to Series.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_AxisElementBuilder_Slicer">
+            <summary>
+              Looks up a localized string similar to Slicer.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CalcMemberEditor_Caption">
+            <summary>
+              Looks up a localized string similar to Caption:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CalcMemberEditor_Expression">
+            <summary>
+              Looks up a localized string similar to Expression:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CalcMemberEditor_FormatString">
+            <summary>
+              Looks up a localized string similar to Format String:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CalcMemberEditor_MemberType">
+            <summary>
+              Looks up a localized string similar to Member Type:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CalcMemberEditor_Title">
+            <summary>
+              Looks up a localized string similar to Calculated Member Editor.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Button_Cancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Button_Ok">
+            <summary>
+              Looks up a localized string similar to OK.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ConnectionString">
+            <summary>
+              Looks up a localized string similar to Connection String.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Credentials">
+            <summary>
+              Looks up a localized string similar to Credentials.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Databasename">
+            <summary>
+              Looks up a localized string similar to Database name :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Password">
+            <summary>
+              Looks up a localized string similar to Password :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderActivePivot">
+            <summary>
+              Looks up a localized string similar to Active Pivot.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderActivePivot_ToolTip">
+            <summary>
+              Looks up a localized string similar to QuartetFS&apos; Active Pivot XMLA Services.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderMondrian">
+            <summary>
+              Looks up a localized string similar to Mondrian.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderMondrian_ToolTip">
+            <summary>
+              Looks up a localized string similar to Mondrian XMLA Services.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderName">
+            <summary>
+              Looks up a localized string similar to Provider Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderSSAS">
+            <summary>
+              Looks up a localized string similar to SSAS.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_ProviderSSAS_ToolTip">
+            <summary>
+              Looks up a localized string similar to Microsoft&apos;s SQL Server Analysis Services.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Server">
+            <summary>
+              Looks up a localized string similar to Server.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Servername">
+            <summary>
+              Looks up a localized string similar to Server name :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Title">
+            <summary>
+              Looks up a localized string similar to Connection Option.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ConnectionDialog_Username">
+            <summary>
+              Looks up a localized string similar to Username :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CubeBrowser_CubeDimensionBrowser">
+            <summary>
+              Looks up a localized string similar to Cube Dimension Browser.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_CubeBrowser_CubeSelector">
+            <summary>
+              Looks up a localized string similar to Cube Selector.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_AddingReport">
+            <summary>
+              Looks up a localized string similar to Error While Adding Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_BindDataManager">
+            <summary>
+              Looks up a localized string similar to Error While Bind DataManager.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_ChangingtheReport">
+            <summary>
+              Looks up a localized string similar to Error on Changing the report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_ErrorWhileUpdating">
+            <summary>
+              Looks up a localized string similar to Error While Updating.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_FailedToExport">
+            <summary>
+              Looks up a localized string similar to Failed To Export.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_GettingCubes">
+            <summary>
+              Looks up a localized string similar to Error While Getting Cubes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_LoadingReport">
+            <summary>
+              Looks up a localized string similar to Error While Loading Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_LoadingStyleDialog">
+            <summary>
+              Looks up a localized string similar to Error While Loading Style Dialog.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_ProcessReport">
+            <summary>
+              Looks up a localized string similar to Unable To Process The Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_RemovingReport">
+            <summary>
+              Looks up a localized string similar to Error While Removing The Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_RenamingReport">
+            <summary>
+              Looks up a localized string similar to Error While Renaming The Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_Save">
+            <summary>
+              Looks up a localized string similar to Save.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_Savechanges">
+            <summary>
+              Looks up a localized string similar to Do you want to save changes you made to current report set?.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_SavingReport">
+            <summary>
+              Looks up a localized string similar to Error While Saving Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_ServiceCall">
+            <summary>
+              Looks up a localized string similar to Error on Service call.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_Errors_ToggleExpanderVisiblity">
+            <summary>
+              Looks up a localized string similar to Error While Toggle Expander Visibility.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MDXDialog_Copy">
+            <summary>
+              Looks up a localized string similar to Copy.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MDXDialog_Title">
+            <summary>
+              Looks up a localized string similar to MDX Query.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MeasureEditor_Delete">
+            <summary>
+              Looks up a localized string similar to Delete.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MeasureEditor_MoveDown">
+            <summary>
+              Looks up a localized string similar to Move Down.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MeasureEditor_MoveUp">
+            <summary>
+              Looks up a localized string similar to Move Up.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MeasureEditor_Title">
+            <summary>
+              Looks up a localized string similar to Measure Editor.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MemberEditor_CheckAll">
+            <summary>
+              Looks up a localized string similar to Check/Uncheck All.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MemberEditor_PercenageOfMemberLoaded">
+            <summary>
+              Looks up a localized string similar to % of members loaded..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_MemberEditor_Title">
+            <summary>
+              Looks up a localized string similar to Member Editor.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_OlapChart_TabHeader">
+            <summary>
+              Looks up a localized string similar to OlapChart.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_OlapGrid_TabHeader">
+            <summary>
+              Looks up a localized string similar to OlapGrid.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ProgressBar_Loading">
+            <summary>
+              Looks up a localized string similar to Loading.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ReportNameGetter_AddReport">
+            <summary>
+              Looks up a localized string similar to Add Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ReportNameGetter_NewReport">
+            <summary>
+              Looks up a localized string similar to New Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ReportNameGetter_RenameReport">
+            <summary>
+              Looks up a localized string similar to Rename Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapClient_ReportNameGetter_ReportName">
+            <summary>
+              Looks up a localized string similar to Report Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_ComboBox_GridLayouts_ToolTip">
+            <summary>
+              Looks up a localized string similar to Grid Layouts.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_OlapToolBarButton_CellToolTip_ToolTip">
+            <summary>
+              Looks up a localized string similar to Cell ToolTip.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_OlapToolBarButton_ExportExcel_ToolTip">
+            <summary>
+              Looks up a localized string similar to Export to Excel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_OlapToolBarButton_ExportPDF_ToolTip">
+            <summary>
+              Looks up a localized string similar to Export to PDF.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_OlapToolBarButton_ExportWord_ToolTip">
+            <summary>
+              Looks up a localized string similar to Export to Word.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_OlapToolBarButton_FreezeHeader_ToolTip">
+            <summary>
+              Looks up a localized string similar to Freeze Header.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapGrid_OlapToolBarButton_GridStyleDialog_ToolTip">
+            <summary>
+              Looks up a localized string similar to Grid Style Dialog.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBar_ComboBox_ReportList_ToolTip">
+            <summary>
+              Looks up a localized string similar to Report List.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_AddReport_ToolTip">
+            <summary>
+              Looks up a localized string similar to Add Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_AutoExecute_ToolTip">
+            <summary>
+              Looks up a localized string similar to Auto Execute.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_CalcMeasure_ToolTip">
+            <summary>
+              Looks up a localized string similar to Create a calculated measure or member..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_EnablePaging_ToolTip">
+            <summary>
+              Looks up a localized string similar to Enable/Disable Paging.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_LoadReport_ToolTip">
+            <summary>
+              Looks up a localized string similar to Load Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_NewReport_ToolTip">
+            <summary>
+              Looks up a localized string similar to Create New Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_NewSession_ToolTip">
+            <summary>
+              Looks up a localized string similar to Create New session.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_RemoveReport_ToolTip">
+            <summary>
+              Looks up a localized string similar to Remove Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_RenameReport_ToolTip">
+            <summary>
+              Looks up a localized string similar to Rename Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_SaveReport_ToolTip">
+            <summary>
+              Looks up a localized string similar to Save Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_ShowExpander_ToolTip">
+            <summary>
+              Looks up a localized string similar to Show/Hide Expander.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_ShowMdx_ToolTip">
+            <summary>
+              Looks up a localized string similar to Analysis Services MDX Query.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.OlapToolBarButton_TogglePivot_ToolTip">
+            <summary>
+              Looks up a localized string similar to Toggle Pivot.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Tooltip_Close">
+            <summary>
+              Looks up a localized string similar to Close.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Client.Olap.Resources.Syncfusion_OlapClient_Silverlight.Tooltip_CopyMDXQueryToClipboard">
+            <summary>
+              Looks up a localized string similar to Copy MDX Query to Clipboard.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.AutoExecuteProperty">
+            <summary>
+            Using a DependencyProperty as the backing store for AutoExecute
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.LoadElements(Syncfusion.OlapSilverlight.Reports.Items)">
+            <summary>
+            Loads the elements.
+            </summary>
+            <param name="items">The items.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.CheckForExistence(Syncfusion.OlapSilverlight.Data.MetaTreeNode)">
+            <summary>
+            Checks for existence.
+            </summary>
+            <param name="draggedNode">The dragged node.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.ResetCurrentPages">
+            <summary>
+            Resets the current pages.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.AutoExecute">
+            <summary>
+            Gets or sets whether the elements will automatically execute the query.
+            </summary>
+            <value><c>true</c> if [auto execute]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.OlapDataManager">
+            <summary>
+            Gets or sets the olap data manager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.Axis">
+            <summary>
+            Gets or sets the axis.
+            </summary>
+            <value>The axis.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.MetaTreeNodes">
+            <summary>
+            Gets or sets the meta tree nodes.
+            </summary>
+            <value>The meta tree nodes.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.DragDropManager">
+            <summary>
+            Gets or sets the drag drop manager.
+            </summary>
+            <value>The drag drop manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.AxisElementBuilder.ReportItems">
+            <summary>
+            Gets or sets the report items.
+            </summary>
+            <value>The report items.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor">
+            <summary>
+            Helper class for calculated member editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.#ctor(Syncfusion.Silverlight.Tools.Olap.SplitButton)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor"/> class.
+            </summary>
+            <param name="host">The host as <see cref="T:Syncfusion.Silverlight.Tools.Olap.SplitButton"/>.</param>        
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.OKButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the OK Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.CancelButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Cancel Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.OnMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Mouse move event handler for drag and drop support
+            </summary>
+            <param name="e">The data for the event.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Mouse left button up event handler for drag and drop support
+            </summary>
+            <param name="e">The data for the event.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CalcMemberEditor.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.ConnectionString">
+            <summary>
+            Holds the current connection string.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.ProviderName">
+            <summary>
+            Holds the Provider Name for current instance.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.DialogResult">
+            <summary>
+            Holds the dialog result whether true or false.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog"/> class.
+            </summary>
+            <param name="connectionString">The connection string.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.#ctor(System.String,Syncfusion.OlapSilverlight.Manager.Providers)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog"/> class.
+            </summary>
+            <param name="connectionString">The connection string.</param>
+            <param name="providerName">The provider name. </param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.Validate">
+            <summary>
+            Validates this Connection Dialog window.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ConnectionDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser">
+            <summary>
+            TreeView control to display the metadata of a cube.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.CDTreeView">
+            <summary>
+            Tree View for Cube Dimension Browser
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CDTreeView.GetContainerForItemOverride">
+            <summary>
+            To get expanded event from the child nodes
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.Refresh">
+            <summary>
+            Refreshes the cube dimension browser with new items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.OnMouseLeave(System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the CubeSchemaChanged event of the OlapDataManager.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.OlapSilverlight.Manager.CubeSchemaChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.CubeDimensionBrowser_NodeReleased(System.Object,Syncfusion.Silverlight.Tools.Olap.NodeReleasedEventArgs)">
+            <summary>
+            Handles the NodeReleased event of the CubeDimensionBrowser control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.CubeDimensionBrowser_NodeClicked(System.Object,Syncfusion.Silverlight.Tools.Olap.NodeClickedEventArgs)">
+            <summary>
+            Handles the NodeClicked event of the CubeDimensionBrowser control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.CubeDimensionBrowser_NodeExpanded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the NodeExpanded event of the CDTreeViewItem to change the folder icon of the node based on its state.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.CubeDimensionBrowser_NodeCollapsed(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the NodeCollapsed event of the CDTreeViewItem to change the folder icon of the node based on its state.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.CornerRadius">
+            <summary>
+            Gets or sets the corner radius.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.TreeViewItemStyle">
+            <summary>
+            Gets or sets the TreeViewItemStyle.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.OlapDataManager">
+            <summary>
+            Gets or sets the olap data manager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.DragDropManager">
+            <summary>
+            Gets or sets the drag drop manager.
+            </summary>
+            <value>The drag drop manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.ExcludedDimensions">
+            <summary>
+            Gets or sets the removed dimensions.
+            </summary>
+            <value>The removed dimensions.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.CubeDimensionBrowser.ExcludedElements">
+            <summary>
+            Gets or sets the removed measures and dimensions.
+            </summary>
+            <value>The removed dimensions measures and dimensions.</value>    
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.CDTreeViewItem">
+            <summary>
+            Tree View Item for Cube Dimension Browser
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.CDTreeViewItem.GetContainerForItemOverride">
+            <summary>
+            To tag the Expanded event for all the child nodes
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MdxDialog.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.MdxDialog"/> class.
+            </summary>
+            <param name="mdxQuery">The MDX query.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MdxDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.#ctor(Syncfusion.Silverlight.Tools.Olap.SplitButton,System.Collections.ObjectModel.ObservableCollection{Syncfusion.OlapSilverlight.Data.MetaTreeNode})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.MeasureEditor"/> class.
+            </summary>
+            <param name="host">The host.</param>
+            <param name="metatTreeNodes">The metat tree nodes.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.UpDateCheckedNode(Syncfusion.OlapSilverlight.Reports.Item)">
+            <summary>
+            Update the report items based on the changes
+            </summary>
+            <param name="tempReportItems">Current report item</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.FindMeasureItems(Syncfusion.OlapSilverlight.Reports.Items,System.Boolean)">
+            <summary>
+            Finds the measure items.
+            </summary>
+            <param name="reportItems">The current report items.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.OnApplyTemplate">
+            <summary>
+            Called when [apply template].
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.MeasureList_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the Measures List control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.OKButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the OK Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.UpDown_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the UpDown Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.Delete_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Delete Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.CancelButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Cancel Button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.Host">
+            <summary>
+            Gets or sets the host.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.MeasureEditor.MetaTreeNodes">
+            <summary>
+            Gets or sets the meta tree nodes.
+            </summary>
+            <value>The meta tree nodes.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.MemberEditor">
+            <summary>
+            Member editor to filter the members of a dimension.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.#ctor(Syncfusion.Silverlight.Tools.Olap.SplitButton,System.Collections.ObjectModel.ObservableCollection{Syncfusion.OlapSilverlight.Data.MetaTreeNode})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.MemberEditor"/> class.
+            </summary>
+            <param name="host">The parent control(SplitButton).</param>
+            <param name="metaTreeNodes">The MetaTreeNodes.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.#ctor(Syncfusion.Silverlight.Tools.Olap.SplitButton,Syncfusion.OlapSilverlight.Data.MetaTreeNode)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.MemberEditor"/> class.
+            </summary>
+            <param name="host">The parent control(SplitButton).</param>
+            <param name="metaTreeNode">The MetaTreeNode.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.OKButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the OKButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.CancelButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the CancelButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.MemberTree_MemberExpanded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the MemberExpanded event of the MemberTreeView Item.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.OlapDataManager_ChildMembersObtained(System.Object,Syncfusion.OlapSilverlight.Manager.ChildMembersObtaindedEventArgs)">
+            <summary>
+            Handles the ChildMembersObtained event of the OlapDataManager.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.OlapSilverlight.Manager.ChildMembersObtaindedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.CheckBox_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the CheckBox control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.SetCheckAllState">
+            <summary>
+            Sets the state of the check/uncheck all node.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditor.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.MemberEditor.OlapDataManager">
+            <summary>d
+            Gets or sets the OlapDataManager.
+            </summary>
+            <value>The olap data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.MemberEditor.Host">
+            <summary>
+            Gets or sets the parent control.
+            </summary>
+            <value>The host.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.MemberEditor.MetaTreeNodes">
+            <summary>
+            Gets or sets the MetaTreeNodes.
+            </summary>
+            <value>The meta tree nodes.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.MemberEditorTreeView">
+            <summary>
+            Tree View for Memeber Editor
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditorTreeView.GetContainerForItemOverride">
+            <summary>
+            To tag the Expanded event of MemberEditorTreeViewItem with MemberTreeView.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.MemberEditorTreeViewItem">
+            <summary>
+            Tree View Item for Member Tree
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.MemberEditorTreeViewItem.GetContainerForItemOverride">
+            <summary>
+            To tag the Expanded event for all the child nodes
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Tools.Olap.MemberEditorTreeViewItem.MemberExpanded">
+            <summary>
+            Occurs when [member expanded].
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.OKButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the OKButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.CheckForExistance(System.String)">
+            <summary>
+            Checks for existance of a report name
+            </summary>
+            <param name="reportName">Name of the report.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.CancelButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the CancelButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.ReportList">
+            <summary>
+            Gets or sets the report list.
+            </summary>
+            <value>The report list.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.NewReportName">
+            <summary>
+            Gets or sets the new name of the report.
+            </summary>
+            <value>The new name of the report.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.DialogType">
+            <summary>
+            Gets or sets the type of the dialog.
+            </summary>
+            <value>The type of the dialog.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.ReportNameGetter.DialogResult">
+            <summary>
+            Gets or sets a value indicating whether [dialog result].
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.ReportDialogType">
+            <summary>
+            Dialog Types
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.ReportDialogType.NewReport">
+            <summary>
+            New report dialog
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.ReportDialogType.AddReport">
+            <summary>
+            Add report dialog
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Tools.Olap.ReportDialogType.RenameReport">
+            <summary>
+            Rename report dialog
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.SplitButton.Menu_MouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the menu button press event of the context menu.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.OlapToolBar">
+            <summary>
+            ToolBar
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.OlapToolBar"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.PrepareContainerForItemOverride(System.Windows.DependencyObject,System.Object)">
+            <summary>
+            Prepares the specified element to display the specified item.
+            </summary>
+            <param name="element">The container element used to display the specified item.</param>
+            <param name="item">The content to display.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.AddItem(System.Object,System.String)">
+            <summary>
+            Adds the item.
+            </summary>
+            <param name="item">The item.</param>
+            <param name="toolTip">The tool tip.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.RemoveItemAt(System.Int32)">
+            <summary>
+            Removes the item at.
+            </summary>
+            <param name="index">The index.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.Header">
+            <summary>
+            Gets or sets the item that labels the control.
+            </summary>
+            <value></value>
+            <returns>The item that labels the control. The default value is null. </returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.HeaderTemplate">
+            <summary>
+            Gets or sets a data template that is used to display the contents of the control's <see cref="P:System.Windows.Controls.HeaderedItemsControl.Header"/>.
+            </summary>
+            <value></value>
+            <returns>Gets or sets a data template that is used to display the contents of the control's header. The default is null.</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.OlapToolBar.BorderBrush">
+            <summary>
+            Gets or sets a brush that describes the border background of a control.
+            </summary>
+            <value></value>
+            <returns>The brush that is used to fill the control's border; the default is null.</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton">
+            <summary>
+            ToolBar Button
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.OlapToolBarButton_IsEnabledChanged(System.Object,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Handles the IsEnabledChanged event of the OlapToolBarButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.OnApplyTemplate">
+            <summary>
+            Builds the visual tree for the <see cref="T:System.Windows.Controls.Button"/> when a new template is applied.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.OnMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Provides class handling for the <see cref="E:System.Windows.UIElement.MouseMove"/> event that occurs when the mouse pointer moves while over this element.
+            </summary>
+            <param name="e">The event data.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="e"/> is null.</exception>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.OnMouseLeave(System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Provides class handling for the <see cref="E:System.Windows.UIElement.MouseLeave"/> routed event that occurs when the mouse leaves an element.
+            </summary>
+            <param name="e">The event data for the <see cref="E:System.Windows.UIElement.MouseLeave"/> event.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="e"/> is null.</exception>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.OnMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Provides class handling for the <see cref="E:System.Windows.UIElement.MouseLeftButtonDown"/> event that occurs when the left mouse button is pressed while the mouse pointer is over this control.
+            </summary>
+            <param name="e">The event data.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="e"/> is null.</exception>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.SetPressBackground">
+            <summary>
+            Sets the pressed status background.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Provides class handling for the <see cref="E:System.Windows.UIElement.MouseLeftButtonUp"/> event that occurs when the left mouse button is released while the mouse pointer is over this control.
+            </summary>
+            <param name="e">The event data.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="e"/> is null.</exception>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.SetLeaveBackground">
+            <summary>
+            Sets the leave status background.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.GetHoverBackground">
+            <summary>
+            Gets the hover background.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.GetPressBackground">
+            <summary>
+            Gets the pressed status background.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.GetPressBorder">
+            <summary>
+            Gets the pressed status border.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.GetColorFromHexaDecimal(System.String)">
+            <summary>
+            Gets the color from hexa decimal.
+            </summary>
+            <param name="hexaColor">Color of the hexa.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.ToolTip">
+            <summary>
+            Gets or sets the tool tip.
+            </summary>
+            <value>The tool tip.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.IsChecked">
+            <summary>
+            Gets or sets a value indicating whether this instance is checked.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is checked; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Tools.Olap.OlapToolBarButton.IsToggle">
+            <summary>
+            Gets or sets a value indicating whether this instance is toggle.
+            </summary>
+            <value><c>true</c> if this instance is toggle; otherwise, <c>false</c>.</value>
+        </member>
+    </members>
+</doc>

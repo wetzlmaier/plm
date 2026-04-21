@@ -1,0 +1,1532 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PivotAnalysis.Windows</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.PivotAnalysisWindowsAssembly">
+            <exclude/>
+            <summary>
+            This class holds the name of the Syncfusion.Grid.Grouping.Windows assembly and provides a helper
+            routine that helps with resolving types when loading a serialization stream and when
+            the framework probes for assemblies by reflection.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysisWindowsAssembly.Name">
+            <summary>
+            The full name of this assembly without version information: "Syncfusion.Grid.Grouping.Windows"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysisWindowsAssembly.Assembly">
+            <summary>
+            A reference to the <see cref="T:System.Reflection.Assembly"/> for the Grid assembly.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PivotAnalysisWindowsAssembly.RootNamespace">
+            <summary>
+            The root namespace of this assembly. Used internally for locating resources within the assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysisWindowsAssembly.#cctor">
+            <summary>
+            Initializes the <see cref="!:GridGroupingWindowsAssembly"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PivotAnalysisWindowsAssembly.AssemblyResolver(System.Object,System.ResolveEventArgs)">
+            <summary>
+            This delegate helps with resolving types and can be used as a eventhandler
+            for a <see cref="E:System.AppDomain.AssemblyResolve"/> event.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The event data with information about the type.</param>
+            <returns>A reference to the assembly where the type is located.</returns>
+            <remarks>
+            Use this handler when reading back types from a serialization stread
+            saved with an earlier version of this assembly.
+            </remarks>
+            <example>
+            <code lang="C#">
+                    public static GridModel LoadSoap(Stream s)
+                    {
+                        try
+                        {
+                            AppDomain.CurrentDomain.AssemblyResolve += new ResolveEventHandler(GridBaseAssembly.AssemblyResolver);
+                            SoapFormatter b = new SoapFormatter();
+                            b.AssemblyFormat = FormatterAssemblyStyle.Simple;
+                            GridModel t = b.Deserialize(s) as GridModel;
+                            t.Modified = false;
+                            return t;
+                        }
+                        finally
+                        {
+                            AppDomain.CurrentDomain.AssemblyResolve -= new ResolveEventHandler(GridBaseAssembly.AssemblyResolver);
+                        }
+                    }
+            <para/>
+            </code>
+            </example>        
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.AssemblyInfo">
+            <summary>
+            AssemblyInformation for internal use.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase">
+            <summary>
+            PivotGridControl provides the functionality of a pivot table. A pivot table is a data summarization tool
+            which automatically sorts, count and total the table data and represents in cross tabular format.
+            </summary>
+            <remarks>
+            To use this control, you must set the <see cref="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ItemSource"/> to some IList object.
+            The object in the IList should have public property which you want to use it in the pivot table.
+            To represent the data in cross tabular format you should specify the pivoting info in these 
+            properties <see cref="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotRows"/>, <see cref="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotColumns"/> and <see cref="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotCalculations"/>
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.allowedFields">
+            <summary>
+            FieldInfo collection for default fields
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase._PivotRows">
+            <summary>
+            PivotItem collection for PivotRows
+            </summary>
+            
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase._PivotColumns">
+            <summary>
+            PivotItem collection for PivotColumns
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase._PivotCalculations">
+            <summary>
+            PivotCalculation collection
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase._PivotFields">
+            <summary>
+            PivotItem collection for PivotFields
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotFilters">
+            <summary>
+            Filter expression collection
+            </summary>
+            _Filters is renamed to PivotFilters, it is because an underscore - 
+            shouldn't start an identifier with a visible (public/protected) field- this violates CLS compliant 
+            Declared as Public since it is used in GroupBar.cs
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase._IsExtenalEngine">
+            <summary>
+            FilterItem collection for PivotFields
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotGridControlBase_CurrentCellStartEditing(System.Object,System.ComponentModel.CancelEventArgs)">
+            <summary>
+            Occurs before the current cell switches into edit mode.
+            </summary>
+            <param name="sender"> control </param>
+            <param name="e"> event data</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.Model_SelectionChanging(System.Object,Syncfusion.Windows.Forms.Grid.GridSelectionChangingEventArgs)">
+            <summary>
+            Occurs before selecting a range of cells.
+            </summary>
+            <param name="sender"> control </param>
+            <param name="e"> event data</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.OnCreateControl">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PopulateDefaultPropertyFields">
+            <summary>
+            Populates the default property fields.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ResetPivotData">
+            <summary>
+            Resets the pivot data (resets the pivot engine, pivot rows, pivot columns, pivot fields, pivot calculations and items source).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.InternalRefresh">
+            <summary>
+            Refresh the control without affecting persistence of expand/collapse states.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ExpandAllGroup">
+            <summary>
+            Expands all the group.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.CollapseAllGroup">
+            <summary>
+            Collapses all the group
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ExpandRow(System.String)">
+            <summary>
+            Expands the row for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ExpandRow(System.Collections.Generic.List{System.String})">
+            <summary>
+            Expand the rows for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.CollapseRow(System.String)">
+            <summary>
+            Collapses the row for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.CollapseRow(System.Collections.Generic.List{System.String})">
+            <summary>
+            Collapse the rows for the specified unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ExpandColumn(System.String)">
+            <summary>
+            Expands the column for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ExpandColumn(System.Collections.Generic.List{System.String})">
+            <summary>
+            Expand the Columns for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.CollapseColumn(System.String)">
+            <summary>
+            Collapses the column for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.CollapseColumn(System.Collections.Generic.List{System.String})">
+            <summary>
+            Collapse the Columns for the specified unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.InvalidateCells">
+            <summary>
+            Invalidates the cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.RaiseSelectionEvent(Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSelectionChangedEventArgs)">
+            <summary>
+            Raises the Grid Selection event.
+            </summary>
+            <param name="SelectionChangingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.PivotGridSelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.RaiseOnExpanding(Syncfusion.Windows.Forms.PivotAnalysis.ExpandingEventArgs,Syncfusion.PivotAnalysis.Base.PivotCellInfo)">
+            <summary>
+            Raises the OnExpanding event.
+            </summary>
+            <param name="expandingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.ExpandingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.RaiseOnExpanded(Syncfusion.Windows.Forms.PivotAnalysis.ExpandedEventArgs)">
+            <summary>
+            Raises the on OnExpanded Event.
+            </summary>
+            <param name="expandedEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.ExpandedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.RaiseOnCollapsing(Syncfusion.Windows.Forms.PivotAnalysis.CollapsingEventArgs,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            Raises the OnCollapsing Event.
+            </summary>
+            <param name="collapsingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.CollapsingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.RaiseOnCollapsed(Syncfusion.Windows.Forms.PivotAnalysis.CollapsedEventArgs)">
+            <summary>
+            Raises the OnCollapsed Event.
+            </summary>
+            <param name="collapsedEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.CollapsedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.RaiseHyperlinkCellClick(Syncfusion.Windows.Forms.PivotAnalysis.HyperlinkCellClickEventArgs)">
+            <summary>
+            Raises the hyperlink cell click.
+            </summary>
+            <param name="hyperlinkCellClickEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.HyperlinkCellClickEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.CellStyle_PropertyChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            Handles the PropertyChanged event of the CellStyle control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ItemSource">
+            <summary>
+            Gets or sets source of data for this pivot table. This object should be either 
+            an IEnumerable list, or a DataTable.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.GridVisualStylesDrawing">
+            <summary>
+            Gets or sets the VisualStylesDrawing object
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.GridVisualStyles">
+            <summary>
+            Gets or sets the VisualStyles (skins) like Office2010, Office2007, Office2003
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotRows">
+            <summary>
+            Gets the collection of PivotItems of PivotRows
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotColumns">
+            <summary>
+            Gets the collection of PivotItems of PivotColumns
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.Filters">
+            <summary>
+            Gets the collection of FilterExpressoin
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotCalculations">
+            <summary>
+            Gets the collection of PivotCalculations
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotFields">
+            <summary>
+            Gets the collection of PivotItems of Pivot FieldList
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.IsDynamicData">
+            <summary>
+            Gets or sets a value indicating whether the supplied Item Source is dynamic
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.AllowFiltering">
+            <summary>
+            Gets or sets a value indicating to enable or disable the filter
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.AllowSorting">
+            <summary>
+            Gets or sets a value indicating to enable or disable the sorting
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ShowGroupBar">
+            <summary>
+            Gets or sets a value indicating to enable or disable the group bar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ShowCalculationsAsColumns">
+            <summary>
+            Gets or sets a value indicating whether the supplied Item Source is dynamic
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.PivotEngine">
+            <summary>
+            Gets or sets the PivotEngine
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.AllowedFields">
+            <summary>
+            Gets a collection of Syncfusion.PivotAnalysis.Base.FieldInfo objects that
+            hold field names that you want to be visible in the engine. The names can
+            be either public property names of the underlying data objects, or they can
+            be expression field.
+            </summary>
+            <remarks>
+            If your data contains fields that you do not want exposed to the pivoting
+            process, then add the names of the properties you want to include to this
+            list. All other fields will be excluded. If you leave this collection empty,
+            the default behavior will be to make all public properties available for
+            use in the pivot table.  To add an expression field, set the FieldInfo.FieldType
+            to FieldsType.Expression and set FieldInfo.Expression to be a string holding
+            a well formed expression defining the value that should appear in this field.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.IsExternalEngine">
+            <summary>
+            Gets or sets whether the engine of this control is internally created or 
+            supplied from external source
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.FreezeHeaders">
+            <summary>
+            Gets or sets whether the column, row headers should freeze or not
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.DeferLayoutUpdate">
+            <summary>
+            Gets or sets whether the layout should be updated immediately after the 
+            pivoting info update or it should wait for a Refresh() call.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.ShowGrandTotals">
+            <summary>
+            Gets or sets whether grand total calculations should be computed by the engine.
+            </summary>
+            <remarks>
+            The default value is true.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControlBase.AllowSelection">
+            <summary>
+            Gets or sets a value indicating whether to Allow Selection of Cells as Like in Excel
+            </summary>
+            <value><c>true</c> if [allow selection]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.FilterDropDown.WireButton(Syncfusion.Windows.Forms.ButtonAdv)">
+            <summary>
+            Sets Metro button.
+            </summary>
+            <param name="button">button control</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.FilterDropDown.components">
+            <summary> 
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.FilterDropDown.Dispose(System.Boolean)">
+            <summary> 
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.FilterDropDown.InitializeComponent">
+            <summary> 
+            Required method for Designer support - do not modify 
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.FilterDropDown.PivotControl">
+            <summary>
+            Gets or sets the grid control.
+            </summary>
+            <value>The grid control.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.GridFilter">
+            <summary>
+            This is a collection of FilterItemElement and it generates the filter expression
+            based on the selected FilterItemElement
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.FilterItemsCollection.AllowRunTimeGroupByField">
+            <summary>
+            Gets or sets the value to enable/disable grouping for this filter item. Default value is true.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.GridAutoSizeOption.All">
+            <summary>
+            All Rows will be resized
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.GridAutoSizeOption.None">
+            <summary>
+            None of the rows will be resized
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.GridAutoSizeOption.FixedCount">
+            <summary>
+            The value specified in AutoSizeRowCount will be resized
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.GridAutoSizeOption.TotalRows">
+            <summary>
+            The Grand Total rows will be used to determine column size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.GroupBar.WndProc(System.Windows.Forms.Message@)">
+            <internalonly/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSelectionChangedEventArgs.#ctor(Syncfusion.Windows.Forms.Grid.GridRangeInfo,Syncfusion.Windows.Forms.PivotAnalysis.SelectedItems,Syncfusion.Windows.Forms.Grid.GridSelectionReason)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSelectionChangedEventArgs"/> class.
+            </summary>
+            <param name="RangeInfo">The range info.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSelectionChangedEventArgs.CellRangeInfo">
+            <summary>
+            Gets or sets the Cell Range Information.
+            </summary>
+            <value>The Cell range info.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSelectionChangedEventArgs.SelectedItems">
+            <summary>
+            Gets or sets the Selected items in the IEnumerable form of Columns, Rows and Value.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSelectionChangedEventArgs.SelectionReason">
+            <summary>
+            Gets or sets the Selection reason.
+            </summary>
+            <value>The selection reason.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.ExpandingEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.ExpandingEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.ExpandingEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.ExpandedEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.ExpandedEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.ExpandedEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.CollapsingEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.CollapsingEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.CollapsingEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.CollapsedEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.CollapsedEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.CollapsedEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.HyperlinkCellClickEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.HyperlinkCellClickEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.HyperlinkCellClickEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.ExtensionClass.Has(System.Collections.Generic.List{Syncfusion.Windows.Forms.PivotAnalysis.HiddenGroup},Syncfusion.Windows.Forms.PivotAnalysis.HiddenGroup)">
+            <summary>
+            Determines whether the specified item is in the collection
+            </summary>
+            <param name="t">The Collection.</param>
+            <param name="hiddenGroup">The hidden group.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.TableModel">
+            <summary>
+            Holds all data information about the grid.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.TableControl">
+            <summary>
+            Implements a grid control that displays a grid model.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.AllowFiltering">
+            <summary>
+            Gets or sets a value indicating to enable or disable the filter
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.AllowSorting">
+            <summary>
+            Gets or sets a value indicating to enable or disable the sorting
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.ShowGroupBar">
+            <summary>
+            Gets or sets a value indicating to enable or disable the GroupBar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.ShowGrandTotals">
+            <summary>
+            Gets or sets whether grand total calculations should be computed by the engine.
+            </summary>
+            <remarks>
+            The default value is true.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.GridVisualStylesDrawing">
+            <summary>
+            Gets or sets the VisualStylesDrawing object
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridControl.GridVisualStyles">
+            <summary>
+            Gets or sets the VisualStyles (skins) like Office2010, Office2007, Office2003
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.DesignerActionSupportList.GetSortedActionItems">
+            <summary>
+            Returns the collection of <see cref="T:System.ComponentModel.Design.DesignerActionItem"/> objects contained in the list.
+            </summary>
+            <returns>
+            A <see cref="T:System.ComponentModel.Design.DesignerActionItem"/> array that contains the items in this list.
+            </returns>
+            override
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.SearchOptions.Syncfusion">
+            <summary>
+            Represents Syncfusion
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.SearchOptions.Forums">
+            <summary>
+            Represents Forums
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.SearchOptions.KnowledgeBase">
+            <summary>
+            Represents Knowledge Base
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellModel" -->
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellModel.#ctor(Syncfusion.Windows.Forms.Grid.GridModel)">
+            <overload>
+            Initializes a new <see cref="!:GridTableColumnHeaderCellModel"/> object.
+            </overload>
+            <summary>
+            Initializes a new <see cref="!:GridTableColumnHeaderCellModel"/> object
+            and stores a reference to the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> this cell belongs to.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> for this cell model.</param>
+            <remarks>
+            You typically access cell models through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModel.CellModels"/>
+            property of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> class.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellModel.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new <see cref="!:GridTableColumnHeaderCellModel"/> from a serialization stream.
+            </summary>
+            <param name="info">An object that holds all the data needed to serialize or deserialize this instance.</param>
+            <param name="context">Describes the source and destination of the serialized stream specified by info. </param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellModel.GetFormattedText(Syncfusion.Windows.Forms.Grid.GridStyleInfo,System.Object,System.Int32)">
+            <summary>
+            This is called from GridStyleInfo.GetFormattedText.
+            </summary>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="value">The value to format.</param>
+            <param name="textInfo">textInfo is a hint who is calling, default is GridCellBaseTextInfo.DisplayText</param>
+            <returns>The formatted text for the given value.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellModel.CreateRenderer(Syncfusion.Windows.Forms.Grid.GridControlBase)">
+            <override/>
+            <summary>
+            Creates a cell renderer for this cell model.
+            </summary>
+            <param name="control">The grid control.</param>
+            <returns>Cell renderer.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellModel.OnQueryPrefferedClientSize(System.Drawing.Graphics,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents without margins
+            and any buttons.
+            </summary>
+            <param name="g">The System.Drawing.Graphics context of the canvas</param>
+            <param name="rowIndex">The row index</param>
+            <param name="colIndex">The column index</param>
+            <param name="style">The Syncfusion.Windows.Forms.Grid.GridStyleInfo object that holds cell information.</param>
+            <param name="queryBounds">The grid query bounds</param>
+            <returns>The optimal size of the cell.</returns>
+            <override/>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellRenderer">
+            <summary>
+            Implements the renderer part of a column header with sort indicator.
+            </summary>
+            <remarks>
+            The header cell is XP Themes enabled. It will be drawn themed if <see cref="P:Syncfusion.Windows.Forms.Grid.GridControlBase.ThemesEnabled"/> is True.
+            <para/>
+            The <see cref="!:GridTableControl"/> registers "ColumnHeaderCell" as identifier in <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellType"/>
+            of a cell's <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/>
+            to associate this cell type with a cell.
+            <para/>
+            The sort indicator is defined through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Tag"/> of a cell's <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/>. The
+            <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Tag"/> will be cast to <see cref="T:System.ComponentModel.ListSortDirection"/>.
+            <para/>
+            A renderer is created for each <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellModelBase"/>
+            and <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/>. There can be several renderers
+            associated with one <see cref="!:GridTableColumnHeaderCellModel"/> if several views display the same
+            <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>.
+            <para/>
+            <para/>
+            The following table lists some characteristics about the TableColumnHeader cell type:
+            <para/>
+            <list type="table">
+                <listheader>
+                    <term>Item</term>
+                    <description>Description</description>
+                </listheader>
+                <item>
+                    <term>CellType</term>
+                    <description>ColumnHeaderCell</description>
+                </item>
+                <item>
+                    <term>Renderer</term>
+                    <description><see cref="!:GridTableColumnHeaderCellRenderer"/></description>
+                </item>
+                <item>
+                    <term>Model</term>
+                    <description><see cref="!:GridTableColumnHeaderCellModel"/></description>
+                </item>
+                <item>
+                    <term>XP Themes Support</term>
+                    <description>Yes</description>
+                </item>
+                <item>
+                    <term>Interactive</term>
+                    <description>Click Only</description>
+                </item>
+                <item>
+                    <term>Floating Support</term>
+                    <description>No</description>
+                </item>
+                <item>
+                    <term>Base Type</term>
+                    <description><see cref="T:Syncfusion.Windows.Forms.Grid.GridHeaderCellRenderer"/></description>
+                </item>
+            </list>
+            <para/>
+            <para/>
+            The cell's behavior and appearance can be customized with the following properties of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> class:
+            <para/>
+            <list type="table">
+                <listheader>
+                    <term>PropertyName</term>
+                    <description>Description</description>
+                </listheader>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.BaseStyle"/> (<see cref="T:System.String"/>)</term>
+                    <description>The base style for this style instance with default values for properties that are not initialized for this style object. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Borders"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridBordersInfo"/>)</term>
+                    <description>Top, left, bottom, and right border settings. (Default: GridBordersInfo.Default)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellAppearance"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridCellAppearance"/>)</term>
+                    <description>When set to <see cref="F:Syncfusion.Windows.Forms.Grid.GridCellAppearance.Flat"/>, the header will be drawn with slightly raised edges typical for cell headers. If the grid is XP Themes enabled, the headers will be drawn with XP Themes look. If you specify Sunken or Raised, the header will be drawn with sunken or raised edges and not XP Themed. (Default: GridCellAppearance.Flat)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellTipText"/> (<see cref="T:System.String"/>)</term>
+                    <description>ToolTip text to be displayed when user hovers mouse over cell. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellType"/> (<see cref="T:System.String"/>)</term>
+                    <description>ColumnHeaderCell (Default: TextBox)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellValue"/> (<see cref="T:System.Object"/>)</term>
+                    <description>If empty, the standard header text will be drawn as specified with the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModelOptions.NumberedRowHeaders"/> and <see cref="P:Syncfusion.Windows.Forms.Grid.GridModelOptions.NumberedColHeaders"/> properties in <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>. If <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellValue"/> is not NULL the cell value will be displayed as header text. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellValueType"/> (<see cref="T:System.Type"/>)</term>
+                    <description>Specifies the preferred <see cref="T:System.Type"/> for cell values. When you assign a value to the <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object, the value will be converted to this type. If the value cannot be converted, <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Error"/> will contain error information. (Default: NULL)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CultureInfo"/> (<see cref="T:System.Globalization.CultureInfo"/>)</term>
+                    <description>The culture information holds rules for parsing and formatting the cell's value. (Default: NNULL)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Enabled"/> (<see cref="T:System.Boolean"/>)</term>
+                    <description>Specifies if the header cell can be activated as current cell when the user clicks onto the header. Usually you do not want a header to be activated as current cell unless you want to have editing capabilities like allowing user to rename header text in place. (You would have to implement a custom header cell for this.) (Default: True)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Error"/> (<see cref="T:System.String"/>)</term>
+                    <description>Holds error information if a value could not be converted to the <see cref="T:System.Type"/> specified with <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellValueType"/>. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Font"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridFontInfo"/>)</term>
+                    <description>The font for drawing text. (Default: GridFontInfo.Default)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Format"/> (<see cref="T:System.String"/>)</term>
+                    <description>Gets / sets the format mask for formatting the cell value. You can specify numeric format strings,
+            date format strings, or enumeration format strings as discussed in the section "Format Specifiers and Format Providers" of the .NET Framework Developers Guide (see ms-help://MS.VSCC/MS.MSDNVS/cpguide/html/cpconformatspecifiersformatproviders.htm) (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.HorizontalAlignment"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridHorizontalAlignment"/>)</term>
+                    <description>Specifies horizontal alignment of text in the cell. (Default: GridHorizontalAlignment.Left)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.HotkeyPrefix"/> (<see cref="T:System.Drawing.Text.HotkeyPrefix"/>)</term>
+                    <description>Specifies how hot-key prefixes should be displayed. Hot-keys are indicated in text with an '&amp;' (ampersand). When you enable a hot-key prefix, the specific characters can be displayed underlined or regular. The '&amp;' will not be displayed. (Default: HotkeyPrefix.Show)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.ImageIndex"/> (<see cref="T:System.Int32"/>)</term>
+                    <description>Specifies an index for an image in the <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.ImageList"/> of a <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/>
+            instance. (Default: -1)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.ImageList"/> (<see cref="T:System.Windows.Forms.ImageList"/>)</term>
+                    <description>The <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.ImageList"/> that holds a collection of images. Cells can choose images with the <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.ImageIndex"/> property in a <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/>
+            instance. (Default: NULL)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Interior"/> (<see cref="T:Syncfusion.Drawing.BrushInfo"/>)</term>
+                    <description>Lets you specify a solid backcolor, gradient, or pattern style with both back and forecolor for a cell's
+             background. If grid is XP Themes enabled, this color will be ignored and the header will be drawn with default XP Themes header background. (Default: SystemColors.Window)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.MergeCell"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridMergeCellDirection"/>)</term>
+                    <description>Specifies merge behavior for an individual cell when the merging cell's feature has been enabled in a <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> with <see cref="P:Syncfusion.Windows.Forms.Grid.GridModelOptions.MergeCellsMode"/>. (Default: GridMergeCellDirection.None)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Tag"/> (<see cref="T:System.Object"/>)</term>
+                    <description>The sort indicator is defined through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Tag"/> of a cell's <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/>. The
+             <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Tag"/> will be cast to <see cref="T:System.ComponentModel.ListSortDirection"/>. (Default: NULL)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Text"/> (<see cref="T:System.String"/>)</term>
+                    <description>If empty, the standard header text will be drawn as specified with the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModelOptions.NumberedRowHeaders"/> and <see cref="P:Syncfusion.Windows.Forms.Grid.GridModelOptions.NumberedColHeaders"/> properties in <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>. If <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellValue"/> is not NULL, the cell value will be displayed as header text. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.TextColor"/> (<see cref="T:System.Drawing.Color"/>)</term>
+                    <description>Lets you specify the color for drawing the cell text. (Default: SystemColors.WindowText)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.TextMargins"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridMarginsInfo"/>)</term>
+                    <description>Holds text margins in pixels. When drawing a cell, this specifies the empty area between the
+            text rectangle and the client rectangle of the cell without borders and cell buttons. (Default: GridMarginsInfo.Default)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Themed"/> (<see cref="T:System.Boolean"/>)</term>
+                    <description>Specifies if cell should be drawn using Windows XP themes when <see cref="P:Syncfusion.Windows.Forms.Grid.GridControlBase.ThemesEnabled"/> has been set. (Default: True)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Trimming"/> (<see cref="T:System.Drawing.StringTrimming"/>)</term>
+                    <description>Indicates how text is trimmed when it exceeds the edges of the cell text rectangle. (Default: StringTrimming.Character)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.VerticalAlignment"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridVerticalAlignment"/>)</term>
+                    <description>Specifies vertical alignment of text in the cell. (Default: GridVerticalAlignment.Top)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.WrapText"/> (<see cref="T:System.Boolean"/>)</term>
+                    <description>Specifies if text should be wrapped when it does not fit into a single line. (Default: True)</description>
+                </item>
+            </list>
+            <para/>
+            <para/>
+            <para/>
+            <para/>
+            </remarks>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer">
+            <summary>
+            Implements the renderer as part of a column or row header.
+            </summary>
+            <remarks>
+            <para/>
+            There can be several renderers
+            associated with one <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel"/> if several views display the same.
+            <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>.
+            <para/>
+            The header cell is XP Themes enabled. It will be drawn themed if <see cref="P:Syncfusion.Windows.Forms.Grid.GridControlBase.ThemesEnabled"/> is true.
+            <para/>
+            <para/>
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.#ctor(Syncfusion.Windows.Forms.Grid.GridControlBase,Syncfusion.Windows.Forms.Grid.GridCellModelBase)">
+            <summary>
+            Initializes a new GridHeaderCellRenderer object for the given GridControlBase
+            and GridCellModelBase.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/> that display this cell renderer.</param>
+            <param name="cellModel">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellModelBase"/> that holds data for this cell renderer that should
+            be shared among views.</param>
+            <remarks>References to GridControlBase,
+            and GridCellModelBase will be saved.</remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.WireGrid">
+            <summary>
+            Sets up mouse event hooks with the grid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.UnwireGrid">
+            <summary>
+            Resets up mouse event hooks with the grid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.Dispose(System.Boolean)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.OnDraw(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.OnPrepareViewStyleInfo(Syncfusion.Windows.Forms.Grid.GridPrepareViewStyleInfoEventArgs)">
+            <override/>
+            <summary>Allows custom formatting of a cell by changing its style object.</summary>
+            <param name="e">Event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.OnDrawCellBackground(Syncfusion.Windows.Forms.Grid.GridDrawCellBackgroundEventArgs)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.OnDrawDisplayText(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            This method is called from <see cref="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.OnDraw(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)"/> to draw the face text of the header cell after
+            its background has been drawn.
+            </summary>
+            <param name="g">Points to the device context.</param>
+            <param name="textRectangle">Specifies the text rectangle. It is the cell rectangle without buttons, borders, or text margins.</param>
+            <param name="rowIndex">Specifies the row id.</param>
+            <param name="colIndex">Specifies the column id.</param>
+            <param name="style">A reference to the style object of the cell.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellRenderer.OnOutlineCurrentCell(System.Drawing.Graphics,System.Drawing.Rectangle)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellRenderer.#ctor(Syncfusion.Windows.Forms.Grid.GridControlBase,Syncfusion.Windows.Forms.Grid.GridCellModelBase)">
+            <summary>
+            Initializes a new GridTableColumnHeaderCellRenderer object for the given GridControlBase
+            and GridCellModelBase.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/> that display this cell renderer.</param>
+            <param name="cellModel">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellModelBase"/> that holds data for this cell renderer that should
+            be shared among views.</param>
+            <remarks>References to GridControlBase
+            and GridCellModelBase will be saved.</remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellRenderer.OnDrawDisplayText(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridColumnHeaderCellRenderer.OnClick(System.Int32,System.Int32,System.Windows.Forms.MouseEventArgs)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridExpandCellCellRenderer.OnOutlineCurrentCell(System.Drawing.Graphics,System.Drawing.Rectangle)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridExpandCellCellRenderer.OnQueryShowButtons(System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridExpandCellCellRenderer.OnDrawDisplayText(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            This method is called from <see cref="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridExpandCellCellRenderer.OnDraw(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)"/> to draw the face text of the header cell after
+            its background has been drawn.
+            </summary>
+            <param name="g">Points to the device context.</param>
+            <param name="textRectangle">Specifies the text rectangle. It is the cell rectangle without buttons, borders, or text margins.</param>
+            <param name="rowIndex">Specifies the row id.</param>
+            <param name="colIndex">Specifies the column id.</param>
+            <param name="style">A reference to the style object of the cell.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridExpandCellCellRenderer.OnButtonClicked(System.Int32,System.Int32,System.Int32)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridExpandCellCellRenderer.OnPushButtonClick(System.Int32,System.Int32)">
+            <summary>
+            Raises <see cref="E:Syncfusion.Windows.Forms.Grid.GridControlBase.PushButtonClick"/> event when the user presses the PushButton.
+            </summary>
+            <param name="rowIndex">Specifies the row id.</param>
+            <param name="colIndex">Specifies the column id.</param>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel">
+            <summary>
+            Implements the data / model part of a column or row header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel.#ctor(Syncfusion.Windows.Forms.Grid.GridModel)">
+            <overload>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel"/> object.
+            </overload>
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel"/> object
+            and stores a reference to the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> this cell belongs to.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> for this cell model.</param>
+            <remarks>
+            You typically access cell models through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModel.CellModels"/>
+            property of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> class.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel"/> from a serialization stream.
+            </summary>
+            <param name="info">An object that holds all the data needed to serialize or deserialize this instance.</param>
+            <param name="context">Describes the source and destination of the serialized stream specified by info. </param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel.CreateRenderer(Syncfusion.Windows.Forms.Grid.GridControlBase)">
+            <override/>
+            <summary>Creates a renderer for this cell model.</summary>
+            <param name="control">The grid control.</param>
+            <returns>Cell renderer.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHeaderCellModel.OnQueryPrefferedClientSize(System.Drawing.Graphics,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents without margins and any buttons.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">grsphical bounds</param>
+            <returns>The optimal size of the cell.</returns>
+            <override/>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellModel">
+            <summary>
+            Implements a data model for HyperLinkLabel cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellModel.#ctor(Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            Constructor for HyperLinkLabelCellModel.
+            </summary>
+            <param name="grid">The grid model.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellModel.CreateRenderer(Syncfusion.Windows.Forms.Grid.GridControlBase)">
+            <summary>
+            Creates cell renderer.
+            </summary>
+            <returns>Cell renderer.</returns>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellRenderer">
+            <summary>
+            Implements the cell renderer for LinkLabel cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellRenderer.#ctor(Syncfusion.Windows.Forms.Grid.GridControlBase,Syncfusion.Windows.Forms.Grid.GridCellModelBase)">
+            <summary>
+            Constructor for LinkLabelCellRenderer.
+            </summary>
+            <param name="grid">The grid control.</param>
+            <param name="cellModel">The cell model.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellRenderer.LaunchBrowser(Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <summary>
+            A method to launch the web browser.
+            </summary>
+            <param name="style">cell style</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellRenderer.VisitedLinkColor">
+            <summary>
+            Gets or sets the color for visited link.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellRenderer.ActiveLinkColor">
+            <summary>
+            Gets or sets the color for active link.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridHyperlinkCellRenderer.EXEname">
+            <summary>
+            Gets or sets the browser.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.TopLeftCellModel">
+            <summary>
+            Summary description for TopLeftCell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.RowGroupBar.WndProc(System.Windows.Forms.Message@)">
+            <internalonly/>
+        </member>
+        <member name="T:PivotGrid.PivotRowExpandCellButton">
+            <summary>
+            Defines a cell button element that looks like a + and - button for expanding and collapsing nodes in a tree. 
+            Typically used with <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellRenderer"/>.
+            </summary>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellButton.#ctor(Syncfusion.Windows.Forms.Grid.GridCellRendererBase)">
+            <summary>
+            Initializes a <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellButton"/> and associates it with a <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellRendererBase"/>.
+            </summary>
+            <param name="control">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellRendererBase"/> that draws this cell button element.</param>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellButton.Draw(System.Drawing.Graphics,System.Int32,System.Int32,System.Boolean,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <override/>
+            <summary>
+            Draws the cell button element at the specified row and column index.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="bActive">True if this is the active current cell; False otherwise.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+        </member>
+        <member name="T:PivotGrid.PivotRowExpandCellModel">
+            <summary>
+            Implements the data / model part for an expandable row header cell in a <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundGrid"/>. The
+            The expandable row header cell will display a '+' for expanded rows and a '-' for collapsed rows similar to a TreeControl.
+            </summary>
+            <remarks>
+            You typically access cell models through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModel.CellModels"/>
+            property of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> class.<para/>
+            A <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellModel"/> can serve as model for several <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellRenderer"/>
+            instances if there are several <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/> views for a <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>.
+            <para/>
+            See <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellModel"/> for more detailed information about this cell type.
+            </remarks>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellModel.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <overload>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellModel"/> object.
+            </overload>
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellModel"/> from a serialization stream.
+            </summary>
+            <param name="info">An object that holds all the data needed to serialize or deserialize this instance.</param>
+            <param name="context">Describes the source and destination of the serialized stream specified by info. </param>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellModel.#ctor(Syncfusion.Windows.Forms.Grid.GridModel)">
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellModel"/> object 
+            and stores a reference to the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> this cell belongs to.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> for this cell model.</param>    
+            <remarks>
+            You typically access cell models through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModel.CellModels"/>
+            property of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> class.
+            </remarks>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellModel.CreateRenderer(Syncfusion.Windows.Forms.Grid.GridControlBase)">
+            <override/>
+            <summary>
+            Creates a renderer for this cell model that is specific to the GridControlBase.
+            </summary>
+            <param name="control">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/> the cell renderer is created for.</param>
+            <returns>A new <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellRenderer"/> specific for a <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/>.</returns>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellModel.OnQueryPrefferedClientSize(System.Drawing.Graphics,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents without margins and any buttons.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">grsphical bounds</param>
+            <returns>The optimal size of the cell.</returns>
+            <override/>
+        </member>
+        <member name="T:PivotGrid.PivotRowExpandCellRenderer">
+            <summary>
+            Implements the renderer part for an expandable row header cell in a <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundGrid"/>. The
+            The expandable row header cell will display a '+' for expanded rows and a '-' for collapsed rows similar to a TreeControl.
+            </summary>
+            <remarks>
+            Defines the renderer part of an expandable row header cell. A renderer is created for each <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellModelBase"/>
+            and <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/>. There can be several renderers
+            associated with one <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellRenderer"/> if several views display the same
+            <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>.
+            <para/>
+            The <see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundGrid"/> registers "DataBoundRowExpandCell" as identifier in <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellType"/>
+            of a cells <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/>
+            to associate this cell type with a cell.
+            <para/>
+            The following table lists some characteristics about the DataBoundRowExpandCell cell type:
+            <para/>
+            <list type="table">
+                <listheader>
+                    <term>Item</term>
+                    <description>Description</description>
+                </listheader>
+                <item>
+                    <term>CellType</term>
+                    <description>DataBoundRowExpandCell</description>
+                </item>
+                <item>
+                    <term>Renderer</term>
+                    <description><see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellRenderer"/></description>
+                </item>
+                <item>
+                    <term>Model</term>
+                    <description><see cref="T:Syncfusion.Windows.Forms.Grid.GridDataBoundRowExpandCellModel"/></description>
+                </item>
+                <item>
+                    <term>XP Themes Support</term>
+                    <description>No</description>
+                </item>
+                <item>
+                    <term>Interactive</term>
+                    <description>Click Only</description>
+                </item>
+                <item>
+                    <term>Floating Support</term>
+                    <description>No</description>
+                </item>
+                <item>
+                    <term>Base Type</term>
+                    <description><see cref="T:Syncfusion.Windows.Forms.Grid.GridCellRendererBase"/></description>
+                </item>
+            </list>
+            <para/>
+            <para/>
+            The cell's behavior and appearance can be customized with the following properties of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> class:
+            <para/>
+            <list type="table">
+                <listheader>
+                    <term>PropertyName</term>
+                    <description>Description</description>
+                </listheader>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.BaseStyle"/> (<see cref="T:System.String"/>)</term>
+                    <description>The base style for this style instance with default values for properties that are not initialized
+            for this style object. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Borders"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridBordersInfo"/>)</term>
+                    <description>Top, left, bottom, and right border settings. To hide grid lines for a certain cell, you can
+            set the <see cref="P:Syncfusion.Windows.Forms.Grid.GridBorder.Style"/> of the specific edge to to be
+            <see cref="F:Syncfusion.Windows.Forms.Grid.GridBorderStyle.None"/>. By default, the right and bottom borders are initialized to
+            <see cref="F:Syncfusion.Windows.Forms.Grid.GridBorderStyle.Standard"/> and borders are drawn as specified in the
+            <see cref="P:Syncfusion.Windows.Forms.Grid.GridModelOptions.DefaultGridBorderStyle"/> property of a <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> instance. (Default: GridBordersInfo.Default)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellAppearance"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridCellAppearance"/>)</term>
+                    <description>When set to <see cref="F:Syncfusion.Windows.Forms.Grid.GridCellAppearance.Flat"/>, the header will be drawn with slightly raised edges typical for cell headers. If the grid is XP Themes enabled, the headers will be drawn with XP Themes look. If you specify Sunken or Raised, the header will be drawn with sunken or raised edges and not XP Themed. (Default: GridCellAppearance.Flat)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellType"/> (<see cref="T:System.String"/>)</term>
+                    <description>DataBoundRowExpandCell (Default: Text Box)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Enabled"/> (<see cref="T:System.Boolean"/>)</term>
+                    <description>Specifies if the cell can be activated as a current cell when the user click onto the header. Usually you do not want a header to be activated as a current cell unless you want to have editing capabilities such as allowing user to rename header text in place. Such renaming functionality needs to be implemented in a derived class. (Default: true)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Error"/> (<see cref="T:System.String"/>)</term>
+                    <description>Holds error information if a value could not be converted to the <see cref="T:System.Type"/> specified with <see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.CellValueType"/>. (Default: String.Empty)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.Interior"/> (<see cref="T:Syncfusion.Drawing.BrushInfo"/>)</term>
+                    <description>Lets you specify a solid backcolor, gradient, or pattern style with both back and forecolor for a cell's
+             background. If the grid is XP Themes enabled, this color will be ignored and the header will be drawn with default XP Themes header background. (Default: SystemColors.Window)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.TextColor"/> (<see cref="T:System.Drawing.Color"/>)</term>
+                    <description>Lets you specify the color of the icon. (Default: SystemColors.WindowText)</description>
+                </item>
+                <item>
+                    <term><see cref="P:Syncfusion.Windows.Forms.Grid.GridStyleInfo.TextMargins"/> (<see cref="T:Syncfusion.Windows.Forms.Grid.GridMarginsInfo"/>)</term>
+                    <description>When drawing this header cell this specifies the minimum empty area between the text rectangle without borders and the icon. The icon will be centered inside the remaining rectangle. (Default: GridMarginsInfo.Default)</description>
+                </item>
+            </list>
+            <para/>
+            </remarks>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellRenderer.#ctor(Syncfusion.Windows.Forms.Grid.GridControlBase,Syncfusion.Windows.Forms.Grid.GridCellModelBase)">
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellRendererBase"/> object for the given GridControlBase
+            and <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellModelBase"/>.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/> that displays this cell renderer.</param>
+            <param name="cellModel">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridCellModelBase"/> that holds data for this cell renderer that should
+            be shared among views.</param>
+            <remarks>References to GridControlBase 
+            and GridCellModelBase will be saved.</remarks>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellRenderer.OnPrepareViewStyleInfo(Syncfusion.Windows.Forms.Grid.GridPrepareViewStyleInfoEventArgs)">
+            <override/>
+            <summary>
+            Allows custom formatting of a cell by changing its style object.
+            </summary>
+            <param name="e">A reference to <see cref="T:Syncfusion.Windows.Forms.Grid.GridPrepareViewStyleInfoEventArgs"/> that holds the event data.</param>
+            <remarks>
+            <see cref="M:PivotGrid.PivotRowExpandCellRenderer.OnPrepareViewStyleInfo(Syncfusion.Windows.Forms.Grid.GridPrepareViewStyleInfoEventArgs)"/> is called from <see cref="E:Syncfusion.Windows.Forms.Grid.GridControlBase.PrepareViewStyleInfo"/>
+            in order to allow custom formatting of
+            a cell by changing its style object.
+            <para/>
+            Set the cancel property true if you want to avoid
+            the associated cell renderers object <see cref="M:Syncfusion.Windows.Forms.Grid.GridCellRendererBase.OnPrepareViewStyleInfo(Syncfusion.Windows.Forms.Grid.GridPrepareViewStyleInfoEventArgs)"/>
+            method to be called.<para/>
+            Changes made to the style object will not be saved in the grid nor cached. This event
+            is called every time a portion of the grid is repainted and the specified cell belongs
+            to the invalidated region of the window that needs to be redrawn.<para/>
+            Changes to the style object done at this time will also not be reflected when accessing
+            cells though the models indexer. See <see cref="E:Syncfusion.Windows.Forms.Grid.GridModel.QueryCellInfo"/>.<para/>
+            <note type="note">Do not change base style or cell type at this time.</note>
+            </remarks>
+            <seealso cref="T:Syncfusion.Windows.Forms.Grid.GridPrepareViewStyleInfoEventHandler"/>
+            <seealso cref="M:Syncfusion.Windows.Forms.Grid.GridControlBase.GetViewStyleInfo(System.Int32,System.Int32)"/>
+        </member>
+        <member name="M:PivotGrid.PivotRowExpandCellRenderer.OnLayout(System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo,System.Drawing.Rectangle,System.Drawing.Rectangle[])">
+            <summary>
+            This method is called from PerformLayout to calculate the client rectangle given
+            the inner rectangle of a cell and any boundaries of cell buttons.
+            </summary>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="innerBounds">The <see cref="T:System.Drawing.Rectangle"/> with the inner bounds of a cell.</param>
+            <param name="buttonsBounds">An array of <see cref="T:System.Drawing.Rectangle"/> with bounds for each cell button element.</param>
+            <returns>
+            A <see cref="T:System.Drawing.Rectangle"/> with the bounds.
+            </returns>
+            <override/>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItems">
+            <summary>
+            This class defines the IEnumerable collection of SelectedItem in Grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItems.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItems"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem">
+            <summary>
+            This class represents the Column, Row and Value of SelectedItem
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.Column">
+            <summary>
+            Gets the column.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.Row">
+            <summary>
+            Gets or sets the row.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.ColumnList">
+            <summary>
+            Gets or sets the list of column of Selected Item.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.RowList">
+            <summary>
+            Gets or sets the list of row of Selected Item.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.Value">
+            <summary>
+            Gets or sets the value of Selected Item.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Forms.PivotAnalysis.SelectedItem.FormattedValue">
+            <summary>
+            Gets or sets the formatted value.
+            </summary>
+            <value>The formatted value.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridPaintTriangle">
+            <summary>
+            This class encapsulates the painting logic for a triangle. 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridPaintTriangle.#ctor">
+            <summary>
+            Default Constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridPaintTriangle.Paint(System.Drawing.Graphics,System.Drawing.Rectangle,Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection,System.Drawing.Brush,System.Drawing.Pen,System.Drawing.Pen,System.Drawing.Pen,System.Boolean)">
+            <summary>
+            Paints a triangle to a given graphics canvas.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="bounds">The <see cref="T:System.Drawing.Rectangle"/> with the bounds.</param>
+            <param name="dir">The <see cref="!:GridTriangleDirection"/> which indicates the sort order.</param>
+            <param name="backBrush">Brush to paint the inner region of the triangle.</param>
+            <param name="backPen1">Pen 1 to draw a traingle boundary.</param>
+            <param name="backPen2">Pen 2 to draw a traingle boundary.</param>
+            <param name="backPen3">Pen 3 to draw a traingle boundary.</param>
+            <param name="opaque">Specifies if the triangle should be drawn transparent.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridPaintTriangle.Paint(System.Drawing.Graphics,System.Drawing.Rectangle,Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection,System.Drawing.Brush,System.Drawing.Pen,System.Boolean)">
+            <summary>
+            Paints a triangle to a given graphics canvas.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="bounds">The <see cref="T:System.Drawing.Rectangle"/> with the bounds.</param>
+            <param name="dir">The <see cref="!:GridTriangleDirection"/> which indicates the sort order.</param>
+            <param name="backBrush">Brush to paint the inner region of the triangle.</param>
+            <param name="backPen">Pen to draw a traingle boundary.</param>
+            <param name="opaque">Specifies if the triangle should be drawn transparent.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridPaintTriangle.Paint(System.Drawing.Graphics,System.Drawing.Rectangle,Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection,System.Drawing.Brush,System.Drawing.Pen)">
+            <summary>
+            Paints a triangle to a given graphics canvas.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="bounds">The <see cref="T:System.Drawing.Rectangle"/> with the bounds.</param>
+            <param name="dir">The <see cref="!:GridTriangleDirection"/> which indicates the sort order.</param>
+            <param name="backBrush">Brush to paint the inner region of the triangle.</param>
+            <param name="backPen">Pen to draw a traingle boundary.</param>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellModel">
+            <summary>
+            Implements the data / model part of a column header with sort indicator.
+            </summary>
+            <remarks>
+            You typically access cell models through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModel.CellModels"/>
+            property of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> class.<para/>
+            A <see cref="T:Syncfusion.Windows.Forms.Grid.GridSortColumnHeaderCellModel"/> can serve as model for several <see cref="T:Syncfusion.Windows.Forms.Grid.GridSortColumnHeaderCellRenderer"/>
+            instances if there are several <see cref="T:Syncfusion.Windows.Forms.Grid.GridControlBase"/> views for a <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/>.
+            <para/>
+            See <see cref="T:Syncfusion.Windows.Forms.Grid.GridSortColumnHeaderCellRenderer"/> for more detailed information about this cell type.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellModel.#ctor(Syncfusion.Windows.Forms.Grid.GridModel)">
+            <overload>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridSortColumnHeaderCellModel"/> object.
+            </overload>
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridSortColumnHeaderCellModel"/> object 
+            and stores a reference to the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> this cell belongs to.
+            </summary>
+            <param name="grid">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> for this cell model.</param>    
+            <remarks>
+            You typically access cell models through the <see cref="P:Syncfusion.Windows.Forms.Grid.GridModel.CellModels"/>
+            property of the <see cref="T:Syncfusion.Windows.Forms.Grid.GridModel"/> class.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellModel.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new <see cref="T:Syncfusion.Windows.Forms.Grid.GridSortColumnHeaderCellModel"/> from a serialization stream.
+            </summary>
+            <param name="info">An object that holds all the data needed to serialize or deserialize this instance.</param>
+            <param name="context">Describes the source and destination of the serialized stream specified by info. </param>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellModel.GetFormattedText(Syncfusion.Windows.Forms.Grid.GridStyleInfo,System.Object,System.Int32)">
+            <summary>
+            This is called from GridStyleInfo.GetFormattedText. 
+            </summary>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="value">The value to format.</param>
+            <param name="textInfo">textInfo is a hint who is calling, default is GridCellBaseTextInfo.DisplayText.</param>
+            <returns>The formatted test for the gives value.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellModel.CreateRenderer(Syncfusion.Windows.Forms.Grid.GridControlBase)">
+            <override/>
+            <summary>Creates a renderer for this cell model.</summary>
+            <param name="control">The grid control.</param>
+            <returns>Cell renderer.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellModel.OnQueryPrefferedClientSize(System.Drawing.Graphics,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo,Syncfusion.Windows.Forms.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents without margins and any buttons.
+            </summary>
+            <param name="g">The <see cref="T:System.Drawing.Graphics"/> context of the canvas.</param>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Forms.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">grsphical bounds</param>
+            <returns>The optimal size of the cell.</returns>
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellRenderer.OnDrawDisplayText(System.Drawing.Graphics,System.Drawing.Rectangle,System.Int32,System.Int32,Syncfusion.Windows.Forms.Grid.GridStyleInfo)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellRenderer.OnClick(System.Int32,System.Int32,System.Windows.Forms.MouseEventArgs)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellRenderer.OnButtonClicked(System.Int32,System.Int32,System.Int32)">
+            <override/>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortColumnHeaderCellRenderer.OnPushButtonClick(System.Int32,System.Int32)">
+            <summary>
+            Raises <see cref="E:Syncfusion.Windows.Forms.Grid.GridControlBase.PushButtonClick"/> event when the user presses the PushButton.
+            </summary>
+            <param name="rowIndex">Specifies the row id.</param>
+            <param name="colIndex">Specifies the column id.</param>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortInfo">
+            <internalonly/>
+            <summary>Internal only.</summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridSortInfo.#ctor">
+            <internalonly/>
+            <summary>Internal only.</summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection">
+            <summary>
+            Specifies the direction of a triangle when drawing triangle with <see cref="!:GridPaintTriangle.Paint"/>.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection.Up">
+            <summary>
+            A triangle pointing up.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection.Down">
+            <summary>
+            A triangle pointing down.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection.Left">
+            <summary>
+            A triangle pointing to the left.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Forms.PivotAnalysis.PivotGridTriangleDirection.Right">
+            <summary>
+            A triangle pointing to the right.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PivotAnalysis.Windows.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Windows.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PivotAnalysis.Windows.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Forms.PivotAnalysis.FilterBitmaps">
+            <summary>
+            A helper class for drawing and caching bitmaps from the DataBound.Resources folder of the Grid assembly
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Forms.PivotAnalysis.FilterBitmaps.#ctor">
+            <summary>
+            Initializes bitmaps for dynamic filter.
+            </summary>
+        </member>
+    </members>
+</doc>

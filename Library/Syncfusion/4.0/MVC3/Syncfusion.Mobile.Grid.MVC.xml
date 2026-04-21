@@ -1,0 +1,3592 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Mobile.Grid.MVC</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.CssClass">
+            <summary>
+            Contains all CssClass Names 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.GridHeaderCss">
+            <summary>
+            Contains the GridHeader Class Name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.HeaderCellCss">
+            <summary>
+            Contains HeaderCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.ActiveState">
+            <summary>
+            Contains active state class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.DefaultState">
+            <summary>
+            Contains default state class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.MasterHeaderCellCss">
+            <summary>
+            Contains HeaderCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.HeaderCellDivCss">
+            <summary>
+            Contains HeaderCellDivCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.HeaderBar">
+            <summary>
+            Contains HeaderBar class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.HdrSettings">
+            <summary>
+            Contains Header width settings class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.RowHeaderCellCss">
+            <summary>
+            Contains RowHeaderCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.AlternateRecord">
+            <summary>
+            Contains Alternate Row class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.SortingListHdr">
+            <summary>
+            Contains sorting list hdr class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.TopLeftCellCss">
+            <summary>
+            Contains TopLeftCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.TopRightCellCss">
+            <summary>
+            Contains TopRightCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.CaptionRow">
+            <summary>
+            Contains GroupCaption class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.Pager">
+            <summary>
+            Contains grid pager class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.Footer">
+            <summary>
+            Contains grid footer class name 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.fltrOption">
+            <summary>
+            Contains grid filter Option class name 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.AjaxLoader">
+            <summary>
+            Contains grid ajax loader class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.AjaxLoaderText">
+            <summary>
+            Contains grid ajax loader text class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.PagerCaptionRow">
+            <summary>
+            Contains GroupCaption class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.GroupCaption">
+            <summary>
+            Contains GroupCaption class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.RecordPlusCollapse">
+            <summary>
+            Contains  RecordPlusCollapse class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.ExpandIcon">
+            <summary>
+            Contains ExpandIcon class Name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.CollapseIcon">
+            <summary>
+            Contains CollapseIcon class Name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.RowCellCss">
+            <summary>
+            Contains RowCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.EmptyCellCss">
+            <summary>
+            Contains RowCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.RowCellHiddenCss">
+            <summary>
+            Contains RowCellHiddenCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.RecordPlusExpandCss">
+            <summary>
+            Contains RecordPlusExpandCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.TableCss">
+            <summary>
+            Contains TableCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.SummaryCss">
+            <summary>
+            Contains SummaryCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.AnySummaryCss">
+            <summary>
+            Contains SummaryCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.IndentCellCss">
+            <summary>
+            Contains indentCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.MasterCellExpandCss">
+            <summary>
+            Contains indentCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.MasterCellCollapseCss">
+            <summary>
+            Contains indentCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.CssClass.NestedTableCellCss">
+            <summary>
+            Contains NestedTableCellCss class name
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridScript">
+            <summary>
+            Stores MvcScript namespace   
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.FilteringScript">
+            <summary>
+            Stores filtering namesapce
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridTableScript">
+            <summary>
+            Stores grid table script
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.PagerScript">
+            <summary>
+            Stores pagerScript namesapce
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.JMobExt">
+            <summary>
+            Stores jquery mobile extension script
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridJsonModeScript">
+            <summary>
+            Stores json scrip namesapce
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SelectionMgrScript">
+            <summary>
+            Stores selectionMgrScript namesapce
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SkinPrefix">
+            <summary>
+            Stores the skin prefix
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowColumnSelection">
+            <summary>
+            Stores FilterMode
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.PageSize">
+            <summary>
+            Page Size Constant
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.PageCount">
+            <summary>
+            PageCount Constant
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.PagerStyle">
+            <summary>
+            Pager Style Constant
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.TotalRecordsCountConst">
+            <summary>
+            Stores "TotalRecordsCount"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ShowPager">
+            <summary>
+            Stores "ShowPager"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridJSONActionMapper">
+            <summary>
+            Stores "JsonModePagingSortingMapper"   
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ServerModeActionMapper">
+            <summary>
+            Stores "ServerMode Paging/sorting/grouping/filtering action Mapper"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ColumnsCollection">
+            <summary>
+            Stores "columns"  
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.VisibleColumnsCollection">
+            <summary>
+            Stores "visiblecolumns"  
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ActionMode">
+            <summary>
+            Stores "ActionMode"  
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.EnableOnDemandMode">
+            <summary>
+            Stores "EnableOnDemand"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ItemTemplate">
+            <summary>
+            Stores "ItemTemplate"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowPaging">
+            <summary>
+            Stores "AllowPaging"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowSelection">
+            <summary>
+            Stores "AllowSelection"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowFiltering">
+            <summary>
+            Stores "AllowFiltering"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.FilterMode">
+            <summary>
+            Stores "FilterMode"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowSorting">
+            <summary>
+            Stores "AllowSorting"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SortType">
+            <summary>
+            Stores "SortType"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowMultiSorting">
+            <summary>
+            Stores "AllowMultiSorting"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AxpandAllGroups">
+            <summary>
+            Stores "ExpandAllGroups"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ShowCaption">
+            <summary>
+            Stores "ShowCaption"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SkinName">
+            <summary>
+            Stores "SkinName"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.PrimaryKeycolumns">
+            <summary>
+            Stores "primaryKeys"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.CellTypeCollection">
+            <summary>
+            Stores "CellTypeCollection"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.DisplayName">
+            <summary>
+            Stores "HeaderText"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.CaptionText">
+            <summary>
+            Stores "CaptionText"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SortedColumn">
+            <summary>
+            Stores "SortedColumns"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.CurrentIndex">
+            <summary>
+            Stores "CurrentIndex"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.CurrentPage">
+            <summary>
+            Stores "CurrentPage"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ClientObject">
+            <summary>
+            Stores "ClientObject"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.RequestType">
+            <summary>
+            Stores "RequestType"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SortedColumns">
+            <summary>
+            Stores "SortColumn"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.SortDirection">
+            <summary>
+            Stores "SortDirection"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.StartIndex">
+            <summary>
+            Stores "StartIndex"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.PrimaryKeyValues">
+            <summary>
+            Stores "PrimaryKeyValues"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ShowRecordsCountInCaptionRow">
+            <summary>
+            Stores "ShowRecordsCountInCaptionRow"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.HttpRequestType">
+            <summary>
+            stores "HttpRequestType"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.DisableSortedColumns">
+            <summary>
+            Stores "Disable sorting collection"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridCommands">
+            <summary>
+            Stores "GridCommands"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowScrolling">
+            <summary>
+            Stores "AllowScrolling"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.AllowVirtualScrolling">
+            <summary>
+            Stores "AllowVirtualScrolling"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.VirtualScrollMode">
+            <summary>
+            Stores "Virtual Scroll Mode"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridWidth">
+            <summary>
+            Stores "GridWidth"
+            </summary>        
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.GridHeight">
+            <summary>
+            Stores "GridHeight"
+            </summary>   
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.JQueryUIquicksearchScript">
+            <summary>
+            Stores "JQuery UI quick search Script file"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.sfExtensionScript">
+            <summary>
+            Stores "JQuery UI Script file"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.ClipContent">
+            <summary>
+            Stores "ClipContent"
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridUtils.TargetID">
+            <summary>
+            Stores "ExternalForm TargetID"
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal">
+            <summary>
+            A framework independent utility class for the new Nullable type in .NET Framework 2.0
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.IsComplexType(System.ComponentModel.PropertyDescriptor)">
+            <summary>
+            Indicates whether the specified PropertyDescriptor has nested properties.
+            </summary>
+            <param name="pd">The PropertyDescriptor to be checked.</param>
+            <returns>True if nested properties are found; False otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.IsComplexType(System.Reflection.PropertyInfo)">
+            <summary>
+            Indicates whether the specified PropertyDescriptor has nested properties.
+            </summary>
+            <param name="pd">The PropertyDescriptor to be checked.</param>
+            <returns>True if nested properties are found; False otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.IsComplexType(System.Type)">
+            <summary>
+            Indicates whether the specified Type has nested properties.
+            </summary>
+            <param name="t">The Type to be checked.</param>
+            <returns>True if nested properties are found; False otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.ChangeType(System.Object,System.Type)">
+            <summary>
+            Use this method instead of Convert.ChangeType. Makes Convert.ChangeType work with Nullable types.
+            </summary>
+            <param name="value"></param>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.ChangeType(System.Object,System.Type,System.IFormatProvider)">
+            <summary>
+            Use this method instead of Convert.ChangeType. Makes Convert.ChangeType work with Nullable types.
+            </summary>
+            <param name="value"></param>
+            <param name="type"></param>
+            <param name="provider"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.FixDbNUllasNull(System.Object,System.Type)">
+            <summary>
+            Returns null if value is DBNull and specified type is a Nullable type. Otherwise the value is returned unchanged.
+            </summary>
+            <param name="value"></param>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.GetUnderlyingType(System.Type)">
+            <summary>
+            Returns the underlying type of a Nullable type. For .NET 1.0 and 1.1 this method will always return null.
+            </summary>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.NullableHelperInternal.TypeConverterHelper">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.ValueConvert">
+            <summary>
+            <see cref="T:Syncfusion.Mobile.Grid.MVC.ValueConvert"/> provides conversion routines for values
+            to convert them to another type and routines for formatting values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.ChangeType(System.Object,System.Type,System.IFormatProvider)">
+            <overload>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </overload>
+            <summary>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </summary>
+            <param name="value">The original value.</param>
+            <param name="type">The target type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.ChangeType(System.Object,System.Type,System.IFormatProvider,System.Boolean)">
+            <summary>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </summary>
+            <param name="value">The original value.</param>
+            <param name="type">The target type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value.</param>
+            <param name="returnDbNUllIfNotValid">Indicates whether exceptions should be avoided or catched and return value should be DBNull if
+            it cannot be converted to the target type.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.ChangeType(System.Object,System.Type,System.IFormatProvider,System.String,System.Boolean)">
+            <summary>
+            Converts value from one type to another using an optional <see cref="T:System.IFormatProvider"/>.
+            </summary>
+            <param name="value">The original value.</param>
+            <param name="type">The target type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value.</param>
+            <param name="format">Format string.</param>
+            <param name="returnDbNUllIfNotValid">Indicates whether exceptions should be avoided or catched and return value should be DBNull if
+            it cannot be converted to the target type.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider)">
+            <summary>
+            Overloaded. Parses the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider,System.String)">
+            <summary>
+            Parses the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <param name="format">A format string used in a <see cref="M:System.Object.ToString"/> call. Right now
+            format is only interpreted to enable roundtripping for formatted dates.
+            </param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider,System.String,System.Boolean)">
+            <summary>
+            Parse the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <param name="format">A format string used in a <see cref="M:System.Object.ToString"/> call. Right now
+            format is only interpreted to enable roundtripping for formatted dates.
+            </param>
+            <param name="returnDbNUllIfNotValid">Indicates whether DbNull should be returned if value cannot be parsed. Otherwise an exception is thrown.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.Parse(System.String,System.Type,System.IFormatProvider,System.String[],System.Boolean)">
+            <summary>
+            Parse the given text using the resultTypes "Parse" method or using a type converter.
+            </summary>
+            <param name="s">The text to parse.</param>
+            <param name="resultType">The requested result type.</param>
+            <param name="provider">A <see cref="T:System.IFormatProvider"/> used to format or parse the value. Can be NULL.</param>
+            <param name="formats">A string array holding permissible formats used in a <see cref="M:System.Object.ToString"/> call. Right now
+            formats is only interpreted to enable roundtripping for formatted dates.
+            </param>
+            <param name="returnDbNUllIfNotValid">Indicates whether DbNull should be returned if value cannot be parsed. Otherwise an exception is thrown.</param>
+            <returns>The new value in the target type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.FormatValue(System.Object,System.Type,System.String,System.Globalization.CultureInfo,System.Globalization.NumberFormatInfo)">
+            <summary>
+            Generates display text using the specified format, culture info and number format.
+            </summary>
+            <param name="value">The value to format.</param>
+            <param name="valueType">The value type on which formatting is based. The original value will first be converted to this type.</param>
+            <param name="format">The format like in ToString(string format).</param>
+            <param name="ci">The <see cref="T:System.Globalization.CultureInfo"/> for formatting the value.</param>
+            <param name="nfi">The <see cref="T:System.Globalization.NumberFormatInfo"/> for formatting the value.</param>
+            <returns>The string with the formatted text for the value.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.GetDefaultValue(System.Type)">
+            <summary>
+            Returns a representative value for any given type. 
+            </summary>
+            <param name="type">The <see cref="T:System.Type"/>.</param>
+            <returns>A value with the specified type.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.ParseValueWithTypeInformation(System.String,System.Object@)">
+            <summary>
+            Overloaded. Parses the given string including type information. String can be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="valueAsString"></param>
+            <param name="retVal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.ParseValueWithTypeInformation(System.String,System.Object@,System.Boolean)">
+            <summary>
+            Parses the given string including type information. String can be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="valueAsString"></param>
+            <param name="retVal"></param>
+            <param name="allowConvertFromBase64">Indicates whether TypeConverter should be checked whether the type to be
+            parsed supports conversion to/from byte array (e.g. an Image)</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.TryConvertFromBase64String(System.Type,System.String,System.Object@)">
+            <summary>
+            Indicates whether the TypeConverter associated with the type supports conversion to/from a byte array (e.g. an Image). 
+            If that is the case the string is converted to a byte array from a base64 string.
+            </summary>
+            <param name="type"></param>
+            <param name="valueAsString"></param>
+            <param name="retVal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.FormatValueWithTypeInformation(System.Object)">
+            <summary>
+            Overloaded. Formats the given value as string including type information. String will be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.FormatValueWithTypeInformation(System.Object,System.Boolean)">
+            <summary>
+            Formats the given value as string including type information. String will be in format %lt;type&gt; 'value'
+            </summary>
+            <param name="value"></param>
+            <param name="allowConvertToBase64">Indicates whether TypeConverter should be checked whether the type to be
+            parsed supports conversion to/from byte array (e.g. an Image)</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.TryConvertToBase64String(System.Object)">
+            <summary>
+            Indicates whether the TypeConverter associated with the type supports conversion to/from a byte array (e.g. an Image). 
+            If that is the case the string is converted to a base64 string from a byte array.
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.GetTypeName(System.Type)">
+            <summary>
+            Returns the type name. If type is not in mscorlib, the assembly name is appended.
+            </summary>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.GetType(System.String)">
+            <summary>
+            Returns the type from the specified name. If an assembly name is appended the list of currently loaded
+            assemblies in the current AppDomain are checked.
+            </summary>
+            <param name="typeName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.IsEmpty(System.String)">
+            <summary>
+            Indicates whether string is null or empty.
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.ValueConvert.AllowFormatValueTrimEnd">
+            <summary>
+            Indicates whether <see cref="M:Syncfusion.Mobile.Grid.MVC.ValueConvert.FormatValue(System.Object,System.Type,System.String,System.Globalization.CultureInfo,System.Globalization.NumberFormatInfo)"/> should trim whitespace characters from
+            the end of the formatted text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.ExpressionExtension`1.ExpressionToName(System.Linq.Expressions.Expression{System.Func{`0,System.Object}})">
+            <summary>
+            Grabs the property name from a member expression.
+            </summary>
+            <param name="expression">The expression</param>
+            <returns>The name of the property</returns>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.IEnumerableExtensions">
+            <summary>
+            Contains Extension methods
+            </summary>
+            <remarks>
+            Contains IEnumerable Extension methods used to display the Grid in call backs.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IEnumerableExtensions.MobGridActions``1(System.Collections.IEnumerable)">
+            <summary>
+            Html Action result
+            </summary>
+            <remarks>
+            Used to Generate Grid in Callbacks.
+            </remarks>
+            <typeparam name="T">Type of the object</typeparam>
+            <param name="dataSource">Data source object</param>
+            <returns>
+            Html Action Result
+            </returns>
+            <example>
+            The following example demonstrates how to use this method.
+            <para></para>
+            <code lang="C#">IEnumerable data = new StudentDataContext().Student;
+            return data.GridActions&lt;MobGridHtmlActionResult&gt;();</code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IEnumerableExtensions.MobGridJSONActions``1(System.Collections.IEnumerable)">
+            <summary>
+            Used in JSON mode 
+            Grid is Accessed by this method        
+            </summary>
+            <typeparam name="T">Type of the object</typeparam>
+            <param name="dataSource">Data source object</param>
+            <returns>JSON Action Result</returns>
+            <example>
+            The following example demonstrates how to use this method.
+            <para></para>
+            <code lang="C#">IEnumerable data = new StudentDataContext().Student;
+            return data.GridActions&lt;GridJSONActionResult&gt;();</code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IEnumerableExtensions.Field(System.Object,System.String)">
+            <summary>
+            Values of the given field is returned
+            </summary>
+            <remarks>
+            Object Extesion method, accessed by using datasource object and returns the
+            value of the passed property.
+            </remarks>
+            <param name="source">data source object</param>
+            <param name="propertyName">name of the column in that object</param>
+            <returns>
+            value of the property
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IEnumerableExtensions.GetObjectType(System.Linq.IQueryable)">
+            <summary>
+            Type of the given object has returned
+            </summary>
+            <remarks>
+            This method is used to return the type of the object.
+            </remarks>
+            <param name="source">Datasource object</param>
+            <returns>
+            Returns type of the object
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IEnumerableExtensions.IsNullOrEmpty(System.Object)">
+            <summary>
+            Indicates whether the specified object is null or an empty string
+            </summary>
+            <param name="value">The object to test</param>
+            <returns>true if the value parameter is null or an empty string (""); otherwise, false</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IQueryableExtentions.Sort(System.Linq.IQueryable,System.Collections.Generic.IEnumerable{Syncfusion.Mobile.Grid.MVC.MobSortDescriptor})">
+            <summary>
+            Performs the sorting action on specified colums
+            </summary>
+            <param name="datasource">IQueryable datasource</param>
+            <param name="sortdescriptors">SortDescriptors collection</param>
+            <returns>IQueryable datasource</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IQueryableExtentions.DoSortColumns(System.Linq.IQueryable,System.String[],System.String[])">
+            <summary>
+            Performs the sorting action on specified colums
+            </summary>
+            <param name="dataSource">IQueryable datasource</param>
+            <param name="sortedCols">SortedColumn collection</param>
+            <param name="sortDirec">SortedColumn Direction collection</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IQueryableExtentions.CountSummary(System.Linq.IQueryable)">
+            <summary>
+            Counts non-null entries. 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IQueryableExtentions.DoubleAggregateSummary(System.Linq.IQueryable,System.String)">
+            <summary>
+            Summarizes System.Double fields. Provides Count, Minimum, Maximum, Sum, and Average.
+            </summary>
+            <param name="columnName">Column Name</param>
+            <returns>DoubleAggregatesummary object </returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IQueryableExtentions.Int32AggregateSummary(System.Linq.IQueryable,System.String)">
+            <summary>
+            Int32s the aggregate summary.
+            </summary>
+            <param name="columnName">Name of the column.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IQueryableExtentions.BooleanAggregateSummary(System.Linq.IQueryable,System.String)">
+            <summary>
+            Summarizes Boolean fields. Provides Count, TrueCount, and FalseCount.
+            </summary>
+            <param name="columnName">column Name</param>
+            <returns>BooleanAggregateSummary object</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PropertyDescriptorExtensions.GetPropertyDescriptor(System.ComponentModel.PropertyDescriptorCollection,System.String)">
+            <summary>
+            Generate the Property Descriptor for corresponding Property it may be simple or complex property
+            </summary>
+            <param name="pdc"></param>
+            <param name="columnName"></param>
+            <param name="columnType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PropertyDescriptorExtensions.GetPropertyDescriptors(System.Collections.IEnumerable)">
+            <summary>
+            Gets the property descriptors for the corresponding IEnumerable data source        
+            </summary>
+            <param name="source">The source.</param>
+            <returns>The PropertyDescriptorCollection</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.StringExtensions.FormatByName(System.String,System.Object)">
+            <summary>
+            Formats the given object as specified the  format
+            </summary>
+            <param name="format">String object for extension</param>
+            <param name="arg">object contains the value to be formatted</param>
+            <returns>Value of the object in after formatting is applied</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.StringExtensions.FormatByName(System.String,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Used for doing formatting
+            </summary>
+            <param name="format">String object for extension</param>
+            <param name="values">Key value pairs</param>
+            <returns>Value of the object in after formatting is applied</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.StringExtensions.FormatByName(System.String,System.IFormatProvider,System.Object)">
+            <summary>
+            Used for doing formatting
+            </summary>
+            <param name="format">String object for extension</param>
+            <param name="provider">Provides a mechanism for retrieving an object to control formatting</param>
+            <param name="arg">object contains the value to be formatted</param>
+            <returns>Value of the object in after formatting is applied</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.StringExtensions.FormatByName(System.String,System.IFormatProvider,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Used for doing formatting
+            </summary>
+            <param name="format">String object for extension</param>
+            <param name="provider">Provides a mechanism for retrieving an object to control formatting</param>
+            <param name="values">Key value pair</param>
+            <returns>Value of the object in after formatting is applied</returns>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridParams">
+            <summary>
+            Class used for Handling Paging using custom logic
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.PageSize">
+            <summary>
+            Gets or sets <b>PageSize</b>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.StartIndex">
+            <summary>
+            Gets or sets <b>StartIndex</b> of the requested page
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.RequestType">
+            <summary>
+            Gets or sets <b>RequestType</b>  1-Paging, 2 - sorting
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.ID">
+            <summary>
+            Gets or sets <b>ID</b> of the Grid control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.SortDescriptors">
+            <summary>
+            Gets or sets <b>SortedColumn</b> the collection of sorted Column and their directions
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.FilterDescriptors">
+            <summary>
+            Gets or sets <b>FilterConditions</b> the collection of filter conditions
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridParams.EnableOnDemand">
+            <summary>
+            Gets or sets<b>EnableOnDemand</b> of the Grid Control
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.clientObject">
+            <summary>
+            client object holds the all neccessary properties
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            All the values from call back are accessed in this method. All the Operations
+            request performed from here.
+            </summary>
+            <remarks>
+            Asyncronous requests from the client side is handled here.
+            <para></para>
+            <para>Required operations are performed according to the request.</para>
+            </remarks>
+            <param name="context">context encapsulates the information about Http
+            Request</param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.PersistEssentialsAtPost" -->
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.RequestArgs">
+            <summary>
+            Gets or sets the values related with the current request
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.GridObject">
+            <summary>
+            Gets or sets MvcGrid Object
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.GridModel">
+            <summary>
+            Gets the Grid Model object
+            </summary>
+            <remarks>
+            GridModel Object contains all properties and events of the Grid control.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridActionResultBase`1.GridAction">
+            <summary>
+            Gets the GridAction object
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridAction`1.MaxJsonDataLength">
+            <summary>
+            Stores the maximum length for jsondata to serialize
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridAction`1.JsonSerializer">
+            <summary>
+            used to serialize the response 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridAction`1.clientObject">
+            <summary>
+            client object holds the all neccessary properties
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mobile.Grid.MVC.GridAction`1.PersistEssentialsAtPost" -->
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridAction`1.ToStringArray(System.Object[])">
+            <summary>
+            Converts the array of objects to array of strings.
+            </summary>
+            <param name="values">array of objects</param>
+            <returns>string array</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridAction`1.RequestArgs">
+            <summary>
+            Gets or sets the values related with the current request
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridAction`1.GridObject">
+            <summary>
+            Gets or sets MvcGrid Object
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridAction`1.GridActionResultBase">
+            <summary>
+            Gets or sets MvcGrid Object
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridAction`1.GridModel">
+            <summary>
+            Gets the Grid Model object
+            </summary>
+            <remarks>
+            GridModel Object contains all properties and events of the Grid control.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridHtmlActionResult`1.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            Used to write the result in the context
+            </summary>
+            <remarks>
+            Used to Write the result in Httpcontext during the callbacks.
+            </remarks>
+            <param name="context">context encapsulates the information about Http
+            Request</param>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridJSONActionResult`1.MaxJsonDataLength">
+            <summary>
+            Stores the maximum length for jsondata to serialize
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridJSONActionResult`1.JsonSerializer">
+            <summary>
+            used to serialize the response 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridJSONActionResult`1.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            Serializes the  Data source into JSON format
+            </summary>
+            <remarks>
+            Serializes the  Data source into JSON format.
+            </remarks>
+            <param name="context">context encapsulates the information about Http
+            Request</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnRecordSelection(System.String)">
+            <summary>
+            Sets OnRecordSelection for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnRecordSelection("recordsel")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnRecordsUnselection(System.String)">
+            <summary>
+            Sets OnRecordsUnselection for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnRecordsUnselection("recordunsel")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.QueryCellInfo(System.String)">
+            <summary>
+            Sets QueryCellInfo for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").QueryCellInfo(events=>{if (cell.Column.MappingName == "Won"))
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnLoad(System.String)">
+            <summary>
+            Sets OnLoad for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnLoad("onload")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnActionComplete(System.String)">
+            <summary>
+            Sets OnActionComplete for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnActionComplete("oncomplete")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnActionBegin(System.String)">
+            <summary>
+            Sets OnActionBegin for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnActionBegin("onbegin")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnActionFailure(System.String)">
+            <summary>
+            Sets OnActionFailure for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnActionFailure("onfailure")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridEventsBuilder`1.OnActionSuccess(System.String)">
+            <summary>
+            Sets OnActionSuccess for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(events=>{events.OnActionSuccess("onsuccess")})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.Format(System.String)">
+            <summary>
+            Used for Specifying the Format of the column
+            </summary>
+            <param name="format">String contains the format to be applied</param>
+            <returns>ColumnBuilder instance</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.HeaderText(System.String)">
+            <summary>
+            Used to Specify the HeaderText of the column
+            </summary>
+            <param name="headerName">String contains the text to be displayed on the column header</param>
+            <returns>ColumnBuilder instance</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.CssClass(System.String)">
+            <summary>
+            Used to Specify the Css class  of the column
+            </summary>
+            <param name="headerName">String contains the class to be format on the column</param>
+            <returns>ColumnBuilder instance</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.Width(System.Int32)">
+            <summary>
+            Used to Specify the width  of the column
+            </summary>
+            <param name="headerName">Integer contains the width to column</param>
+            <returns>ColumnBuilder instance</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.AllowSorting(System.Boolean)">
+            <summary>
+            Gets or set the allow sorting property to column
+            All columns are sortable by default in sorting mode. 
+            </summary>        
+            <param name="enable">bool value indicates whether the sorting is enabled for this column.</param>
+            <returns>ColumnBuilder instance</returns>        
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.Add``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})">
+            <summary>
+            Used to add colummns in Visble columns collection
+            </summary>
+            <param name="expression">Function Delegate</param>
+            <returns>GridColumnInstance</returns>        
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.columnflag">
+            <summary>
+            Used to create the auto generated columns.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.Add``1(System.Linq.Expressions.Expression{System.Func{`0,``0}},System.String)">
+            <summary>
+            Used to add colummns in Visble columns collection
+            </summary>
+            <param name="func">Function Delegate having Mapping Name</param>
+            <param name="name">HeaderText</param>
+            <returns>GridColumn instance</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.Add(System.String)">
+            <summary>
+            Adds the colummn in visible columns collection
+            </summary>
+            <param name="name">Column mapping name</param>
+            <returns>GridColumn instance</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridColumnBuilder`1.ExpressionToName``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})">
+            <summary>
+            Grabs the property name from a member expression.
+            </summary>
+            <param name="expression">The expression</param>
+            <returns>The name of the property</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridCondtionalFormatBuilder`1.Add(Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor{`0})">
+             <summary>
+             Add single conditional format descriptor
+             </summary>
+             <typeparam name="TProperty">The type of the property.</typeparam>
+             <param name="expression">The expression.</param>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid conditional format.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .ConditionalFormats(f
+             {        
+                 f.Add((MobGridConditionalFormatDescriptor)ViewData["descriptor"]);
+              })
+             </pre></code>
+             </code>
+             </example>
+             <returns>IGridCondtionalFormatBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridCondtionalFormatBuilder`1.Add(System.Collections.Generic.IEnumerable{Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor{`0}})">
+             <summary>
+             Adds the list of ConditionalFormat descriptor
+             </summary>
+             <typeparam name="TProperty">The type of the property.</typeparam>
+             <param name="expression">The expression.</param>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid conditional format.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .ConditionalFormats(f
+             {        
+                 f.Add((IEnumerable&lt;MobGridConditionalFormatDescriptor&gt;)ViewData["descriptors"]);
+              })
+             </pre></code>
+             </code>
+             </example>
+             <returns>MobGridCondtionalFormatBuilder</returns>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridFilterBuilder`1">
+            <summary>
+            Provides method for Grid filters
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFilterBuilder`1.#ctor(Syncfusion.Mobile.Grid.MVC.MobGridFiltering)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.GridFilterBuilder`1"/> class.
+            </summary>
+            <param name="filtering">The filtering.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFilterBuilder`1.AllowFiltering(System.Boolean)">
+             <summary>
+             Allows the filtering.
+             </summary>
+             <param name="enable">if set to <c>true</c> [enable].</param>
+             The following code example demonstrates how to use
+             a <b>AllowFiltering</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                  f.AllowFiltering(true);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFilterBuilder`1.FilterMode(Syncfusion.Mobile.Grid.MVC.FilterMode)">
+             <summary>
+             Sets the filtermode
+             </summary>
+             <param name="enable">if set to <c>true</c> [enable].</param>
+             The following code example demonstrates how to use
+             a <b>FilterMode</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                  f.FilterMode(FilterMode.FilterBar));
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFilterBuilder`1.FilterDescriptors(System.Action{Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder{`0}})">
+             <summary>
+             Filters the descriptors.
+             </summary>
+             <param name="descriptors">The descriptors.</param>
+             <returns></returns>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                f.AllowFiltering(true);
+                 f.FilterDescriptors(d =&gt;
+                 {
+                     d.Add(c =&gt; c.EmployeeID).FilterBy(Syncfusion.Linq.FilterType.Equals).FilterValue(5).Predicate(PredicateType.Or);
+                     d.Add(c =&gt; c.EmployeeID).FilterBy(Syncfusion.Linq.FilterType.Equals).FilterValue(4);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder`1">
+            <summary>
+            Provides methods for filter builders
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder`1.#ctor(System.Collections.Generic.IList{Syncfusion.Mobile.Grid.MVC.FilterDescriptor})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder`1"/> class.
+            </summary>
+            <param name="descriptor">The descriptor.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder`1.Add(Syncfusion.Mobile.Grid.MVC.FilterDescriptor)">
+             <summary>
+             Adds the single filter descriptor.
+             </summary>
+             <typeparam name="TProperty">The type of the property.</typeparam>
+             <param name="expression">The expression.</param>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                f.AllowFiltering(true);
+                 f.FilterDescriptors(d =&gt;
+                 {
+                     d.Add((FilterDescriptor)ViewData["descriptor"]);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder`1.Add(System.Collections.Generic.IEnumerable{Syncfusion.Mobile.Grid.MVC.FilterDescriptor})">
+             <summary>
+             Adds the list of filter descriptor
+             </summary>
+             <typeparam name="TProperty">The type of the property.</typeparam>
+             <param name="expression">The expression.</param>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                f.AllowFiltering(true);
+                 f.FilterDescriptors(d =&gt;
+                 {
+                     d.Add((IEnumerable&lt;FilterDescriptor&gt;)ViewData["descriptors"]);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFiltersBuilder`1.Add``1(System.Linq.Expressions.Expression{System.Func{`0,``0}})">
+             <summary>
+             Adds the specified expression.
+             </summary>
+             <typeparam name="TProperty">The type of the property.</typeparam>
+             <param name="expression">The expression.</param>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                f.AllowFiltering(true);
+                 f.FilterDescriptors(d =&gt;
+                 {
+                     d.Add(c =&gt; c.EmployeeID).FilterBy(Syncfusion.Linq.FilterType.Equals).FilterValue(5).Predicate(PredicateType.Or);
+                     d.Add(c =&gt; c.EmployeeID).FilterBy(Syncfusion.Linq.FilterType.Equals).FilterValue(4);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridFilterDescriptorBuilder`1">
+            <summary>
+            Provides methods for filter descriptors
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridFilterDescriptorBuilder`1.Predicate(Syncfusion.Mobile.Grid.MVC.PredicateType)">
+             <summary>
+             Predicates the specified predicate.
+             </summary>
+             <param name="predicate">The predicate.</param>
+             The following code example demonstrates how to use
+             a <b>Predicate</b> to a grid filters.
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Filtering(f =&gt;
+             {
+                f.AllowFiltering(true);
+                 f.FilterDescriptors(d =&gt;
+                 {
+                     d.Add(c =&gt; c.EmployeeID).FilterBy(Syncfusion.Linq.FilterType.Equals).FilterValue(5).Predicate(PredicateType.Or);
+                     d.Add(c =&gt; c.EmployeeID).FilterBy(Syncfusion.Linq.FilterType.Equals).FilterValue(4);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+             <returns></returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mobile.Grid.MVC.GridFilterDescriptorBuilder`1.FilterBy(Syncfusion.Linq.FilterType)" -->
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mobile.Grid.MVC.GridFilterDescriptorBuilder`1.FilterValue(System.Object)" -->
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mobile.Grid.MVC.GridFilterDescriptorBuilder`1.MatchCase(System.Boolean)" -->
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PageBuilder.#ctor(Syncfusion.Mobile.Grid.MVC.PageSettings)">
+             <summary>
+             Specifies the settings for pager 
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .PageSettingd(f =&gt;
+             {
+                  f.AllowPaging(true);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PageBuilder.AllowPaging(System.Boolean)">
+             <summary>
+             set AllowPaging as enabled
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .PageSettingd(f =&gt;
+             {
+                  f.AllowPaging(true);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PageBuilder.ShowPager(System.Boolean)">
+             <summary>
+             set ShowPager as enabled
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .PageSettingd(f =&gt;
+             {
+                  f.ShowPager(true);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PageBuilder.PageSize(System.Int32)">
+             <summary>
+             set PageSize for the pager
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .PageSettingd(f =&gt;
+             {
+                  f.PageSize(12);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PageBuilder.PageCount(System.Int32)">
+             <summary>
+             set PageCount for the pager
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .PageSettingd(f =&gt;
+             {
+                  f.PageCount(12);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.PageBuilder.CurrentPage(System.Int32)">
+             <summary>
+             set CurrentPage for the pager
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .PageSettingd(f =&gt;
+             {
+                  f.CurrentPage(2);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IGridSortingColumnBuilder`1.Add(Syncfusion.Mobile.Grid.MVC.MobSortDescriptor)">
+             <summary>
+             Add single sortdescriptor to the Grid Model
+             </summary>
+             <param name="descriptor">MobSortDescriptor</param>
+             <returns>IGridSortingColumnBuilder</returns>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Sorting(f =&gt;
+             {
+                f.AllowSorting(true);
+                 f.SortDescriptors(d =&gt;
+                 {
+                     d.Add((MobSortDescriptor)ViewData["descriptor"]);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.IGridSortingColumnBuilder`1.Add(System.Collections.Generic.IEnumerable{Syncfusion.Mobile.Grid.MVC.MobSortDescriptor})">
+             <summary>
+             Add list of sortdescriptor to the Grid Model
+             </summary>
+             <param name="descriptor">MobSortDescriptor</param>
+             <returns>IGridSortingColumnBuilder</returns>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .Sorting(f =&gt;
+             {
+                f.AllowSorting(true);
+                 f.SortDescriptors(d =&gt;
+                 {
+                     d.Add((IEnumerable&lt;MobSortDescriptor&gt;ViewData["descriptors"]);
+                  });
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.SortingBuilder`1.AllowSorting(System.Boolean)">
+             <summary>
+             set AllowSorting as enabled.
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .SortSetting(f =&gt;
+             {
+                  f.AllowSorting(true);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.SortingBuilder`1.SortType(Syncfusion.Mobile.Grid.MVC.SortType)">
+             <summary>
+             set AllowSorting as enabled.
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .SortSetting(f =&gt;
+             {
+                  f.SortType(SortType.Menu);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.SortingBuilder`1.AllowMultiSorting(System.Boolean)">
+             <summary>
+             set AllowMultiSorting as enabled.
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .SortSetting(f =&gt;
+             {
+                  f.AllowMultiSorting(true);
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.SortingBuilder`1.SortDescriptors(System.Action{Syncfusion.Mobile.Grid.MVC.IGridSortingColumnBuilder{`0}})">
+             <summary>
+             set AllowMultiSorting as enabled.
+             </summary>
+             <example>
+             [View] 
+             <para></para>
+             <code lang="ASPX"><code><pre> &lt;%=Html.Grid&lt;Order&gt;("Grid1")
+               .Datasource(Model)
+            .Caption("Orders")
+            .SortSetting(f =&gt;
+             {
+                  f.SortDescriptors(cor=>{ cor.Add(c=>c.CustomerID);});
+              })
+             %&gt;</pre></code>
+             </code>
+             </example>  
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.FilterDescriptor">
+            <summary>
+            Define the FilterDescriptor setting for the Grid control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.FilterDescriptor.ColumnName">
+            <summary>
+            Gets or sets the type of column Name.
+            </summary>
+            <value>the filtercolumn Name.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.FilterDescriptor.Operator">
+            <summary>
+            Gets or sets the type of the filter.
+            </summary>
+            <value>The type of the filter.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.FilterDescriptor.Value">
+            <summary>
+            Gets or sets the filter value.
+            </summary>
+            <value>The filter value.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.FilterDescriptor.Predicate">
+            <summary>
+            Gets or sets the type of the predicate.
+            </summary>
+            <value>The type of the predicate.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.FilterDescriptor.IsCaseSensitive">
+            <summary>
+            Gets or sets a value indicating whether this instance is case sensitive.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is case sensitive; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor`1">
+            <summary>
+            Define the conditional format setting for the Grid control
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor`1.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:MobGridConditionalFormatDescriptor"/> class.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor`1.InitializeFrom(Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor{`0})" -->
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor`1.Conditions">
+            <summary>
+            Gets or sets the conditions.
+            </summary>
+            <value>The conditions.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor`1.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridConditionalFormatDescriptor`1.ApplyStyleToColumn">
+            <summary>
+            Gets or sets the apply style to column name specified.
+            </summary>
+            <value>The apply style to column.</value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1">
+            <summary>
+            Define the condition settings for the Grid to apply.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:MobGridDataCondition"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1.ExpressionToName(System.Linq.Expressions.Expression{System.Func{`0,System.Object}})">
+            <summary>
+            Grabs the property name from a member expression.
+            </summary>
+            <param name="expression">The expression</param>
+            <returns>The name of the property</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1.ConditionType">
+            <summary>
+            Gets or sets the type of the condition.
+            </summary>
+            <value>The type of the condition.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1.PredicateType">
+            <summary>
+            Gets or sets the type of the predicate.
+            </summary>
+            <value>The type of the predicate.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1.Value">
+            <summary>
+            Gets or sets the value.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridDataCondition`1.ColumnName">
+            <summary>
+            Gets or sets the name of the column.
+            </summary>
+            <value>The name of the column.</value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.Group`1">
+            <summary>
+             A group defines a set of records that belong to a category
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.Group`1.#ctor(System.Object,System.Int32,System.Collections.IEnumerable,System.Int32,Syncfusion.Mobile.Grid.MVC.Group{`0})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.Group`1"/> class.
+            </summary>
+            <param name="key">The key.</param>
+            <param name="count">The count.</param>
+            <param name="details">The details.</param>
+            <param name="groupLevel">The group level.</param>
+            <param name="parentGroup">The parent group.</param>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.Group`1.records">
+            <summary>
+            used to stores the record object
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.Group`1.childGroups">
+            <summary>
+            used to stores the sub group object
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.Details">
+            <summary>
+            Gets or sets the details.
+            </summary>
+            <value>The details.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.Key">
+            <summary>
+            Gets or sets the key.
+            </summary>
+            <value>The key.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.Count">
+            <summary>
+            Gets or sets the count.
+            </summary>
+            <value>The count.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.GroupLevel">
+            <summary>
+            Gets or sets the group level.
+            </summary>
+            <value>The group level.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.Records">
+            <summary>
+            Gets the records.
+            </summary>
+            <value>The records.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.ParentGroup">
+            <summary>
+            Gets or sets the parent group.
+            </summary>
+            <value>The parent group.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Group`1.ChildGroups">
+            <summary>
+            Gets or sets the child groups.
+            </summary>
+            <value>The child groups.</value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GroupCaption`1">
+            <summary>
+            Represents the Group Caption element row
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.INode`1">
+            <summary>
+            Provides Node information about the grid.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.INode`1.NodeType">
+            <summary>
+            Gets the type of the node.
+            </summary>
+            <value>The type of the node.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.INode`1.IsGroupRow">
+            <summary>
+            Gets a value indicating whether this instance is group row.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is group row; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.INode`1.IsRecordRows">
+            <summary>
+            Gets a value indicating whether this instance is record rows.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is record rows; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.INode`1.GroupLevel">
+            <summary>
+            Gets the group level.
+            </summary>
+            <value>The group level.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.INode`1.IsColumnHeaderRow">
+            <summary>
+            Gets a value indicating whether this instance is column header row.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is column header row; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.INode`1.Record">
+            <summary>
+            Returns Record if Element is RecordRow otherwise null.
+            </summary>
+            <value>The record.</value>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GroupCaption`1.#ctor(Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel{`0},Syncfusion.Mobile.Grid.MVC.Group{`0},System.Collections.IEnumerable)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.GroupCaption`1"/> class.
+            </summary>
+            <param name="gridModel">The grid model.</param>
+            <param name="group">The group.</param>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GroupCaption`1.nodeType">
+            <summary>
+            Stores the Node type of this group element
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GroupCaption`1.captionText">
+            <summary>
+            Stores the Caption text
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.Record`1">
+            <summary>
+            Represents a record for Grid Row
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.Record`1.#ctor(`0)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.Record`1"/> class.
+            </summary>
+            <param name="data">The data.</param>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.Record`1.nodeType">
+            <summary>
+            Stores the node type for this record instance
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.Record`1.Data">
+            <summary>
+            Gets or sets the data.
+            </summary>
+            <value>The data.</value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobSortDescriptor">
+            <summary>
+            Define the Sort descriptor setting for the Grid control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobSortDescriptor.ColumnName">
+            <summary>
+            Gets or sets the type of column Name.
+            </summary>
+            <value>the sortColumn Name.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobSortDescriptor.SortDirection">
+            <summary>
+            Gets or sets the sort direction for this sort descriptor. 
+            </summary>
+            <value>The sort direction</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableCell`1.HtmlAttributes">
+            <summary>
+            Gets or sets the htmlattributes for customizing the cell 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableCell`1.Text">
+            <summary>
+            Gets or sets the text value renders in cell
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableCell`1.Data">
+            <summary>
+            Gets or sets the datasource value of the querycell
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableCell`1.Column">
+            <summary>
+            Gets or sets Column type of the querycell
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableCell`1.TableCellType">
+            <summary>
+            Gets or sets the TableCellType for the querycellInfo
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableRow`1.HtmlAttributes">
+            <summary>
+            Gets or sets the htmlattributes for customizing the cell 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableRow`1.Data">
+            <summary>
+            Gets or sets the datasource value of the querycell
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableRow`1.IsAlternate">
+            <summary>
+            Indicates whether the record row  is an alternating row
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridTableRow`1.Expanded">
+            <summary>
+            set whether child grid needs to expand or not. 
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridEvents">
+            <summary>
+            It contains list of clientside events. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.QueryCellInfo">
+            <summary>
+            QueryCellInfo Clientside event only applicable for JSON Mode.
+            </summary>
+            <value>It contains the string which defines the handler.</value>
+            <example><code>GridPropertiesModel<typeparamref name="T"/> model=new GridPropertiesModel<typeparamref name="T"/>();
+            model.GridEvents.QueryCellInfo = "QueryCellInfoHandler";
+            </code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnRecordSelection">
+            <summary>
+            Gets or sets Handler name of the <b>RecordSelectionEvent</b>
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>RecordSelectEvent</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>RecordSelectionEvent
+            </b> property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel gridModel = new GridPropertiesModel();
+            gridModel.GridEvents.RecordSelectionEvent = &quot;OnRowSelect&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnRecordsUnselection">
+            <summary>
+            Gets or sets Handler name of the <b>RecordsUnselectionEvent</b>
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>RecordsUnselectionEvent</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>RecordsUnselectionEvent
+            </b> property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel gridModel = new GridPropertiesModel();
+            gridModel.GridEvents.RecordsUnselectionEvent = &quot;OnRowUnselect&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnLoad">
+            <summary>
+            Gets or sets Handler name of the OnLoad event
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>OnLoad</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>OnLoad </b>
+            property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel&lt;order&gt; gridModel = new GridPropertiesModel&lt;order&gt;();
+            gridModel.GridEvents.OnLoad = &quot;OnLoad&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnActionFailure">
+            <summary>
+            Gets or sets Handler name of the OnActionFailure event
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>OnActionFailure</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>OnActionFailure</b>
+            property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel&lt;order&gt; gridModel = new GridPropertiesModel&lt;order&gt;();
+            gridModel.GridEvents.OnActionFailure = &quot;OnGridActionFailure&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnActionBegin">
+            <summary>
+            Gets or sets Handler name of the OnActionBegin event
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>OnActionBegin</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>OnActionBegin</b>
+            property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel&lt;order&gt; gridModel = new GridPropertiesModel&lt;order&gt;();
+            gridModel.GridEvents.OnActionBegin = &quot;OnGridActionBegin&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnActionSuccess">
+            <summary>
+            Gets or sets Handler name of the OnActionSuccess event
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>OnActionSuccess</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>OnActionSuccess</b>
+            property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel&lt;order&gt; gridModel = new GridPropertiesModel&lt;order&gt;();
+            gridModel.GridEvents.OnActionSuccess = &quot;OnGridActionSuccess&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridEvents.OnActionComplete">
+            <summary>
+            Gets or sets Handler name of the OnActionComplete event
+            </summary>
+            <value>
+            String represents the Hanlder name for <b>OnActionComplete</b>
+            </value>
+            <example>
+            The following example demonstrates how to use <b>OnActionComplete</b>
+            property 
+            <para></para>
+            <code lang="C#">GridPropertiesModel&lt;order&gt; gridModel = new GridPropertiesModel&lt;order&gt;();
+            gridModel.GridEvents.OnActionComplete = &quot;OnGridActionComplete&quot;;</code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.#ctor">
+            <summary>
+            Creates a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1"/>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.ColumnDelegate">
+            <summary>
+            Delegate that will be invoked on each item in the in the datasource in order to obtain the current item's value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.MappingName">
+             <summary>
+            Gets or sets name of the column
+             </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.Format">
+             <summary>
+            Gets or sets Custom format for the column.
+             </summary>        
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.HeaderText">
+            <summary>
+            Gets or sets HeadetText displayed on the column header.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.CssClass">
+            <summary>
+            Gets or sets CssClass for the column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.Width">
+            <summary>
+            Gets or sets Width for the column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.Visible">
+            <summary>
+            Gets or sets visibility for the column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.AllowSorting">
+            <summary>
+            Enables or disables sorting the column. All columns are sortable by default in sorting mode.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridColumn`1.AllowFilter">
+            <summary>
+            Enables or disables filtering the column. All columns are filterable by default in filtering mode.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGrid`1">
+            <summary>
+            Displays the values of a data source in a table where each column represents a
+            field and each row represents a record. The <b>MobGrid</b> control allows you to
+            page, sort and group.  
+            </summary>
+            <remarks>
+            <para>The <b>MobGrid</b> control is used to display the values of a data source in
+            a table. Each column represents a field, while each row represents a record. The
+            <b>MobGrid</b> control supports the following features:</para>
+            <para></para>
+            <para>    </para>
+            <para>      Binding to any kind of IEnumerable  data source.</para>
+            <para>    </para>
+            <para>      Built-in sorting capabilities.</para>
+            <para></para>
+            <para>      Built-in paging capabilities.</para>
+            <para></para>
+            <para>      Built-in grouping capabilities.</para>
+            <para></para>   
+            <para>      Built-in row selection capabilities.</para>
+            <para></para>
+            <para>      Built-in Template Columns capabilities.</para>
+            <para></para>
+            <para>      Built-in support for JSON Mode for paging and sorting, in which user
+            can handle all the mentioned operations. </para>
+            <para></para>
+            <para>      Built-in support for column customization.</para>
+            <para>       </para>
+            </remarks>
+            <example>
+            The following code example demonstrates how to use the constructor to
+            dynamically add a <b>MobGrid</b> control to a page. 
+            <para></para>
+            <para>//// Create a new MobGrid object. </para>
+            <para>MobGrid grid = new MobGrid();</para>
+            <para></para>
+            <para>////Set the MobGrid object's properties.</para>
+            <para>grid.ID = &quot;CodeBehindGrid&quot;;</para>
+            <para>grid.MobGridModel = model;</para>
+            <para>//// Add the MobGrid object to the Controls collection</para>
+            <para>//// of the PlaceHolder control.</para>
+            <para>GridViewPlaceHolder.Controls.Add(grid);</para>
+            </example>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridBase`1">
+            <summary>
+            MobGrid Component Base Class
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridBase`1.#ctor(System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.GridBase`1"/> class.
+            </summary>
+            <param name="helper">The helper.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridBase`1.Render">
+            <summary>
+            Renders this instance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridBase`1.HtmlHelper">
+            <summary>
+            Gets or sets the HTML helper.
+            </summary>
+            <value>The HTML helper.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridBase`1.ViewContext">
+            <summary>
+            Gets the view context.
+            </summary>
+            <value>The view context.</value>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.#ctor(System.String,Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel{`0},System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the MobGrid class
+            </summary>
+            <remarks>
+            Use this constructor to initialize a new instance of the <b>MobGrid</b> class. To
+            dynamically add a <b>MobGrid</b> control to a page, create a new <b>MobGrid</b>
+            object, set its properties, and then add it to the some Place Holder.
+            </remarks>
+            <example>
+            The following code example demonstrates how to use the constructor to
+            dynamically add a <b>MobGrid</b> control to a page. 
+            <para></para>
+            <code lang="C#">//// Create a new MobGrid object. 
+            MobGrid grid = new MobGrid();</code>
+            <para></para>
+            <para></para>////Set the MobGrid object's properties.
+            <para></para>grid.ID = &quot;CodeBehindGrid&quot;;
+            <para></para>grid.MobGridModel = model;
+            <para></para>//// Add the MobGrid object to the Controls collection
+            <para></para>//// of the PlaceHolder control.
+            <para></para>GridViewPlaceHolder.Controls.Add(grid);
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.#ctor(System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.MobGrid`1"/> class.
+            </summary>
+            <param name="helper">The helper.</param>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGrid`1.m_id">
+            <summary>
+            Stored grid id;
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGrid`1.gridModel">
+            <summary>
+            MobGrid model object instance
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGrid`1.render">
+            <summary>
+            GridRenderer object instance
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGrid`1.filterRender">
+            <summary>
+            Grid Filter Render object instance
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGrid`1.SortColumns">
+            <summary>
+            Array of sorted column name at initial load
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGrid`1.SortDirections">
+            <summary>
+            Array of sorted Directions for sorted columns at initial load
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.RegisterResource">
+            <summary>
+            All resources are added here 
+            </summary>        
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.CreateScriptDescriptor">
+            <summary>
+            All the client side  properties are added here 
+            </summary>       
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.InitializeColumns">
+            <summary>
+            Initializes the columns.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.AddInitialFiltering">
+            <summary>
+            Adds the initial filtering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.InitializeFiltering(Syncfusion.Mobile.Shared.MVC.Html.HtmlTag)">
+            <summary>
+            Initializes the filtering.
+            </summary>
+            <param name="grid">The grid.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.Render(System.Web.UI.HtmlTextWriter)">
+            <summary>
+            Adds initial sorted columns at initial load
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.Render">
+            <summary>
+            Renders this instance.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.SetColumns">
+            <summary>
+            Renders this instance.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGrid`1.AddInitialSortedColumns">
+            <summary>
+            Adds initial sorted columns at initial load
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.ID">
+            <summary>
+            Gets or sets <b>ID</b> of the <b>MobGrid </b>control.
+            </summary>
+            <remarks>
+            This property is used to access the <b>MobGrid</b> control uniquely
+            </remarks>
+            <value>
+            A string that represents the <b>ID</b> of the <b>MobGrid </b>control.
+            </value>
+            <example>
+            The following code example demonstrates how to use the ID property 
+            <para></para>
+            <code lang="C#">MobGrid grid = new MobGrid();
+            grid.ID = &quot;EmployeeGrid;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.Datasource">
+            <summary>
+            Gets or sets the datasource.
+            </summary>
+            <value>The datasource.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.GridServerActionMapper">
+            <summary>
+            Gets or sets the grid server action mapper.
+            </summary>
+            <value>The grid server action mapper.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.GridJSONActionMapper">
+            <summary>
+            Gets or sets the grid JSON action mapper.
+            </summary>
+            <value>The grid JSON action mapper.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.MobGridModel">
+            <summary>
+            Gets or sets MobGridPropertiesModel object which holds all properties and events of the <b>MobGrid
+            </b>control
+            </summary>
+            <remarks>
+            This property contains all the properties and events of the <b>MobGrid</b> control.
+            </remarks>
+            <value>
+            Object represents the all properties and events of the <b>MobGrid </b>control
+            </value>
+            <example>
+            The following code example demonstrates how to use the <b>MobGridModel</b> property
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel =new MobGridPropertiesModel();
+            MobGrid grid = new MobGrid();
+            grid.MobGridModel = gridModel;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.PrimaryKeyValues">
+            <summary>
+            Gets or sets the primary key values.
+            </summary>
+            <value>The primary key values.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGrid`1.ViewContext">
+            <summary>
+            Gets or sets the view context.
+            </summary>
+            <value>The view context.</value>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.Datasource(System.Collections.Generic.IEnumerable{`0})">
+            <summary>
+            Gets or sets Datasource
+            </summary>
+            <param name="datasource"></param>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.Datasource(System.Collections.IEnumerable)">
+            <summary>
+            Gets or sets Datasource
+            </summary>
+            <param name="datasource"></param>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.EnablePaging">
+            <summary>
+            Sets EnablePaging as enabled.
+            </summary>      
+            <value>
+            true if the <b>AllowPaging </b>feature is enabled; otherwise,
+            true. The default is true.
+            </value>
+            <example>
+            Html.Grid("grid").EnablePaging()
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.EnableFiltering">
+            <summary>
+            Sets EnableFiltering as enabled.
+            </summary>      
+            <value>
+            true if the <b>AllowFiltering</b>feature is enabled; otherwise,
+            true. The default is true.
+            </value>
+            /// <example>
+            Html.Grid("grid").EnableFiltering()
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.Filtering(System.Action{Syncfusion.Mobile.Grid.MVC.GridFilterBuilder{`0}})">
+            <summary>
+            Sets Filtering for Grid
+            </summary>  
+            <example>
+            Html.Grid("grid").Filtering(filer=>{ filter.AllowFiltering(true)})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.PageSettings(System.Action{Syncfusion.Mobile.Grid.MVC.PageBuilder})">
+            <summary>
+            Sets PageSettings for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").PageSettings(page=>{page.AllowPaging(true)})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.AllowSelection(System.Boolean)">
+            <summary>
+            Sets AllowSelection for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").AllowSelection(true)
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.EnableSorting">
+            <summary>
+            Sets EnableSorting for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").EnableSorting()
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.QueryCellInfo(System.Action{Syncfusion.Mobile.Grid.MVC.GridTableCell{`0}})">
+            <summary>
+            Sets QueryCellInfo action method for Grid
+            </summary>
+            <example>
+            Html.Grid("grid")..QueryCellInfo(cell=> {})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.ConditionalFormats(System.Action{Syncfusion.Mobile.Grid.MVC.MobGridCondtionalFormatBuilder{`0}})">
+            <summary>
+            Sets ConditionalFormats action method for Grid
+            </summary>
+            <example>
+            Html.Grid("grid")..ConditionalFormats(cell=> {})
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.Caption(System.String)">
+            <summary>
+            Sets Caption for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").Caption("OrderGrid")
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RenderMode(Syncfusion.Mobile.Shared.MVC.RenderMode)">
+            <summary>
+            Sets the render mode
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.AutoFormat(Syncfusion.Mobile.Shared.MVC.MobSkins)">
+            <summary>
+            Sets AutoFormat for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").AutoFormat(MobSkins.DarkNight)
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.Android(System.Action{Syncfusion.Mobile.Grid.MVC.GridAndroidBuilder{`0}})">
+            <summary>
+            Sets the Android specific properties
+            </summary>       
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.ShowCaption(System.Boolean)">
+            <summary>
+            Sets ShowCaption for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ShowCaption(true)
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.Events(System.Action{Syncfusion.Mobile.Grid.MVC.GridEventsBuilder{`0}})">
+            <summary>
+            Sets ClientSideEvents for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ClientSideEvents(evnt=>{evnt.OnLoad("load")});
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.ActionMode(Syncfusion.Mobile.Grid.MVC.MobActionMode)">
+            <summary>
+            Sets ActionMode for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").ActionMode(MobActionMode.Server)
+            </example> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.Object)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="routeValues">The route values.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.Web.Routing.RouteValueDictionary)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="routeValues">The route values.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.String)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="controllerName">Name of the controller.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.String,System.Object)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="controllerName">Name of the controller.</param>
+            <param name="routeValues">The route values.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.String,System.Web.Routing.RouteValueDictionary)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="controllerName">Name of the controller.</param>
+            <param name="routeValues">The route values.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.String,System.Object,System.String)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="controllerName">Name of the controller.</param>
+            <param name="routeValues">The route values.</param>
+            <param name="protocol">The protocol.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.RequestMapper(System.String,System.String,System.Web.Routing.RouteValueDictionary,System.String,System.String)">
+            <summary>
+            Requests the mapper.
+            </summary>
+            <param name="actionName">Name of the action.</param>
+            <param name="controllerName">Name of the controller.</param>
+            <param name="routeValues">The route values.</param>
+            <param name="protocol">The protocol.</param>
+            <param name="hostName">Name of the host.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.SortSettings(System.Action{Syncfusion.Mobile.Grid.MVC.SortingBuilder{`0}})">
+            <summary>
+            Sets SortSettings for Grid
+            </summary>
+            <example>
+            Html.Grid("grid").SortSettings(sort=>{sort.AllowSorting(true)})
+            </example> 
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridBuilder`1.ViewContext">
+            <summary>
+            Gets or sets the view context 
+            </summary>
+            <value>view context.</value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.AndroidGridModel">
+            <summary>
+            Specifies the android grid specific properties.
+            </summary> 
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.AndroidGridModel.Mode">
+            <summary>
+            Gets or sets the android grid mode.
+            </summary> 
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridAndroidBuilder`1">
+            <summary>
+            Specifies the android grid specific properties.
+            </summary> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridAndroidBuilder`1.Mode(Syncfusion.Mobile.Shared.MVC.AndroidMode)">
+            <summary>
+            Gets or sets the android grid mode.
+            </summary> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridExtensions.Grid``1(Syncfusion.Mobile.Shared.MVC.ComponentFactory,System.String,Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel{``0})">
+            <summary>
+            Extetension method of a HtmlHelper. Initially MobGrid is Generated by this method
+            </summary>
+            <remarks>
+            Used  to Render the MobGrid.
+            </remarks>
+            <param name="html">Extension for html</param>
+            <param name="name">Id of the Mvc grid</param>
+            <param name="gridModel">Contains all the properties of the MobGrid</param>
+            <example>
+            The following exmaple demonstrates how to use  <b>MobGrid</b> method 
+            <para></para>
+            <code> &lt;%Html.MobGrid(&quot;MvcGridServerMode&quot;,
+             new GridModelProperties()
+                        {
+                            DataSource = SqlCE.Orders.Skip(0).Take(30),
+                            SkinName = &quot;Syncfusion-MobGrid-Office2007Black&quot;,
+                            ActionMode = &quot;Server&quot;,
+                            Caption = &quot;Orders&quot;
+                        };
+            );%&gt;</code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridExtensions.Grid``1(Syncfusion.Mobile.Shared.MVC.ComponentFactory,System.String)">
+            <summary>
+            Extetension method of a HtmlHelper. Initially MobGrid is Generated by this method
+            </summary>
+            <remarks>
+            Used  to Render the MobGrid.
+            </remarks>
+            <param name="html">Extension for html</param>
+            <param name="name">Id of the Mvc grid</param>
+            <param name="gridModel">Contains all the properties of the MobGrid</param>
+            <returns>MobGrid Builder object</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridFiltering.FilterDescriptors">
+            <summary>
+            Gets or sets a value indicating whether the filter msg status bar is shown or not when filter mode is set to filterbar..
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridFiltersRenderer`1">
+            <summary>
+            Provides methods for renders the filter elements
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridPager`1.HtmlHelper">
+            <summary>
+            Gets or sets the HTML helper.
+            </summary>
+            <value>The HTML helper.</value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1">
+            <summary>
+            Contains all properties and Events of the <b>MobGrid</b> control.
+            </summary>
+            <remarks>
+            <list type="bullet">
+            <item>
+            <description>Contains all properties and Events of the <b>MobGrid</b> control.
+            </description></item>
+            <item>
+            <description></description></item>
+            <item>
+            <description>Contains <b>QueryCellInfo </b>action for Cell
+            Customization.</description></item>
+            <item>
+            <description></description></item>
+            <item>
+            <description>Contains <b>TableDescriptor</b> property which returns
+            <b>TableDescriptor</b> object, it  maintains the table schema
+            information.</description></item>
+            <item>
+            <description><b>MobGrid </b>control has  model property, it must be set to render
+            the MobGrid</description></item></list>
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.#ctor">
+            <summary>
+            Initializes a new instance of the Model class.
+            </summary>
+            <example>
+            The following code example demonstrates how to use the constructor to 
+            <para> add a &lt;b&gt;MobGrid&lt;/b&gt; control. </para>
+            <para></para>
+            <para><c> ////Create a new &lt;b&gt;Model&lt;/b </c><code lang="C#">object.</code></para>
+            <para></para>
+            <para><code lang="C#"> MobGridPropertiesModel gridModel = new MobGridPropertiesModel();</code></para>
+            <para></para>
+            <para> <c>////Set the &lt;b&gt;Model&lt;/b&gt; object's properties.  </c></para>
+            <code lang="C#"> gridModel.DataSource =SqlCE.Orders.Skip(0).Take(20),
+             gridModel.SkinName =&quot;Syncfusion-MobGrid-Office2007Black&quot;,
+             gridModel.ActionMode = &quot;Server&quot;,
+             gridModel.Caption = &quot;Orders&quot;,
+             gridModel.HeaderText = { &quot;Order ID&quot;}</code>
+            <para></para>
+            <para></para> <c>//// store the <b>Model </b>object in view data in order to access it in View. </c>
+            <para>  <code lang="C#">ViewData[&quot;MobGridModel&quot;] = gridModel;</code>
+            </para>
+            <para></para>
+            <para><c>////This following code example from Corresponding view  Generated the ///<b>MobGrid</b> control.</c></para>
+            <para></para>
+            <para> <c>&lt;%Html.MobGrid(&quot;MvcGridServerMode&quot;, &quot;MobGridModel&quot;); %&gt;</c></para>
+            </example>
+        </member>
+        <!-- Badly formed XML comment ignored for member "F:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1._renderMode" -->
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.allowSelection">
+            <summary>
+            Stores AllowSelection
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.enableOnDemand">
+            <summary>
+            EnableOnDemand field
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.AllowColumnSelection">
+            <summary>
+            gets or sets whether Column selection need or not
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.QueryParam">
+            <summary>
+            Gets or sets a value QueryParam for Grid Action .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.ActionMode">
+            <summary>
+            Gets or sets Action Mode of the <b>Grid </b>control
+            </summary>
+            <remarks>
+            <b>ActionMode</b> property specifies the operation mode of the <b>Grid</b>
+            Control
+            </remarks>
+            <value>
+            String represents whether Server mode or JSON mode. Default mode is Server.
+            </value>
+            <example>
+            The following example demonstrates how to use <b>ActionMode</b> property to JSON
+            Mode.
+            <para></para>
+            <para></para>MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            <para></para>gridModel.ActionMode = &quot;JSON&quot;;
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.Events">
+            <summary>
+            contains list of client side events
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.DataSource">
+            <summary>
+            Gets or sets DataSource for the <b>MobGrid</b> control
+            </summary>
+            <remarks>
+            <b>MobGrid </b>control supports any kind of IEnumerable <b>DataSource. </b>
+            </remarks>
+            <value>
+            <b>DataSource</b> object that contains a collection of objects that represent
+            the rows of the <b>MobGrid</b> control.
+            </value>
+            <example>
+            The following code example demonstrates how to use the DataSource property 
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.DataSource = &quot;new EmployeeDataSource().Employee&quot;;</code>
+            </example>        
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.SortDescriptors">
+            <summary>
+            Gets or sets SortDescriptors With Direction
+            </summary>
+            <remarks>
+            contains all sorted column and corresponding directions
+            </remarks>
+            <value>
+            Dictionary Represents collection of sorted columns and its direction
+            </value>
+            <example>
+            The following example demonstrates how to use <b>SortedColumns</b> property 
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.SortedColumns.Add(&quot;CustomerName&quot;,
+            System.ComponentModel.ListSortDirection.Descending);</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.AllowSelection">
+            <summary>
+            Gets or sets a value indicating whether selection is enabled.
+            </summary>
+            <remarks>
+            To Enable Selection Set <b>AllowSelection</b> property to true. 
+            <para></para>
+            <para>Columns can be selected by double-clicking their headers.</para>
+            <para></para>
+            <para>Rows can be selected either by clicking the row-header or any cell of the
+            row.</para>
+            <para></para>
+            <para>The whole grid can be selected by clicking the cell at upper-left corner
+            of the grid.</para>
+            <para></para>
+            <para>The ESC key is used to clear the selection.</para>
+            <para></para>
+            <para>Use SHIFT+ Arrow keys for continuous selection of consecutive rows for
+            multiple selection.</para>
+            <para></para>
+            <para>Press the CTRL key and left-click to select random rows for multiple
+            selection.</para>
+            </remarks>
+            <value>
+            true if the selection feature is enabled; otherwise, false. The default is
+            true.
+            </value>
+            <example>
+            The following code example demonstrates how to use the AllowSelection property
+            to enable the selection feature in the <b>Grid</b> control. 
+            <para></para>
+            <code lang="C#">GridPropertiesModel gridModel = new GridPropertiesModel();
+            gridModel.AllowSelection = true;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.Caption">
+            <summary>
+            Gets or sets the text to render in the caption row of the <b>MobGrid </b>control.
+            </summary>
+            <remarks>
+            Use the Caption property to specify the text to render in an HTML caption
+            element in a <b>MobGrid</b> control
+            </remarks>
+            <value>
+            A string that represents the text to render in an HTML caption row in a <b>MobGrid
+            </b>control. The default value is data source name and total number of records.
+            </value>
+            <example>
+            The following example demonstrates how to use <b>Caption</b> property.
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.Caption = &quot;Orders Table&quot;;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.CaptionText">
+            <summary>
+            Gets or sets control the caption text displayed.
+            <remarks>
+            Use the CaptionText property to specify the captionFormats to render in an HTML caption       
+            </remarks>
+            <value>
+            Default Value is "{Caption} : {TotalRecordCount} Items"
+            </value>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.EmptyText">
+            <summary>
+            Get or set the Empty text when the datasource is null 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.AllowSorting">
+            <summary>
+            Gets or sets a value indicating whether the <b>AllowSorting</b> is enabled
+            </summary>
+            <remarks>
+            <para>MobGrid data can be sorted in ascending or descending order of values.</para>
+            <para></para>
+            <para>To enable sorting, set the AllowSorting property to true. </para>
+            <para></para>
+            <para>Select a column header to initiate a sort operation.</para>
+            <para></para>
+            <para>The first sort operation sorts the selected column values in ascending
+            order.</para>
+            <para></para>
+            <para>The second sort operation sorts the selected column values in descending
+            order.</para>
+            <para></para>
+            <para>All subsequent sort operations will toggle the sort direction between
+            ascending and descending.  </para>
+            </remarks>
+            <value>
+            true if the sorting feature is enabled; otherwise, false. The default is false.
+            </value>
+            <example>
+            The following code example demonstrates how to use the <b>AllowSorting</b>
+            property to enable the sorting feature in the <b>MobGrid</b> control.
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.AllowSorting = true;</code>
+            </example>
+            <seealso cref="!:Syncfusion.Mvc.MobGrid.Model.AllowMultiSorting">AllowMultiSorting</seealso>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.AllowMultiSorting">
+            <summary>
+            Gets or sets a value indicating whether <b>MultiColumnSorting</b> is enabled.
+            </summary>
+            <remarks>
+            To enable Sorting of more than one columns set<b> AllowMultisorting </b>property
+            to true. 
+            <para></para>
+            <para>MobGrid data can be sorted in ascending or descending order of values.</para>
+            <para></para>
+            <para>Select a column header to initiate a sort operation.</para>
+            <para></para>
+            <para>The first sort operation sorts the selected column values in ascending
+            order.</para>
+            <para></para>
+            <para>The second sort operation sorts the selected column values in descending
+            order.</para>
+            <para></para>
+            <para>All subsequent sort operations will toggle the sort direction between
+            ascending and descending.  </para>
+            <para></para>
+            <para>Multi column sorting can be performed by pressing the <b>CTRL</b> key and
+            selecting the required column for sorting.</para>
+            </remarks>
+            <value>
+            true if the sorting feature is enabled; otherwise, false. The default is false.
+            </value>
+            <example>
+            The following code example demonstrates how to use the <b>AllowMultiSorting</b>
+            property to enable the Muliple columns sorting feature in the
+            <b>MobGrid</b> control. 
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.AllowMultiSorting = true;</code>
+            </example>
+            <seealso cref="!:Syncfusion.Mvc.MobGrid.Model.AllowSorting">AllowSorting</seealso>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.ShowCaption">
+            <summary>
+            Gets or sets a value indicating whether caption row is <b>displayed</b> in the
+            MobGrid control.
+            </summary>
+            <remarks>
+            Use the ShowCaption property to specify whether a <b>MobGrid</b> control displays
+            the Caption row.
+            </remarks>
+            <value>
+            true to display the header row; otherwise, false. The default is true.
+            </value>
+            <example>
+            The following code example demonstrates how to use the <b>ShowCaption</b>
+            property to display the header row in a <b>MobGrid</b> control. 
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.ShowCaption = true;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.PageSize">
+            <summary>
+            Gets or sets the number of records to display on a page in a <b>MobGrid</b> control
+            </summary>
+            <remarks>
+            When the paging feature is enabled (by setting the AllowPaging property to
+            true), use the PageSize property to specify the number of records to display on
+            a single page.
+            </remarks>
+            <value>
+            The number of rows to display on a single page. The default is 12.
+            </value>
+            <example>
+            The following code example demonstrates how to use the PageSize property to
+            display 20  records at a time in a <b>MobGrid</b> control 
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.AllowPaging = true;
+            gridModel.PageCount = 8;
+            gridModel.PageSize = 20;</code>
+            </example>
+            <seealso cref="!:Syncfusion.Mvc.MobGrid.Model.PageCount">PageSize.</seealso>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.PageCount">
+            <summary>
+            Gets or sets  number of pages displayed in pager bar
+            </summary>
+            <remarks>
+            When the paging feature is enabled (by setting the AllowPaging property to
+            true), use the PageCount property to determine the number of pages displayed on
+            the pager
+            </remarks>
+            <value>
+            No of pages displayed on the pager. Default is 10.
+            </value>
+            <example>
+            The following code example demonstrates how to use the PageCount property in
+            the <b>MobGrid</b> control.
+             <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.AllowPaging = true;
+            gridModel.PageCount = 12;
+            gridModel.PageSize = 10;</code>
+            </example>
+            <seealso cref="!:Syncfusion.Mvc.MobGrid.Model.PageSize">PageSize</seealso>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.AllowPaging">
+            <summary>
+            Gets or sets a value indicating whether the paging feature is enabled.
+            </summary>
+            <remarks>
+            Instead of displaying all the records in the data source at the same time, the
+            <b>MobGrid</b> control can automatically break the records up into pages. The
+            paging feature can be used with any data source object. 
+            <para></para>
+            <para>To enable the paging feature, set the AllowPaging property to true. By
+            default, the <b>MobGrid</b> control displays 10 records on a page at a time. You
+            can change the number of records displayed on a page by setting the PageSize
+            property. To determine the total number of pages required to display the data
+            source contents, use the PageCount property. </para>
+            <para></para>
+            <para>When paging is enabled, an additional row called the pager is
+            automatically displayed at the bottom of the the <b>MobGrid</b> control. The pager
+            row contains various options that allow the user to navigate to the other
+            pages.</para>
+            </remarks>
+            <value>
+            true if the paging feature is enabled; otherwise, false. The default is false.
+            </value>
+            <example>
+            The following code example demonstrates how to use the AllowPaging property to
+            enable the paging feature in the <b>MobGrid</b> control.
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.AllowPaging = true;
+            gridModel.PageCount = 8;
+            gridModel.PageSize = 12;</code>
+            </example>
+            <seealso cref="!:Syncfusion.Mvc.MobGrid.Model.PageSize">PageSize</seealso>
+            <seealso cref="!:Syncfusion.Mvc.MobGrid.Model.PageCount">PageCount</seealso>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.CurrentPage">
+            <summary>
+            Sets the CurrentPage
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.TotalRecordsCount">
+            <summary>
+            Gets or sets TotalRecordsCount
+            </summary>
+            <remarks>
+            Gets<b> TotalRecordsCount </b>in the current data source binded in the
+            <b>MobGrid</b> control
+            </remarks>
+            <value>
+            Integer value represents total number of records in the current DataSource
+            </value>
+            <example>
+            The following example shows how to use the <b>TotalRecordsCount </b>property
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            int count = gridModel.TotalRecordsCount;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.ConditionalFormats">
+            <summary>
+            A collection from <see ref="MobGridConditionalFormatDescriptor"/> that defines 
+            conditional formats for grid
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel`1.HasConditionalFormats">
+            <summary>
+            Indicates the grid has ConditionalFormats
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1">
+            <summary>
+            Provides methods for Renders the Grid contents
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.#ctor(System.String,Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel{`0},System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1"/> class.
+            </summary>
+            <param name="Id">The id.</param>
+            <param name="gridmodel">The gridmodel.</param>
+            <param name="helper">The helper.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.#ctor(System.String,Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel{`0})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1"/> class.
+            </summary>
+            <param name="Id">The id.</param>
+            <param name="gridmodel">The gridmodel.</param>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.grid">
+            <summary>
+            Stores the Grid tag
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.engine">
+            <summary>
+            GridDataEngine object instance
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.attributes">
+            <summary>
+            Used to set the attributes in querycell info event
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.GenerateGroupingTable(System.Boolean)">
+            <summary>
+            Generates the grouping table.
+            </summary>
+            <param name="isHeaderRequired">if set to <c>true</c> [is header required].</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.Render">
+            <summary>
+            Renders this instance.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.RenderFilterChoiceTemplate">
+            <summary>
+            Renders the json template for filter choice.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.RenderCaption">
+            <summary>
+            Renders the caption.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.RenderAjaxLoader">
+            <summary>
+            Render ajax loader element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.RenderFooterFilterOption">
+            <summary>
+            Rendering the filter options.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.RenderFooter">
+            <summary>
+            Rendering the grid footer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.RenderPager">
+            <summary>
+            Rendering the pager bar.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.PrimaryKeyValues">
+            <summary>
+            Gets or sets the primary key values.
+            </summary>
+            <value>The primary key values.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.GridModel">
+            <summary>
+            Gets or sets the grid model.
+            </summary>
+            <value>The grid model.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.HtmlHelper">
+            <summary>
+            Gets or sets the HTML helper.
+            </summary>
+            <value>The HTML helper.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.ItemProperties">
+            <summary>
+            property descriptor collection
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.GridID">
+            <summary>
+            Gets or sets the grid ID.
+            </summary>
+            <value>The grid ID.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.DataSource">
+            <summary>
+            Gets or sets the data source.
+            </summary>
+            <value>The data source.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.DataEngine">
+            <summary>
+            Gets or sets the data engine.
+            </summary>
+            <value>The data engine.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.MobGridRenderer`1.GridCss">
+            <summary>
+            Gets the grid CSS.
+            </summary>
+            <value>The grid CSS.</value>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.PageSettings.pageSize">
+            <summary>
+            Specifies the default Page Size 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.PageSettings.showInfo">
+            <summary>
+            Specifies whether the pager information is displayed or not.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.PageSettings.textboxWidth">
+            <summary>
+            Specifies the width of the textbox in manual pager
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.PageSettings.pageCount">
+            <summary>
+            Specifies the default vaule of the PageCount
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.PageSettings.ShowPager">
+            <summary>
+            Gets or sets a value indicating whether pager should be shown or not.
+            </summary>
+            <example>
+            The following code example demonstrates how to use the ShowPager property
+            to show the pager in the <b>Grid</b> control. 
+            <para></para>
+            <code lang="C#">MobGridPropertiesModel gridModel = new MobGridPropertiesModel();
+            gridModel.ShowPager = true;</code>
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.PageSettings.CurrentPage">
+            <summary>
+            Sets the CurrentPage
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.PageSettings.CurrentIndex">
+            <summary>
+            Gets or sets the CurrentIndex
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1">
+            <summary>
+            Provides methods for to process the grid data source.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.groupKey">
+            <summary>
+            Used to set the group key and group level which is used in retriveing the group caption count
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.#ctor(Syncfusion.Mobile.Grid.MVC.MobGridPropertiesModel{`0})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1"/> class.
+            </summary>
+            <param name="gridModel">The grid model.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.RefreshDataEngine">
+            <summary>
+            Refreshes the data engine.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.IterateGroups(Syncfusion.Linq.GroupResult,Syncfusion.Mobile.Grid.MVC.Group{`0})">
+            <summary>
+            Iterates the groups.
+            </summary>
+            <param name="query">The query.</param>
+            <param name="group">The group.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.CreateRecord(System.Collections.Generic.IEnumerable{`0},System.Collections.Generic.List{Syncfusion.Mobile.Grid.MVC.Record{`0}})">
+            <summary>
+            Creates the record.
+            </summary>
+            <param name="source">The source.</param>
+            <param name="records">The records.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.EnsureDatasource">
+            <summary>
+            Ensures the datasource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.ItemProperties">
+            <summary>
+            Gets or sets the Property descriptor collection for the data source
+            </summary>
+            <value>The item properties.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.GridModel">
+            <summary>
+            Gets or sets the grid model.
+            </summary>
+            <value>The grid model.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.TotalRecordsCount">
+            <summary>
+            Gets the total record count.
+            </summary>
+            <value>The total record count.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.Records">
+            <summary>
+            Gets or sets the records.
+            </summary>
+            <value>The records.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.Groups">
+            <summary>
+            Gets the groups.
+            </summary>
+            <value>The groups.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.DisplayElements">
+            <summary>
+            Gets the display elements.
+            </summary>
+            <value>The display elements.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.DataSource">
+            <summary>
+            Gets or sets the data source.
+            </summary>
+            <value>The data source.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Grid.MVC.GridDataEngine`1.IsGrouped">
+            <summary>
+            Gets or sets a value indicating whether this instance is grouped.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is grouped; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobActionMode">
+            <summary>
+            This actionmode enumerable is used to set the ActionMode of the Grid
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobActionMode.Server">
+            <summary>
+            Specifies the ActionMode is server
+            </summary>        
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobActionMode.JSON">
+            <summary>
+            Specifies the ActionMode is JSON
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.FilterMode">
+            <summary>
+            Specifies the filter mode
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.FilterMode.FilterBar">
+            <summary>
+            Filtering can be done through filter bar by clicking the column header
+            </summary>        
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.FilterMode.Footer">
+            <summary>
+            Filtering can be done by clicking the filtering icon in the grid footer
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobRequestType">
+            <summary>
+            Specifies the  Request Type
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobRequestType.Paging">
+            <summary>
+            Paging Request
+            </summary>            
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobRequestType.Sorting">
+            <summary>
+            Sorting Request
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobRequestType.Refresh">
+            <summary>
+            Refresh Acton Request
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobRequestType.Filtering">
+            <summary>
+            Filtering Request
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobRequestType.FilterChoice">
+            <summary>
+            Filter choice request
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.SortType">
+            <summary>
+            Specifies the sort Type
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.SortType.Normal">
+            <summary>
+            Normal sorting (by clicking the column header)
+            </summary>            
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.SortType.Menu">
+            <summary>
+            Menu will shown on clicking column header for selecting the sorting order
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.NodeType">
+            <summary>
+            NodeType defined for Grid Rows
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.NodeType.GroupCaptionRow">
+            <summary>
+            Group Caption row
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.NodeType.RecordRow">
+            <summary>
+            Grid Record row
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.NodeType.AlternateRecordRow">
+            <summary>
+            Grid Alternate record row
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType">
+            <summary>
+            Defines cell types
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.TopLeftHeaderCell">
+            <summary>
+            The top-left header cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.RowHeaderCell">
+            <summary>
+            Any row header cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.ColumnHeaderCell">
+            <summary>
+            Column header cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.AlternateRecordFieldCell">
+            <summary>
+            Field cell in an alternate record row.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.AlternateRecordRowHeaderCell">
+            <summary>
+            Any header cell in an alternate record row.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.EmptyCell">
+            <summary>
+            Empty cell 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.RecordFieldCell">
+            <summary>
+            Field cell in a non-alternate record row.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridTableCellType.CaptionCell">
+            <summary>
+            Caption Cell
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.PredicateType">
+            <summary>
+            Predicate type defined for Filters.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.PredicateType.And">
+            <summary>
+            Does an AND operation on filters.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.PredicateType.Or">
+            <summary>
+            Does an OR operation on filters.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType">
+            <summary>
+            Specifies the type of condition to be used in Conditional Formatting.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType.Equals">
+            <summary>
+            Performs an Equals opertion on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType.NotEquals">
+            <summary>
+            Performs a NotEquals operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType.LessThan">
+            <summary>
+            Performs a LessThan operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType.LessThanOrEqual">
+            <summary>
+            Performs a LessThanOrEqual operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType.GreaterThan">
+            <summary>
+            Performs a GreatherThan operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.MobGridDataConditionType.GreaterThanOrEqual">
+            <summary>
+            Performs a GreaterThanOrEqual operation on the operands.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mobile.Grid.MVC.SortDirection">
+            <summary>
+            Specifies the sort direction
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.SortDirection.Ascending">
+            <summary>
+            Performs ascending sort
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.SortDirection.Descending">
+            <summary>
+            Performs descending sort
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Grid.MVC.SortDirection.ClearSorting">
+            <summary>
+            Clears sorting operation
+            </summary>
+        </member>
+    </members>
+</doc>

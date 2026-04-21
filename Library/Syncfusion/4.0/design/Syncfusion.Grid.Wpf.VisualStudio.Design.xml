@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Grid.Wpf.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.BasicProperties">
+            <summary>
+            Interaction logic for BasicProperties.xaml
+            </summary>
+            <summary>
+            BasicProperties
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.BasicProperties.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.ViewDesign">
+            <summary>
+            Interaction logic for UserControl1.xaml
+            </summary>
+            <summary>
+            ViewDesign
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.ViewDesign.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.VisibleColumn">
+            <summary>
+            Interaction logic for VisibleColumn.xaml
+            </summary>
+            <summary>
+            VisibleColumn
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.VisibleColumn.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.Window1">
+            <summary>
+            Interaction logic for Window1.xaml
+            </summary>
+            <summary>
+            Window1
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.Window1.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

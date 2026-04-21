@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.RichTextRibbon.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Windows.Tools.Controls.BorderThicknessComboBox.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Tools.Controls.HighlightColorPicker.ColorProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.HighlightColorPicker.DeclareClickEvents">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.HighlightColorPicker.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Tools.Controls.HighlightColorPicker.Color">
+            <summary>
+            Color Property of HighlightColorPicker
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Tools.Controls.RichTextRibbon.OnMyDataContextChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            
+            </summary>
+            <param name="e"></param>
+        </member>
+    </members>
+</doc>

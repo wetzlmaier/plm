@@ -1,0 +1,553 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="EntityWithBezeichnungBezeichnungLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="EntityWithBezeichnungBezeichnungRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="AnweisungDauerRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AnweisungKostenRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AnweisungTextRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="NotizTextRequired" xml:space="preserve">
+    <value>'Text' ist erforderlich.</value>
+  </data>
+  <data name="ProduktversionKommentarRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="ProduktversionNummerRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AnweisungProduktionsmethodeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AnweisungReihenfolgeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AuspraegungLaengeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AuspraegungLaengeRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="AuspraegungReihenfolgeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="AuspraegungReihenfolgeRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BauteilVerwendungMengeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="BauteilVerwendungRegelLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="BauteilVerwendungRegelRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BauteilEinzelpreisRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="BauteilSyncIdLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="BauteilSyncIdRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BenutzerNameLength" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="BenutzerNameRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BenutzerPasswortLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="BenutzerPasswortRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BeschraenkungDannLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="BeschraenkungDannRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BeschraenkungWennLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="BeschraenkungWennRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="ProduktGrundpreisRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="ProduktmerkmalLaengeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="ProduktmerkmalZuordnungReihenfolgeRange" xml:space="preserve">
+    <value>'{0}' muss größer oder gleich {1} sein.</value>
+  </data>
+  <data name="ProduktNummerLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="ProduktNummerRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="StatusverlaufKommentarRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BaugruppeVerwendungRegelLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+  <data name="BaugruppeVerwendungRegelRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="AnweisungAnweisungstypDisplayName" xml:space="preserve">
+    <value>Anweisungstyp</value>
+  </data>
+  <data name="AnweisungDauerDisplayName" xml:space="preserve">
+    <value>Dauer</value>
+  </data>
+  <data name="AnweisungDisplayName" xml:space="preserve">
+    <value>Anweisung</value>
+  </data>
+  <data name="AnweisungKostenDisplayName" xml:space="preserve">
+    <value>Kosten</value>
+  </data>
+  <data name="AnweisungNotizenDisplayName" xml:space="preserve">
+    <value>Notizen</value>
+  </data>
+  <data name="AnweisungstypDisplayName" xml:space="preserve">
+    <value>Anweisungstyp</value>
+  </data>
+  <data name="AnweisungTextDisplayName" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="ArbeitsplatzgruppeDisplayName" xml:space="preserve">
+    <value>Arbeitsplatzgruppe</value>
+  </data>
+  <data name="ArbeitsplatzgruppeProzessmoduleDisplayName" xml:space="preserve">
+    <value>Prozessmodule</value>
+  </data>
+  <data name="AuspraegungBildDisplayName" xml:space="preserve">
+    <value>Bild</value>
+  </data>
+  <data name="AuspraegungDisplayName" xml:space="preserve">
+    <value>Ausprägung</value>
+  </data>
+  <data name="AuspraegungProduktmerkmalDisplayName" xml:space="preserve">
+    <value>Produktmerkmal</value>
+  </data>
+  <data name="BaugruppeDisplayName" xml:space="preserve">
+    <value>Baugruppe</value>
+  </data>
+  <data name="BaugruppeVerwendungBaugruppeDisplayName" xml:space="preserve">
+    <value>Baugruppe</value>
+  </data>
+  <data name="BaugruppeVerwendungDisplayName" xml:space="preserve">
+    <value>BaugruppeVerwendung</value>
+  </data>
+  <data name="BaugruppeVerwendungProzessmodulDisplayName" xml:space="preserve">
+    <value>Prozessmodul</value>
+  </data>
+  <data name="BaugruppeVerwendungRegelDisplayName" xml:space="preserve">
+    <value>Regel</value>
+  </data>
+  <data name="BaumknotenAuspraegungDisplayName" xml:space="preserve">
+    <value>Auspraegung</value>
+  </data>
+  <data name="BaumknotenBaugruppeVerwendungDisplayName" xml:space="preserve">
+    <value>BaugruppeVerwendung</value>
+  </data>
+  <data name="BaumknotenBauteilVerwendungDisplayName" xml:space="preserve">
+    <value>BauteilVerwendung</value>
+  </data>
+  <data name="BaumknotenDisplayName" xml:space="preserve">
+    <value>Baumknoten</value>
+  </data>
+  <data name="BaumknotenElternKnotenDisplayName" xml:space="preserve">
+    <value>ElternKnoten</value>
+  </data>
+  <data name="BaumknotenKindKnotenDisplayName" xml:space="preserve">
+    <value>KindKnoten</value>
+  </data>
+  <data name="BaumknotenProduktDisplayName" xml:space="preserve">
+    <value>Produkt</value>
+  </data>
+  <data name="BaumknotenProduktmerkmalDisplayName" xml:space="preserve">
+    <value>Produktmerkmal</value>
+  </data>
+  <data name="BaumknotenProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="BaumknotenProzessmodulDisplayName" xml:space="preserve">
+    <value>Prozessmodul</value>
+  </data>
+  <data name="BauteilDisplayName" xml:space="preserve">
+    <value>Bauteil</value>
+  </data>
+  <data name="BauteilEinzelpreisDisplayName" xml:space="preserve">
+    <value>Einzelpreis</value>
+  </data>
+  <data name="BauteilSyncIdDisplayName" xml:space="preserve">
+    <value>SyncId</value>
+  </data>
+  <data name="BauteilVerwendungBauteilDisplayName" xml:space="preserve">
+    <value>Bauteil</value>
+  </data>
+  <data name="BauteilVerwendungDisplayName" xml:space="preserve">
+    <value>BauteilVerwendung</value>
+  </data>
+  <data name="BauteilVerwendungMengeDisplayName" xml:space="preserve">
+    <value>Menge</value>
+  </data>
+  <data name="BauteilVerwendungProzessmodulDisplayName" xml:space="preserve">
+    <value>Prozessmodul</value>
+  </data>
+  <data name="BauteilVerwendungRegelDisplayName" xml:space="preserve">
+    <value>Regel</value>
+  </data>
+  <data name="BenutzerDisplayName" xml:space="preserve">
+    <value>Benutzer</value>
+  </data>
+  <data name="BenutzerGesperrtDisplayName" xml:space="preserve">
+    <value>Gesperrt</value>
+  </data>
+  <data name="BenutzerNameDisplayName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="BenutzerPasswortDisplayName" xml:space="preserve">
+    <value>Passwort</value>
+  </data>
+  <data name="BeschraenkungDannDisplayName" xml:space="preserve">
+    <value>Dann</value>
+  </data>
+  <data name="BeschraenkungDisplayName" xml:space="preserve">
+    <value>Beschränkung</value>
+  </data>
+  <data name="BeschraenkungProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="BeschraenkungWennDisplayName" xml:space="preserve">
+    <value>Wenn</value>
+  </data>
+  <data name="BestellcodeDisplayName" xml:space="preserve">
+    <value>Bestellcode</value>
+  </data>
+  <data name="BestellcodeVarianteDisplayName" xml:space="preserve">
+    <value>Variante</value>
+  </data>
+  <data name="EntityWithBezeichnungBezeichnungDisplayName" xml:space="preserve">
+    <value>Bezeichnung</value>
+  </data>
+  <data name="MerkmalsgruppeDisplayName" xml:space="preserve">
+    <value>Merkmalsgruppe</value>
+  </data>
+  <data name="NotizAnweisungDisplayName" xml:space="preserve">
+    <value>Anweisung</value>
+  </data>
+  <data name="NotizDisplayName" xml:space="preserve">
+    <value>Notiz</value>
+  </data>
+  <data name="NotizTextDisplayName" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="ProduktDisplayName" xml:space="preserve">
+    <value>Produkt</value>
+  </data>
+  <data name="ProduktGrundpreisDisplayName" xml:space="preserve">
+    <value>Grundpreis</value>
+  </data>
+  <data name="ProduktgruppeDisplayName" xml:space="preserve">
+    <value>Produktgruppe</value>
+  </data>
+  <data name="ProduktmerkmalAuspraegungenDisplayName" xml:space="preserve">
+    <value>Ausprägungen</value>
+  </data>
+  <data name="ProduktmerkmalDisplayName" xml:space="preserve">
+    <value>Produktmerkmal</value>
+  </data>
+  <data name="ProduktmerkmalLaengeDisplayName" xml:space="preserve">
+    <value>Länge</value>
+  </data>
+  <data name="ProduktmerkmalMerkmalsgruppeDisplayName" xml:space="preserve">
+    <value>Merkmalsgruppe</value>
+  </data>
+  <data name="ProduktmerkmalZuordnungOptionalDisplayName" xml:space="preserve">
+    <value>Optional</value>
+  </data>
+  <data name="ProduktmerkmalZuordnungReihenfolgeDisplayName" xml:space="preserve">
+    <value>Reihenfolge</value>
+  </data>
+  <data name="ProduktNummerDisplayName" xml:space="preserve">
+    <value>Nummer</value>
+  </data>
+  <data name="ProduktProduktgruppeDisplayName" xml:space="preserve">
+    <value>Produktgruppe</value>
+  </data>
+  <data name="ProduktversionProduktmerkmalZuordnungenDisplayName" xml:space="preserve">
+    <value>Zugeordnete Produktmerkmale</value>
+  </data>
+  <data name="ProduktversionAuspraegungenDisplayName" xml:space="preserve">
+    <value>Ausprägungen</value>
+  </data>
+  <data name="ProduktversionBeschraenkungenDisplayName" xml:space="preserve">
+    <value>Beschränkungen</value>
+  </data>
+  <data name="ProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="ProduktversionKommentarDisplayName" xml:space="preserve">
+    <value>Kommentar</value>
+  </data>
+  <data name="ProduktversionNummerDisplayName" xml:space="preserve">
+    <value>Nummer</value>
+  </data>
+  <data name="ProduktversionProduktDisplayName" xml:space="preserve">
+    <value>Produkt</value>
+  </data>
+  <data name="ProduktversionZuordnungenDisplayName" xml:space="preserve">
+    <value>Zuordnungen</value>
+  </data>
+  <data name="ProzessmodulArbeitsplatzgruppeDisplayName" xml:space="preserve">
+    <value>Arbeitsplatzgruppe</value>
+  </data>
+  <data name="ProzessmodulDisplayName" xml:space="preserve">
+    <value>Prozessmodul</value>
+  </data>
+  <data name="StatusDisplayName" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusverlaufBenutzerDisplayName" xml:space="preserve">
+    <value>Benutzer</value>
+  </data>
+  <data name="StatusverlaufDatumDisplayName" xml:space="preserve">
+    <value>Datum</value>
+  </data>
+  <data name="StatusverlaufDisplayName" xml:space="preserve">
+    <value>Statusverlauf</value>
+  </data>
+  <data name="StatusverlaufKommentarDisplayName" xml:space="preserve">
+    <value>Kommentar</value>
+  </data>
+  <data name="StatusverlaufProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="StatusverlaufStatusDisplayName" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="VarianteAuspraegungenDisplayName" xml:space="preserve">
+    <value>Ausprägungen</value>
+  </data>
+  <data name="VarianteBenutzerDisplayName" xml:space="preserve">
+    <value>Benutzer</value>
+  </data>
+  <data name="VarianteBestellcodesDisplayName" xml:space="preserve">
+    <value>Bestellcodes</value>
+  </data>
+  <data name="VarianteDatumDisplayName" xml:space="preserve">
+    <value>Datum</value>
+  </data>
+  <data name="VarianteDisplayName" xml:space="preserve">
+    <value>Variante</value>
+  </data>
+  <data name="VarianteGenehmigtVonDisplayName" xml:space="preserve">
+    <value>GenehmigtVon</value>
+  </data>
+  <data name="VarianteKommentarDisplayName" xml:space="preserve">
+    <value>Kommentar</value>
+  </data>
+  <data name="VarianteProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="VarianteProduktversionDisplayName1" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="VarianteStatusDisplayName" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="AnweisungProduktionsmethodeDisplayName" xml:space="preserve">
+    <value>Produktionsmethode</value>
+  </data>
+  <data name="AnweisungProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="AnweisungProzessmodulDisplayName" xml:space="preserve">
+    <value>Prozessmodul</value>
+  </data>
+  <data name="AnweisungReihenfolgeDisplayName" xml:space="preserve">
+    <value>Reihenfolge</value>
+  </data>
+  <data name="BildProviderDatenDisplayName" xml:space="preserve">
+    <value>Daten</value>
+  </data>
+  <data name="BildProviderDatenRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="BildDisplayName" xml:space="preserve">
+    <value>Bild</value>
+  </data>
+  <data name="BildProviderImageDisplayName" xml:space="preserve">
+    <value>Bild</value>
+  </data>
+  <data name="BildProviderImageRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <data name="ProduktProduktversionenDisplayName" xml:space="preserve">
+    <value>Produktversionen</value>
+  </data>
+  <data name="ProduktversionStatusverlaufDisplayName" xml:space="preserve">
+    <value>Statusverlauf</value>
+  </data>
+  <data name="ProduktmerkmalZuordnungDisplayName" xml:space="preserve">
+    <value>ProduktmerkmalZuordnung</value>
+  </data>
+  <data name="ProduktmerkmalZuordnungProduktmerkmalDisplayName" xml:space="preserve">
+    <value>Produktmerkmal</value>
+  </data>
+  <data name="ProduktmerkmalZuordnungProduktversionDisplayName" xml:space="preserve">
+    <value>Produktversion</value>
+  </data>
+  <data name="AuspraegungBestellcodeDisplayName" xml:space="preserve">
+    <value>Bestellcode</value>
+  </data>
+  <data name="AuspraegungBestellcodeRequired" xml:space="preserve">
+    <value>'{0}' ist erforderlich.</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="InvalidImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\InvalidImage.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BeschraenkungVerknuepfungDisplayName" xml:space="preserve">
+    <value>Verknüpfung</value>
+  </data>
+  <data name="ProduktversionAnweisungenDisplayName" xml:space="preserve">
+    <value>Anweisungen</value>
+  </data>
+  <data name="AuspraegungBestellcodeLength" xml:space="preserve">
+    <value>'{0}' darf maximal {1} Zeichen lang sein.</value>
+  </data>
+</root>

@@ -1,0 +1,1670 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Tools.Wpf.Expression.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            AutoCompleteSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AutoCompleteSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxSmartTag">
+            <summary>
+            Interaction logic for TabSplitter.xaml
+            </summary>
+            <summary>
+            CheckListBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.CheckListBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.DockingSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            DockingSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.DockingSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.DocumentContainerSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            DocumentContainerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.DocumentContainerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            FontListComboBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListComboBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.FontListBoxAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.FontListBoxInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.FontListBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.FontListBoxSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            FontListBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.FontListBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.FontListBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GalleryAdornerProvider">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GalleryAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GallerySmartTag">
+            <summary>
+            Interaction logic for GallerySmartTag.xaml
+            </summary>
+            <summary>
+            GallerySmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GallerySmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GallerySmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupViewAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            GroupBarItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemSmartTag.SetGroupViewContent(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Sets the content of the group view.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            GroupBarSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.GroupBarSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarSmartTag.AddChildControls(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the child controls.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupBarSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemSmartTag">
+            <summary>
+            Interaction logic for GroupViewItemSmartTag.xaml
+            </summary>
+            <summary>
+            GroupViewItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.GroupViewSmartTag">
+            <summary>
+            Interaction logic for GroupViewSmartTag.xaml
+            </summary>
+            <summary>
+            GroupViewSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.GroupViewSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.GroupViewSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorSmartTag">
+            <summary>
+            Interaction logic for HierarchyNavigatorSmartTag.xaml
+            </summary>
+            
+            <summary>
+            HierarchyNavigatorSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.HierarchyNavigatorSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RangeSliderInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RangeSliderInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RangeSliderInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RangeSliderInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RangeSliderSmartTag">
+            <summary>
+            Interaction logic for RangeSliderSmartTag.xaml
+            </summary>
+            <summary>
+            RangeSliderSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RangeSliderSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.AppMenuAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AppMenuAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The ModelItem.</param>
+            <returns>It returns the SmartTagBase</returns>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AppMenuAdornerProvider.Deactivate">
+            <summary>
+            Called when an adorner provider is about to be discarded by the designer.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibboncomboboxAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibboncomboboxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonGalleryAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonGalleryAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonTabAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTabAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The ModelItem.</param>
+            <returns>It returns the SmartTagBase</returns>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTabAdornerProvider.Deactivate">
+            <summary>
+            Called when an adorner provider is about to be discarded by the designer.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonBarAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonBarAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.AppMenuSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            AppMenuSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AppMenuSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.AppMenuSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AppMenuSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AppMenuSmartTag.AddFooterItem(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the footer item.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.AppMenuSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonDropDownButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonDropDownButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonComboBoxSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonComboBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonComboBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonComboBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonComboBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonComboBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonRadioButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonRadioButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonButtonPanelSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonPanelSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonCheckBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonCheckBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonSplitButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSplitButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonGallerySmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonGallerySmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonGallerySmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonGallerySmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonGallerySmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonGallerySmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonTabSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonTabSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTabSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonTabSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTabSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonTabSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonBarSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonBarSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonBarSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonBarSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonBarSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonBarSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.AddChildControls(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the child controls.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.AddItemToQAT(System.Type)">
+            <summary>
+            Adds the item to QAT.
+            </summary>
+            <param name="type">The type.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.AddRibbonButtonToQAT(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the ribbon button to QAT.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.AddDropDownButtonToQAT(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the drop down button to QAT.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.AddSplitButtonToQAT(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the split button to QAT.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.RibbonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabControlExtAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabItemExtAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabItemExtAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabControlExtInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TabControlExtInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabControlExtSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            TabControlExtSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TabControlExtSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtSmartTag.AddChildControls(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the child controls.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabControlExtSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabItemExtSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            TabItemExtSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabItemExtSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TabItemExtSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabItemExtSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabItemExtSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabSplitterAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabSplitterAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabSplitterInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabSplitterInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TabSplitterInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabSplitterInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TabSplitterSmartTag">
+            <summary>
+            Interaction logic for TabSplitter.xaml
+            </summary>
+            <summary>
+            TabSplitterSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabSplitterSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TabSplitterSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabSplitterSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TabSplitterSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemSmartTag">
+            <summary>
+            Interaction logic for TaskBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            TaskBarItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarSmartTag">
+            <summary>
+            Interaction logic for TaskBarSmartTag.xaml
+            </summary>
+            <summary>
+            TaskBarSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TaskBarSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarSmartTag.addChildControl(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the child control.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TaskBarSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            TreeViewAdvSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvSmartTag.AddChildControls(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the child controls.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewAdvSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvSmartTag">
+            <summary>
+            Interaction logic for TreeViewItemAdvSmartTag.xaml
+            </summary>
+            <summary>
+            TreeViewItemAdvSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvSmartTag.AddChildControls(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the child controls.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.TreeViewItemAdvSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.WizardControlAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.WizardPageAdornerProvider">
+            <summary>
+            Represents AdornerProvider for SmartTag Support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.WizardPageInitializer">
+            <summary>
+            Represents Initializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.WizardPageInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag">
+            <summary>
+            Interaction logic for WizardControlSmartTag.xaml
+            </summary>
+            <summary>
+            WizardControlSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.AddWizardPage(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the wizard page.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.AddPageToWizard(System.String,Microsoft.Windows.Design.Model.ModelItem,Microsoft.Windows.Design.EditingContext,System.Int32)">
+            <summary>
+            Adds the page to wizard.
+            </summary>
+            <param name="type">The type.</param>
+            <param name="wizardModel">The wizard model.</param>
+            <param name="context">The context.</param>
+            <param name="index">The index.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.BrowseTo(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Browses to.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.BrowseTo(System.String,Syncfusion.Windows.Tools.Controls.WizardControl)">
+            <summary>
+            Browses to.
+            </summary>
+            <param name="destination">The destination.</param>
+            <param name="wizard">The wizard.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.pageupButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the pageupButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.pagedownButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the pagedownButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.pageList_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the pageList control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Tools.WPF.Expression.Design.WizardControlSmartTag.WizardControl">
+            <summary>
+            Gets the wizard control.
+            </summary>
+            <value>The wizard control.</value>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.EmptyNameConverter">
+            <summary>
+            Represents IValueConverter
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.EmptyNameConverter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.EmptyNameConverter"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.EmptyNameConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value produced by the binding source.</param>
+            <param name="targetType">The type of the binding target property.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.EmptyNameConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value that is produced by the binding target.</param>
+            <param name="targetType">The type to convert to.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Tools.WPF.Expression.Design.EmptyNameConverter.EmptyName">
+            <summary>
+            Gets or sets the empty name.
+            </summary>
+            <value>The empty name.</value>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag">
+            <summary>
+            Interaction logic for WizardControlSmartTag.xaml
+            </summary>
+            <summary>
+            WizardPageSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.AddWizardPage(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the wizard page.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.GetThisPageIndex">
+            <summary>
+            Gets the index of the this page.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.RemovePage(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Removes the page.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.BrowseTo(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Browses to.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.Expression.Design.WizardPageSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

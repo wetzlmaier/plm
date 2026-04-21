@@ -1,0 +1,158 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Gauge.WPF.Expression.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.CircularGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.CircularGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.CircularScaleSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularScaleSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.CircularScaleSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.CircularPointerSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularPointerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.CircularPointerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.CircularRangeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularRangeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.CircularRangeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.DigitalGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            DigitalGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.DigitalGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.LinearGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            LinearGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.LinearGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.LinearMarkerPointerSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            LinearMarkerPointerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.LinearMarkerPointerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.LinearScaleSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            LinearScaleSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.LinearScaleSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.StateIndicatorSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            StateIndicatorSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.StateIndicatorSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.PointerCapSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            PointerCapSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.PointerCapSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.Expression.Design.RollingGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            RollingGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.Expression.Design.RollingGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

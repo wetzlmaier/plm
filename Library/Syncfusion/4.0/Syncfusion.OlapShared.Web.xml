@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapShared.Web</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Web.UI.WebControls.Olap.PagerUtils">
+            <summary>
+            Utility Class for Pager bar FindControl
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Olap.PagerUtils.FindControl``1(System.String,System.Web.UI.Control)">
+            <summary>
+            Finds the control of type T by iterating with all the controls present in the Page.
+            </summary>
+            <param name="id">The id.value</param>
+            <param name="control">The control.</param>
+            <typeparam name="T"> type param value</typeparam>
+            <returns>the control of type T</returns>
+        </member>
+        <member name="T:Syncfusion.Web.UI.WebControls.Olap.OlapPager">
+            <summary>
+            Summary description for ServerControl1
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Olap.OlapPager.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:Pager"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Olap.OlapPager.CreateChildControls">
+            <summary>
+            Called by the ASP.NET page framework to notify server controls that use composition-based implementation to create any child controls they contain in preparation for posting back or rendering.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Olap.OlapPager.GetScriptDescriptors">
+            <summary>
+            When overridden in a derived class, returns the <see cref="T:System.Web.UI.ScriptDescriptor"/> objects for the control.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerable"/> collection of <see cref="T:System.Web.UI.ScriptDescriptor"/> objects.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Web.UI.WebControls.Olap.OlapPager.GetScriptReferences">
+            <summary>
+            When overridden in a derived class, returns the script files for the control.
+            </summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerable"/> collection that contains ECMAScript (JavaScript) files that have been registered as embedded resources.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Web.UI.WebControls.Olap.OlapPager.TagKey">
+            <summary>
+            Gets the <see cref="T:System.Web.UI.HtmlTextWriterTag"/> value that corresponds to this Web server control. This property is used primarily by control developers.
+            </summary>
+            <value></value>
+            <returns>
+            One of the <see cref="T:System.Web.UI.HtmlTextWriterTag"/> enumeration values.
+            </returns>
+        </member>
+    </members>
+</doc>

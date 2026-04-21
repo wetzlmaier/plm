@@ -1,0 +1,90 @@
+﻿<UserControl x:Class="EplusE.Inspire.Variantenmanagement.View.ProduktversionEditView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:design="clr-namespace:EplusE.Inspire.Variantenmanagement.Design"
+             xmlns:Controls="clr-namespace:EplusE.Inspire.Controls;assembly=EplusE.Inspire.Controls"
+             xmlns:Properties="clr-namespace:EplusE.Inspire.Variantenmanagement.Properties" 
+             mc:Ignorable="d" d:DesignHeight="700" d:DesignWidth="700" MinWidth="250" MinHeight="60"
+             d:DataContext="{d:DesignInstance Type=design:ProduktversionEditDesignData, IsDesignTimeCreatable=True}">
+    <Grid>
+        <TabControl>
+            <TabItem Header="Produktmerkmale/Beschränkungen" IsSelected="True">
+        <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="{Binding LabelColumnWidth}"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Margin="5" TextWrapping="WrapWithOverflow" Text="{Binding DisplayNames[ProduktmerkmalZuordnungen]}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" Grid.Column="0" Grid.Row="0" />
+        <DockPanel Grid.Column="1" Grid.Row="0">
+            <Grid DockPanel.Dock="Bottom">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="Auto"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="Auto"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <ContentPresenter Grid.Row="0" Grid.Column="2" Content="{Binding ProduktmerkmalZuordnung}" />
+            </Grid>
+            <Controls:CollectionEditor x:Name="cedProduktmerkmale" ManualSortingEnabled="True" AvailableItemsSource="{Binding AvailableProduktmerkmale, Mode=TwoWay}" 
+                      SelectedItemsSource="{Binding SelectedProduktmerkmale, Mode=TwoWay}" ColumnsSource="{Binding ProduktmerkmalColumns}" Validation.ErrorTemplate="{x:Null}" 
+                      HorizontalAlignment="Stretch" AvailableItemsSelectionMode="Multiple" SelectedItemsSelectionMode="Single" ColumnHeaderSorting="{Binding ProduktmerkmalOrder}"
+                      AvailableItemsHeader="{Binding Source={x:Static Properties:Resources.ProduktversionEditView_ProduktmerkmalAvailableItemsHeader}}" 
+                      SelectedItemsHeader="{Binding Source={x:Static Properties:Resources.ProduktversionEditView_ProduktmerkmalSelectedItemsHeader}}"
+                      ColumnHeaderSortingEnabled="True" SelectedItemsSelectedItem="{Binding SelectedProduktmerkmal, Mode=TwoWay}"  />
+        </DockPanel>
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="1" Content="{Binding ElementName=cedProduktmerkmale, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Auspraegungen]}" Target="{Binding ElementName=cpAuspraegungenCollectionViewModel}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="2"/>
+
+        <Controls:CollectionEditor x:Name="cedAuspraegungen" AvailableItemsSource="{Binding AvailableAuspraegungen, Mode=TwoWay}" 
+                      SelectedItemsSource="{Binding SelectedAuspraegungen, Mode=TwoWay}" ColumnsSource="{Binding AuspraegungColumns}" Validation.ErrorTemplate="{x:Null}" 
+                      HorizontalAlignment="Stretch" AvailableItemsSelectionMode="Multiple" SelectedItemsSelectionMode="Single" ColumnHeaderSorting="{Binding AuspraegungOrder}"
+                      AvailableItemsHeader="{Binding Source={x:Static Properties:Resources.ProduktversionEditView_AuspraegungAvailableItemsHeader}}" 
+                      SelectedItemsHeader="{Binding Source={x:Static Properties:Resources.ProduktversionEditView_AuspraegungSelectedItemsHeader}}"
+                      ColumnHeaderSortingEnabled="True" Grid.Column="1" Grid.Row="2" />
+
+            <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="3" Content="{Binding ElementName=cedAuspraegungen, Path=(Validation.Errors).CurrentItem}" />
+
+                </Grid>
+            </TabItem>
+            <TabItem Header="Anweisungen">
+                <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="{Binding LabelColumnWidth}"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="26"/>
+                    <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="26"/>
+                </Grid.RowDefinitions>
+
+                <Label Content="{Binding DisplayNames[Beschraenkungen]}" Target="{Binding ElementName=cpBeschraenkungCollectionViewModel}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="0"/>
+                    <ContentPresenter x:Name="cpBeschraenkungCollectionViewModel" Grid.Row="0" Grid.Column="1" Content="{Binding BeschraenkungCollectionViewModel}" />
+
+                    <Label Content="{Binding DisplayNames[Anweisungen]}" Target="{Binding ElementName=cpAnweisungCollectionViewModel}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="2"/>
+                    <ContentPresenter x:Name="cpAnweisungCollectionViewModel" Grid.Row="2" Grid.Column="1" Content="{Binding AnweisungCollectionViewModel}" />
+
+                </Grid>
+            </TabItem>
+
+        </TabControl>
+    </Grid>
+</UserControl>

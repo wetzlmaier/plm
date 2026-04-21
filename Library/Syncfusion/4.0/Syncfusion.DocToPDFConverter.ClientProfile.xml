@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.DocToPDFConverter.ClientProfile</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.DocToPDFConverter.DocToPDFConverter">
+            <summary>
+            This class provides support for converting WordDocument into an PDF Document.
+            </summary>
+            <seealso cref="T:Syncfusion.DocIO.DLS.WordDocument"/>
+            <seealso cref="T:Syncfusion.Pdf.PdfDocument"/>
+            <example>
+            This example converts the specified Word Document in to PDF Document.
+            <code lang="C#">
+            void Convert()
+            {
+                WordDocument wordDoc = new WordDocument(strFileName);
+                DocToPDFConverterControl converter = new DocToPDFConverterControl();
+                PdfDocument pdfDoc = converter.ConvertToPDF(wordDoc);
+            }
+            </code>
+            </example>
+        </member>
+        <member name="F:Syncfusion.DocToPDFConverter.DocToPDFConverter.DEF_IMAGETYPE">
+            <summary>
+            Specifies the default image type.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:DocToPDFConverterControl"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.ConvertToPDF(Syncfusion.DocIO.DLS.WordDocument)">
+            <summary>
+            Converts the specified WordDocument to PDF.
+            </summary>
+            <param name="wordDocument">The word document.</param>
+            <returns>The PdfDocument.</returns>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.ConvertToPDF(System.String)">
+            <summary>
+            Converts the specified WordDocument to PDF.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+            <returns>The PdfDocument.</returns>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.ConvertToPDF(System.IO.Stream)">
+            <summary>
+            Converts to PDF.
+            </summary>
+            <param name="stream">The stream.</param>
+            <returns>The PdfDocument.</returns>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.CreateDocument">
+            <summary>
+            Creates the PDF document.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.AddSection(Syncfusion.DocIO.DLS.WPageSetup)">
+            <summary>
+            Adds the section.
+            </summary>
+            <param name="pageSetup">The page setup.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.InitPagesSettings(Syncfusion.DocIO.DLS.Rendering.DocumentLayouter)">
+            <summary>
+            Sets the pages settings.
+            </summary>
+            <param name="layouter">The layouter.</param>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.AddDocumentProperties(Syncfusion.DocIO.DLS.BuiltinDocumentProperties)">
+            <summary>
+            Adds the document properties.
+            </summary>
+            <param name="docProperties">The doc properties.</param>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.AddHyperLinks(System.Collections.Generic.List{System.Collections.Generic.Dictionary{System.String,System.Drawing.RectangleF}})">
+            <summary>
+            Adds the hyper links.
+            </summary>
+            <param name="hyperlinks">The hyperlinks.</param>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.AddBookmarks(System.Collections.Generic.List{System.Collections.Generic.Dictionary{System.String,Syncfusion.DocIO.Rendering.BookmarkHyperlink}})">
+            <summary>
+            Converts the TOC into Bookmark.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.DocToPDFConverter.DocToPDFConverter.DrawToPDF(Syncfusion.DocIO.DLS.Rendering.DocumentLayouter)">
+            <summary>
+            Draws to PDF.
+            </summary>
+            <param name="images">The images.</param>
+            <returns>The PdfDocument.</returns>
+        </member>
+        <member name="P:Syncfusion.DocToPDFConverter.DocToPDFConverter.PageSettings">
+            <summary>
+            Gets the page settings.
+            </summary>
+            <value>The page settings.</value>
+        </member>
+    </members>
+</doc>

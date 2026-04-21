@@ -1,0 +1,859 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Tools.Wpf.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteAdornerProvider">
+            <summary>
+            Class represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteInitializer">
+            <summary>
+            Class represents the initializer
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            AutoCompleteSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AutoCompleteSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxInitializer">
+            <summary>
+            Class Represents the Initializer
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxSmartTag">
+            <summary>
+            Interaction logic for TabSplitter.xaml
+            </summary>
+            <summary>
+            CheckListBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.CheckListBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.DockingSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            DockingSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.DockingSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.DocumentContainerSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            DocumentContainerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.DocumentContainerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.FontListComboBoxSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            FontListComboBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.FontListComboBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.FontListBoxSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            FontListBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.FontListBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.GalleryAdornerProvider">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GalleryAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.GallerySmartTag">
+            <summary>
+            Interaction logic for GallerySmartTag.xaml
+            </summary>
+            <summary>
+            GallerySmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GallerySmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GallerySmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.GroupBarItemSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            GroupBarItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GroupBarItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.GroupBarSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            GroupBarSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GroupBarSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.GroupViewItemSmartTag">
+            <summary>
+            Interaction logic for GroupViewItemSmartTag.xaml
+            </summary>
+            <summary>
+            GroupViewItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GroupViewItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.GroupViewSmartTag">
+            <summary>
+            Interaction logic for GroupViewSmartTag.xaml
+            </summary>
+            <summary>
+            GroupViewSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.GroupViewSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.HierarchyNavigatorInitializer">
+            <summary>
+            Represents the HierarchyNavigatorInitializer class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.HierarchyNavigatorInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.HierarchyNavigatorInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.HierarchyNavigatorInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.HierarchyNavigatorSmartTag">
+            <summary>
+            Interaction logic for HierarchyNavigatorSmartTag.xaml
+            </summary>
+            
+            <summary>
+            HierarchyNavigatorSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.HierarchyNavigatorSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RangeSliderSmartTag">
+            <summary>
+            Interaction logic for RangeSliderSmartTag.xaml
+            </summary>
+            <summary>
+            RangeSliderSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RangeSliderSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The ModelItem.</param>
+            <returns>It returns the SmartTagBase</returns>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuAdornerProvider.Deactivate">
+            <summary>
+            Called when an adorner provider is about to be discarded by the designer.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonDropDownButtonAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonDropDownButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibboncomboboxAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibboncomboboxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTextBoxAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonRadioButtonAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonRadioButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonPanelAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonPanelAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonCheckBoxAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonCheckBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonSplitButtonAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonSplitButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonGalleryAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonGalleryAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The ModelItem.</param>
+            <returns>It returns the SmartTagBase</returns>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabAdornerProvider.Activate(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Called when adorners are requested for the first time by the designer.
+            </summary>
+            <param name="item">A <see cref="T:Microsoft.Windows.Design.Model.ModelItem"/> representing the adorned element.</param>
+            <param name="view">An instance of the adorned element.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="view"/> is null.
+            </exception>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabAdornerProvider.Deactivate">
+            <summary>
+            Called when an adorner provider is about to be discarded by the designer.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonBarAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonBarAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonInitializer">
+            <summary>
+            Class Represents the Initializer
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonInitializer">
+            <summary>
+            Class Represents the Initializer
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            AppMenuSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuSmartTag.AddFooterItem(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Adds the footer item.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.AppMenuSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonDropDownButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonDropDownButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonDropDownButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonComboBoxSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonComboBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonComboBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTextBoxSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonRadioButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonRadioButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonRadioButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonPanelSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonButtonPanelSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonPanelSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonCheckBoxSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonCheckBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonCheckBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonSplitButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonSplitButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonSplitButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonButtonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonButtonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonGallerySmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonGallerySmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonGallerySmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonTabSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonTabSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonBarSmartTag">
+            <summary>
+            Interaction logic for RibbonBarSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonBarSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonBarSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonSmartTag">
+            <summary>
+            Interaction logic for RibbonSmartTag.xaml
+            </summary>
+            <summary>
+            RibbonSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.RibbonSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TabControlExtSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            TabControlExtSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TabControlExtSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TabItemExtSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            TabItemExtSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TabItemExtSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TabSplitterSmartTag">
+            <summary>
+            Interaction logic for TabSplitter.xaml
+            </summary>
+            <summary>
+            TabSplitterSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TabSplitterSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TaskBarItemSmartTag">
+            <summary>
+            Interaction logic for TaskBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            TaskBarItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TaskBarItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TaskBarSmartTag">
+            <summary>
+            Interaction logic for TaskBarSmartTag.xaml
+            </summary>
+            <summary>
+            TaskBarSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TaskBarSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TreeViewAdvSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            TreeViewAdvSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TreeViewAdvSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.TreeViewItemAdvSmartTag">
+            <summary>
+            Interaction logic for TreeViewItemAdvSmartTag.xaml
+            </summary>
+            <summary>
+            TreeViewItemAdvSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.TreeViewItemAdvSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.WizardControlSmartTag">
+            <summary>
+            Interaction logic for WizardControlSmartTag.xaml
+            </summary>
+            <summary>
+            WizardControlSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.WizardControlSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Tools.WPF.VisualStudio.Design.WizardPageSmartTag">
+            <summary>
+            Interaction logic for WizardControlSmartTag.xaml
+            </summary>
+            <summary>
+            WizardPageSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Tools.WPF.VisualStudio.Design.WizardPageSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

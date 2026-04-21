@@ -1,0 +1,244 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PivotGridConverter.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport">
+            <summary>
+            GridExcelExport exports the Pivot data to Excel Sheet with the applied style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport"/> class.
+            </summary>
+            <param name="pivotGridControl">The pivot grid control.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl,Syncfusion.Silverlight.Controls.PivotGrid.Converter.ExportModes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport">GridExcelExport</see> class. 
+            </summary>
+            <param name="control">The pivot grid control.</param>
+            <param name="mode">Export Mode</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl,Syncfusion.XlsIO.ExcelVersion,Syncfusion.Silverlight.Controls.PivotGrid.Converter.ExportModes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport">GridExcelExport</see> class. 
+            </summary>
+            <param name="control">The pivot grid control</param>
+            <param name="version">Excel Version.<remarks>Accessible through adding Syncfusion.XlsIO.Silverlight as project reference.</remarks></param>
+            <param name="mode">Export Mode</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl[],Syncfusion.XlsIO.ExcelVersion,Syncfusion.Silverlight.Controls.PivotGrid.Converter.ExportModes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport">GridExcelExport</see> class. 
+            </summary>
+            <param name="gridControls">Array of PivotGridControl.</param>
+            <param name="version">Excel Version.<remarks>Accessible through adding Syncfusion.XlsIO.Silverlight as project reference.</remarks></param>
+            <param name="mode">Export Mode</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.Export(System.IO.Stream)">
+            <summary>
+            Exports the specified stream.
+            </summary>
+            <param name="stream">The stream.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.ApplyFilteredView(Syncfusion.XlsIO.IPivotField)">
+            <summary>
+            Apply filtered view to respective pivot field.
+            </summary>
+            <param name="field">PivotField to which filtered view to apply.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.ApplyNumberFormat(System.Object,Syncfusion.XlsIO.IPivotField)">
+            <summary>
+            Applies the number format to pivot fields.
+            </summary>
+            <param name="item">An object of type PivotItem or PivotComputationInfo</param>
+            <param name="field">Pivot Field</param>        
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.GetSubTotalType(Syncfusion.PivotAnalysis.Base.Silverlight.SummaryType)">
+            <summary>
+            Converts the summary type of PivotGrid to respective type supported by XlsIO.
+            </summary>
+            <param name="summaryType">SummaryType</param>
+            <returns>PivotSubtotalType</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.GetColorFromGradient(System.Windows.Media.Brush)">
+            <summary>
+            Gets the color from gradient.
+            </summary>
+            <param name="brush">The brush.</param>
+            <returns>Color</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.HexToColor(System.String)">
+            <summary>
+            Converts Hexadecimal value to Color format.
+            </summary>
+            <param name="hexVal">Hexadecimal value as string</param>
+            <returns>Color of hexadecimal value.</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.Application">
+            <summary>
+            Gets or sets the application.
+            </summary>
+            <value>The application.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.ExportMode">
+            <summary>
+            Gets or sets the mode(Cell/PivotTable) to export.
+            </summary>
+            <value>ExportMode</value>  
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.ExcelEngine">
+            <summary>
+            Gets or sets the excel engine.
+            </summary>
+            <value>The excel engine.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.WorkBook">
+            <summary>
+            Gets or sets the work book.
+            </summary>
+            <value>The work book.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.Sheet">
+            <summary>
+            Gets or sets the Sheet.
+            </summary>
+            <value>The Sheet.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridExcelExport.PivotGridControl">
+            <summary>
+            Gets or sets the pivot grid control.
+            </summary>
+            <value>The pivot grid control.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.ExportModes">
+            <summary>
+            Export Modes
+            </summary>
+            <remarks>To export the PivotGrid either cell wise or as PivotTable.</remarks>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport">
+            <summary>
+            GridPdfExport exports the Pivot data to Word with the applied style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport"/> class.
+            </summary>
+            <param name="pivotGridControl">The pivot grid control.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.Export(System.IO.Stream)">
+            <summary>
+            Exports the specified stream.
+            </summary>
+            <param name="stream">The stream.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.SummaryCellStyle(Syncfusion.Pdf.Grid.PdfGridCellStyle,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfStringFormat)">
+            <summary>
+            Summaries the cell style.
+            </summary>
+            <param name="cellStyle">The cell style.</param>
+            <param name="summaryCellBackColor">Color of the summary cell back.</param>
+            <param name="summaryCellForeColor">Color of the summary cell fore.</param>
+            <param name="format">The format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.ValueCellStyle(Syncfusion.Pdf.Grid.PdfGridCellStyle,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfStringFormat)">
+            <summary>
+            Values the cell style.
+            </summary>
+            <param name="cellStyle">The cell style.</param>
+            <param name="valueCellBackColor">Color of the value cell back.</param>
+            <param name="valueCellForeColor">Color of the value cell fore.</param>
+            <param name="format">The format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.ColHeaderStyle(Syncfusion.Pdf.Grid.PdfGridCellStyle,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfStringFormat)">
+            <summary>
+            Cols the header style.
+            </summary>
+            <param name="cellStyle">The cell style.</param>
+            <param name="headerColBackColor">Color of the header col back.</param>
+            <param name="headerColForeColor">Color of the header col fore.</param>
+            <param name="format">The format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.RowHeaderStyle(Syncfusion.Pdf.Grid.PdfGridCellStyle,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfStringFormat)">
+            <summary>
+            Rows the header style.
+            </summary>
+            <param name="cellStyle">The cell style.</param>
+            <param name="headerRowBackColor">Color of the header row back.</param>
+            <param name="headerRowForeColor">Color of the header row fore.</param>
+            <param name="format">The format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.SummaryHeaderStyle(Syncfusion.Pdf.Grid.PdfGridCellStyle,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfBrush,Syncfusion.Pdf.Graphics.PdfStringFormat)">
+            <summary>
+            Summaries the header style.
+            </summary>
+            <param name="cellStyle">The cell style.</param>
+            <param name="summaryRowBackColor">Color of the summary row back.</param>
+            <param name="summaryRowForeColor">Color of the summary row fore.</param>
+            <param name="format">The format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.GetFontInfo(System.String,System.String,System.Double)">
+            <summary>
+            Gets the font info.
+            </summary>
+            <param name="fontName">Name of the font.</param>
+            <param name="fontStyle">The font style.</param>
+            <param name="fontSize">Size of the font.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.GetColorFromGradient(System.Windows.Media.Brush)">
+            <summary>
+            Gets the color from gradient.
+            </summary>
+            <param name="brush">The brush.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.GetColorFromHex(System.String)">
+            <summary>
+            Gets the color from hex.
+            </summary>
+            <param name="myColor">My color.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridPdfExport.PivotGridControl">
+            <summary>
+            Gets or sets the pivot grid control.
+            </summary>
+            <value>The pivot grid control.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridWordExport">
+            <summary>
+            GridWordExport exports the Pivot data to Word with the applied style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridWordExport.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridWordExport"/> class.
+            </summary>
+            <param name="gridControl">The grid control.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridWordExport.Export(System.IO.Stream)">
+            <summary>
+            Exports the specified stream.
+            </summary>
+            <param name="stream">The stream.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Converter.GridWordExport.GridControl">
+            <summary>
+            Gets or sets the grid control.
+            </summary>
+            <value>The grid control.</value>
+        </member>
+    </members>
+</doc>

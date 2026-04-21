@@ -1,0 +1,1217 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Maps.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.DisplayCoordinates">
+            <summary>
+            Gets / sets a value to display latitude and longitude co-ordinates.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.ZoomFactor">
+            <summary>
+            Gets / ses the value of zooming factor
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.PanFactorX">
+            <summary>
+            Gets / sets the pan factor X value. This property only gives a XAML way to update the PAN position, it doesnot reflects the current state of the Pan transform.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.EnableZoom">
+            <summary>
+            Gets / sets if the control can zoom.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.EnablePan">
+            <summary>
+            Gets / sets if the control can pan.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.PanFactorY">
+            <summary>
+            Gets / sets the pan factor Y value. This property only gives a XAML way to update the PAN position, it doesnot reflects the current state of the Pan transform.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.ZoomLevel">
+            <summary>
+            Gets or sets the zoom level for the Map.
+            </summary>
+            <value>The zoom level.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.MinZoom">
+            <summary>
+            Gets or sets the min zoom value of the Map.
+            </summary>
+            <value>The min zoom.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLayer.MaxZoom">
+            <summary>
+            Gets or sets the max zoom value of the Map.
+            </summary>
+            <value>The max zoom.</value>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.ImageryLayer.TilesProperty">
+            <summary>
+            Used to Identify the Tiles Property of the Bing Map Layer.
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.ImageryLayer.BingMapKeyProperty">
+            <summary>
+            Identifies the BingMapKey property of the Imagery Layer.
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.ImageryLayer.MapStyleProperty">
+            <summary>
+            Identifies the MapStyle property of the BingMaps.
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ImageryLayer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BingMapApp.BingMap">BingMap</see> class. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ImageryLayer.Tiles">
+            <summary>
+            Gets or sets the Tile for the Bing Map Layer.
+            </summary>
+            <value>Collection of Tiles </value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ImageryLayer.BingMapKey">
+            <summary>
+            Gets or sets BingMapKey for Imagery Layer.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ImageryLayer.MapStyle">
+            <summary>
+            Gets or sets MapStyle of the ImageryLayer.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.Tile.TileImageSourceProperty">
+            <summary>
+            Identifies TileImageSource Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.Tile.XProperty">
+            <summary>
+            Identifies X Property of the Tiles
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.Tile.YProperty">
+            <summary>
+            Identifies Y Property of the Tile.
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.Tile.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:BingMapApp.Tile">Tile</see> class. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Tile.TileImageSource">
+            <summary>
+            Gets or sets TileImageSource for the Tile.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Tile.X">
+            <summary>
+            Gets or sets X Co-Ordinate For the Tile.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Tile.Y">
+            <summary>
+            Gets or sets Y Co-Ordinate for the Tile.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.BooleanToVisibilityConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Method for performing the conversion
+            </summary>
+            <param name="value">converts this value object into bool type</param>
+            <param name="targetType">passing target type</param>
+            <param name="parameter">passing parameter object</param>
+            <param name="culture">passing culture CultureInfo</param>
+            <returns>Type : Visibility</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.BooleanToVisibilityConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Method for performing the conversion  in the reverse direction
+            </summary>
+            <param name="value">passing value object</param>
+            <param name="targetType">passing target type</param>
+            <param name="parameter">passing parameter object</param>
+            <param name="culture">passing culture CultureInfo</param>
+            <returns>Type : throw</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.BooleanToVisibilityInverseConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Method for performing the conversion
+            </summary>
+            <param name="value">converts this value object into bool type</param>
+            <param name="targetType">passing target type</param>
+            <param name="parameter">passing parameter object</param>
+            <param name="culture">passing culture CultureInfo</param>
+            <returns>Type : Visibility</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.BooleanToVisibilityInverseConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Method for performing the conversion  in the reverse direction
+            </summary>
+            <param name="value">passing value object</param>
+            <param name="targetType">passing target type</param>
+            <param name="parameter">passing parameter object</param>
+            <param name="culture">passing culture CultureInfo</param>
+            <returns>Type : throw</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.Extensions.FindParentElementOfType``1(System.Windows.FrameworkElement)">
+            <summary>
+            Finds the type of the parent element of T.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="element">The element.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.Extensions.FindElementOfType``1(System.Windows.FrameworkElement)">
+            <summary>
+                Searches the subtree of an element (including that element) 
+                for an element of a particluar type.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.FrameworkElementContext.Value">
+            <summary>
+            Gets / sets the value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapLabel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.Map.MapLabel"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapLabel.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes (such as a rebuilding layout pass) call <see cref="M:System.Windows.Controls.Control.ApplyTemplate"/>. In simplest terms, this means the method is called just before a UI element displays in an application. For more information, see Remarks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapLabel.Findintersect(System.Windows.Rect,System.Windows.Rect)">
+            <summary>
+            Findintersects the specified r1.
+            </summary>
+            <param name="r1">The r1.</param>
+            <param name="r2">The r2.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.Latitude">
+            <summary>
+            Gets or sets the latitude value for the Label on the Map.
+            </summary>
+            <value>The latitude.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.Longitude">
+            <summary>
+            Gets or sets the longitude vlaue for the Label On the Map.
+            </summary>
+            <value>The longitude.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelText">
+            <summary>
+            Gets or sets the Label on the Map.
+            </summary>
+            <value>Label Text</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelForeground">
+            <summary>
+            Gets or sets the Foreground Color for the Labels on the Map.
+            </summary>
+            <value>Foreground Color.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelFontFamily">
+            <summary>
+            Gets or sets the font family of the Labels in the Map.
+            </summary>
+            <value>Font Family</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelBackground">
+            <summary>
+            Gets or sets Background color of the Label on the Map.
+            </summary>
+            <value>The Background Color.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelFontStyle">
+            <summary>
+            Gets or sets Font Style of the Label in the Map.
+            </summary>
+            <value>Font Style of the Label.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelTextWarpping">
+            <summary>
+            Gets or sets wrapping of the label text in the Map.
+            </summary>
+            <value>The label text warpping.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelVisibility">
+            <summary>
+            Gets or sets visibility of the Label in the Map.
+            </summary>
+            <value>The label visibility.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapLabel.LabelFontSize">
+            <summary>
+            Gets or sets the font size of the label in the Map.
+            </summary>
+            <value>The size of the label font.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.Map.MapPath">
+            <summary>
+             MapPath Class for Paths in the Map
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapPath.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.Map.MapPath">MapPath</see> class. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.MapPath.PathPointsProperty">
+            <summary>
+            Identifies PathPoints Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.MapPath.PathLabelProperty">
+            <summary>
+            Identifies PathLabel Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.MapPath.PathColorProperty">
+            <summary>
+            Identifies the PathColor Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.MapPath.PathStrokeProperty">
+            <summary>
+            Identifies the PathStroke Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.Map.MapPath.MapPathContentProperty">
+            <summary>
+            Identifies the MapPathContent Dependency Property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapPath.PointsToGeomentry(System.Collections.ObjectModel.ObservableCollection{System.Windows.Point},Syncfusion.Windows.Controls.Map.ShapeFileLayer)">
+            <summary>
+            Convert the given points to Geomentry
+            </summary>
+            <param name="points"></param>
+            <returns>The Geomenty value to create a path</returns>
+            <remarks>A function that converts the given points to geomentry</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathPoints">
+            <summary>
+            Gets or sets list of Points to Draw Path on the Map.
+            </summary>
+            <value>List of Points</value>
+            <remarks>Property that holds the List points to draw the Line on the Map</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathLabel">
+            <summary>
+            Gets or Sets the Label for a MapPath
+            </summary>
+            <value>String for MapPath Label</value>
+            <remarks>MapPath Property that sets or gets the Label for the Path elements in the Map</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathLabelPosition">
+            <summary>
+            Gets or sets the path label position.
+            </summary>
+            <value>The path label position.</value>
+            <remarks>MapPath Property that sets or gets the PathLabelPosition for the SelectedPath in the Map</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.LabelPoint">
+            <summary>
+            Gets or sets the label point.
+            </summary>
+            <value>The label point.</value>
+            <remarks>LabelPoint which is used to get and set the selected path in the Map.</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathLabelFontSize">
+            <summary>
+            Gets or sets the font size of the label in the Map.
+            </summary>
+            <value>The size of the label font.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathColor">
+            <summary>
+            Gets or sets the Color for the MapPath.
+            </summary>
+            <value>ColorBrush to set the Color for the Map </value>
+            <remarks>MapPath Property that sets or gets the color of a Path Element in the Map.</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathStroke">
+            <summary>
+            Gets or sets the PathStroke for the MapPath.
+            </summary>
+            <value>Color Brush for stroke in the MapPath</value>
+            <remarks>MapPath property that gets or sets stroke color of a Path Element in tha Map.</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.PathStrokeThickness">
+            <summary>
+            Gets or sets the thickness of the Path Stroke.
+            </summary>
+            <value>Double value to set the stroke thickness of the MapPath</value>
+            <remarks>MapPath property that sets or set the Stroke thickness of the MapPath</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapPath.MapPathContent">
+            <summary>
+            Gets or sets the Content of the MapPath.
+            </summary>
+            <value>Path element.</value>
+            <remarks>MapPath Property which is used to set the content of the Path element in the map.Its a internal Property</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelForeground">
+            <summary>
+            Gets or sets the Foreground Color for the Labels on the Map.
+            </summary>
+            <value>Foreground Color.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelFontFamily">
+            <summary>
+            Gets or sets the font family of the Labels in the Map.
+            </summary>
+            <value>Font Family</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelBackground">
+            <summary>
+            Gets or sets Background color of the Label on the Map.
+            </summary>
+            <value>The Background Color.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelFontStyle">
+            <summary>
+            Gets or sets Font Style of the Label in the Map.
+            </summary>
+            <value>Font Style of the Label.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelTextWarpping">
+            <summary>
+            Gets or sets wrapping of the label text in the Map.
+            </summary>
+            <value>The label text warpping.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelVisibility">
+            <summary>
+            Gets or sets visibility of the Label in the Map.
+            </summary>
+            <value>The label visibility.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapSymbols.SymbolLabelFontSize">
+            <summary>
+            Gets or sets the font size of the label in the Map.
+            </summary>
+            <value>The size of the label font.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.IsPresentationFrameworkCollection(System.Type)">
+            <summary>
+            Determines whether [is presentation framework collection] [the specified type].
+            </summary>
+            <param name="type">The type of the object.</param>
+            <returns>
+            <c>true</c> if [is presentation framework collection] [the specified type]; otherwise, <c>false</c>.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.ClonePath(System.Object,System.Object)">
+            <summary>
+            Clones the Path object
+            </summary>
+            <param name="element">Element to be clone</param>
+            <param name="obj">object that is cloned</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.Save">
+            <summary>
+            Saves the Current Layered Content
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.Save(System.IO.Stream,Syncfusion.Windows.Controls.Map.SaveMode)">
+            <summary>
+            Save the Current LayeredContent with given file name
+            </summary>
+            <param name="saveFileStream">The Stream of the file which will be saved.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.SaveXml(System.IO.Stream)">
+            <summary>
+            A function the save the Maps as xml docuemnt.
+            </summary>
+            <param name="stream"></param>
+            <remarks>This fumction will save the given stream as xml docuement</remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.Load">
+            <summary>
+            Load the ShapeLayer from the xml file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.Load(System.IO.Stream)">
+            <summary>
+            Load the ShapeLayer from the xml file.
+            </summary>
+            <param name="openFileStream">The Stream of the File which will be loaded</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.GetRoundValue(System.Double)">
+            <summary>
+            A function which Rounds the given decimal value
+            </summary>
+            <param name="val"></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.PreSave">
+            <summary>
+            Actions that should perform before saving the Shape File Layer
+            </summary>
+            <remarks>Fuction will clear all the selected items in the Maps.</remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.CreatePath(System.String)">
+            <summary>
+            Private function that Creates the Path from the given geomentry values 
+            </summary>
+            <param name="pathGeomentry"></param>
+            <returns>Path</returns>
+            <remarks>This function written for implement virtualization.To properly get the Shapes Data bounded values.With those bounded values virtualization has been imaplementd.If this function not implmented, Shape's Data Bounds(Rect) Value cannot be properly get </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapControl.StringToPoint(System.String)">
+            <summary>
+            A function that converts the given string as points.
+            </summary>
+            <param name="pointString"></param>
+            <returns>Point</returns>
+            <remarks>The parameter for that should be like "xxxx,xxxxx"</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.LatitudeLongitudeType">
+            <summary>
+            Gets or sets the type of the latitude longitude.
+            </summary>
+            <value>The type of the latitude longitude.This type only displayed in the Map.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ZoomFactor">
+            <summary>
+            Gets / ses the value of zooming factor
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.PanFactorX">
+            <summary>
+            Gets / sets the pan factor X value. This property only gives a XAML way to update the PAN position, it doesnot reflects the current state of the Pan transform.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.PanFactorY">
+            <summary>
+            Gets / sets the pan factor Y value. This property only gives a XAML way to update the PAN position, it doesnot reflects the current state of the Pan transform.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.EnableZoom">
+            <summary>
+            Gets / sets if the control can zoom.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.EnablePan">
+            <summary>
+            Gets / sets if the control can pan.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ZoomLevel">
+            <summary>
+            Gets or sets the zoom level for the Map.
+            </summary>
+            <value>The zoom level.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.MinZoom">
+            <summary>
+            Gets or sets the min zoom value of the Map.
+            </summary>
+            <value>The min zoom.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.MaxZoom">
+            <summary>
+            Gets or sets the max zoom value of the Map.
+            </summary>
+            <value>The max zoom.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.EnableHoverEffects">
+            <summary>
+            Gets / sets if the control can enable hover effects over paths.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ShapeHoverFill">
+            <summary>
+            Gets / sets the fill property of the path when it is in hover state.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ShapeHoverStroke">
+            <summary>
+            Gets / sets the stroke property of the path when it is in hover state.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.EnableColorPalette">
+            <summary>
+            Gets or sets EnableColorPalette Property
+            </summary>
+            <value><c>true</c> if [enable color palette]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.SelectedItem">
+            <summary>
+            Gets / sets the SelectedItem property.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.MouseOverItem">
+            <summary>
+            Gets / sets the mouse hover item when the path is hovered upon.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ShapeFill">
+            <summary>
+            Gets / sets the Path.Fill for shapes that are created. This property will be used as the default for all kinds of shapes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ShapeStroke">
+            <summary>
+            Gets / sets the Path.Stroke for shapes that are created. This property will be used as the default for all kinds of strokes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.ShapeStrokeThickness">
+            <summary>
+            Gets / sets the thickess for the Path when the shapes are created.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.PolygonFill">
+            <summary>
+            Gets / sets the Path.Fill for Polygons. If this is not specified the default value from ShapeFill will be used.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.PolygonStroke">
+            <summary>
+            Gets / sets the Path.Stroke for Polygons. If this is not specified the default value from ShapeStroke will be used.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapControl.EnableVirtualization">
+            <summary>
+            Gets or sets a value indicating whether enable virtualization.
+            </summary>
+            <value><c>true</c> if [enable virtualization]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapColorPallette.ShapeFill">
+            <summary>
+            Gets or sets the shape fill.
+            </summary>
+            <value>The shape fill.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapColorPallette.PathStroke">
+            <summary>
+            Gets or sets the path stroke.
+            </summary>
+            <value>The path stroke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.MapColorPallette.PathStrokeThickness">
+            <summary>
+            Gets or sets the path stroke thickness.
+            </summary>
+            <value>The path stroke thickness.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.Map.MapElementPanel">
+            <summary>
+            Panel for Adding a elements on the Maps.
+            </summary>    
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.MapElementPanel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.Map.MapElementPanel">MapElementPanel</see> class. 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AddPaths(Syncfusion.Windows.Controls.Map.MapPath)">
+            <summary>
+            Add the Path in the Map
+            </summary>
+            <param name="mapPath">The map path.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ShapeFileLayer.GetLabelMargin(System.Windows.Point,Syncfusion.Windows.Controls.Map.MapPath)">
+            <summary>
+            Gets the label margin.
+            </summary>
+            <param name="p">The p.</param>
+            <param name="mapPath">The map path.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ZoomPanPointValue(System.Windows.Point)">
+            <summary>
+             This function returns the Point value on the basis of current Pan and Zoom factors. 
+            </summary>
+            <param name="p">The p.</param>
+            <returns>Point</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ShapeFileLayer.SetPathElement(Syncfusion.Windows.Controls.Map.MapPath)">
+            <summary>
+            Sets the path element.
+            </summary>
+            <param name="mapPath">The map path.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ShapeFileLayer.CreateDynamicPath(System.Windows.Point)">
+            <summary>
+            Creates the dynamic path.        
+            </summary>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>             
+            <remarks>The Path Creates Dynamically by clicking the mouse</remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.Map.ShapeFileLayer.UriSplit">
+            <summary>
+            Splits the Uri property value
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.IsDynamicCreatePath">
+            <summary>
+            Gets or sets a value indicating whether this instance is dynamic create path.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is dynamic create path; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.MapPathCollection">
+            <summary>
+            Gets or sets the MapPathCollection.
+            </summary>
+            <value>ObservableCollection of MapPath</value>
+            <remarks>ShapeFileLayer property which sets or gets the MapPathCollections.</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.LabelSource">
+            <summary>
+            Gets or sets the label source.
+            </summary>
+            <value>The label source.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.SymbolSource">
+            <summary>
+            Gets or sets the symbol sourece.
+            </summary>
+            <value>The symbol sourece.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.PathSource">
+            <summary>
+            Gets or sets the path source.
+            </summary>
+            <value>The path source.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ShowTooltipsForAttributes">
+            <summary>
+            Gets / sets to show tooltips for ShapeFile attributes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AttributesTooltip">
+            <summary>
+            Gets / sets the custom tooltip for ShapeFile attributes
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AttributesTooltipConverter">
+            <summary>
+            Gets / sets the tooltip converter for attributes. Use this property if the <see cref="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AttributesTooltip"/> property is not used.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ShapeFill">
+            <summary>
+            Gets / sets the Path.Fill for shapes that are created. This property will be used as the default for all kinds of shapes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ShapeStroke">
+            <summary>
+            Gets / sets the Path.Stroke for shapes that are created. This property will be used as the default for all kinds of strokes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ShapeStrokeThickness">
+            <summary>
+            Gets / sets the thickess for the Path when the shapes are created.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.PolygonFill">
+            <summary>
+            Gets / sets the Path.Fill for Polygons. If this is not specified the default value from ShapeFill will be used.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.PolygonStroke">
+            <summary>
+            Gets / sets the Path.Stroke for Polygons. If this is not specified the default value from ShapeStroke will be used.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.EnableHoverEffects">
+            <summary>
+            Gets / sets if the control can enable hover effects over paths.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ShapeHoverFill">
+            <summary>
+            Gets / sets the fill property of the path when it is in hover state.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.ShapeHoverStroke">
+            <summary>
+            Gets / sets the stroke property of the path when it is in hover state.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.SelectedItem">
+            <summary>
+            Gets / sets the SelectedItem property.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.MouseOverItem">
+            <summary>
+            Gets / sets the mouse hover item when the path is hovered upon.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.SelectedMapPath">
+            <summary>
+            Gets or sets the selected map path.
+            </summary>
+            <value>The selected map path.</value>
+            <remarks>MapPath Property that sets or gets the SelectedMapPath from the Map</remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AttributesChildren">
+            <summary>
+            Gets the attribute children.
+            </summary>
+            <value>The attribute children.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AttributesItemsSource">
+            <summary>
+            Gets / sets the ItemsSource for attributes
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.AttributesDataMapping">
+            <summary>
+            Gets / sets the DataMapping for custom ItemsSource.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.ShapeFileLayer.IsInSuspend">
+            <summary>
+            Gets or sets a value indicating whether this instance is in suspend.
+            </summary>
+            <value>
+            <c>true</c> if this instance is in suspend; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.Length">
+            <summary>
+            Indicate the fixed-length of this header in bytes.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.FileCode">
+            <summary>
+            Specifies the file code for an ESRI shapefile, which
+            should be the value, 9994.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.FileLength">
+            <summary>
+            Specifies the length of the shapefile, expressed
+            as the number of 16-bit words in the file.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.Version">
+            <summary>
+            Specifies the shapefile version number.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.ShapeType">
+            <summary>
+            Specifies the shape type for the file. A shapefile
+            contains only one type of shape.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MinX">
+            <summary>
+            Indicates the minimum x-position of the bounding box.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MinY">
+            <summary>
+            Indicates the minimum y-position of the bounding box.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MinZ">
+            <summary>
+            Indicates the minimium z-position of the bounding box.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MinM">
+            <summary>
+            Indicates the minimum m-position of the bounding polygon
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MaxX">
+            <summary>
+            Indicates the maximum x-position of the bounding box.
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MaxY">
+            <summary>
+            Indicates the maximum y-position of the bounding box.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MaxZ">
+            <summary>
+            Indicates the maximum z-position of the bounding box.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileHeader.MaxM">
+            <summary>
+            Indicates the maximum m-position of the bounding polygon.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Maps.IO.ShapeFileRecord">
+            <summary>
+            The ShapeFileRecord class represents the contents of
+            a shape record, which is of variable length.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileRecord.#ctor">
+            <summary>
+            Constructor for the ShapeFileRecord class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileRecord.GetPartsCount">
+            <summary>
+            Indicates the number of parts for this shape.
+            A part is a connected set of points, analogous to
+            a PathFigure in WPF.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileRecord.GetPointsCount">
+            <summary>
+            Specifies the total number of points defining
+            this shape record.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileRecord.ToString">
+            <summary>
+            Output some of the fields of the shapefile record.
+            </summary>
+            <returns>A string representation of the record.</returns>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.RecordIndex">
+            <summary>
+            Indicates the record number (or index) which starts at 1.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.ContentLength">
+            <summary>
+            Specifies the length of this shape record in 16-bit words.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.ShapeType">
+            <summary>
+            Specifies the shape type for this record.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.MinX">
+            <summary>
+            Indicates the minimum x-position of the bounding
+            box for the shape (expressed in degrees longitude).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.MinY">
+            <summary>
+            Indicates the minimum y-position of the bounding
+            box for the shape (expressed in degrees latitude).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.MaxX">
+            <summary>
+            Indicates the maximum x-position of the bounding
+            box for the shape (expressed in degrees longitude).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.MaxY">
+            <summary>
+            Indicates the maximum y-position of the bounding
+            box for the shape (expressed in degrees latitude).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.Parts">
+            <summary>      
+            A collection of indices for the points array.
+            Each index identifies the starting point of the
+            corresponding part (or PathFigure using WPF
+            terminology).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.Points">
+            <summary>
+            A collection of all of the points defining the
+            shape record.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileRecord.Attributes">
+            <summary>
+            Access the (dBASE) attribute values associated
+            with this shape record.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Maps.IO.ShapeType.NullShape">
+            <summary>
+            Nullshape / placeholder record.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Maps.IO.ShapeType.Point">
+            <summary>
+            Point record, for defining point locations such as a city.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Maps.IO.ShapeType.PolyLine">
+            <summary>
+            One or more sets of connected points. Used to represent roads,
+            hydrography, etc.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Maps.IO.ShapeType.Polygon">
+            <summary>
+            One or more sets of closed figures. Used to represent political
+            boundaries for countries, lakes, etc.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Maps.IO.ShapeType.Multipoint">
+            <summary>
+            A cluster of points represented by a single shape record.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Maps.IO.ShapeFileStream">
+            From ESRI Shapefile Technical Description document
+            
+            http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Maps.IO.ShapeFileStream"/> class.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.Flush">
+            <summary>
+            When overridden in a derived class, clears all buffers for this stream and causes any buffered data to be written to the underlying device.
+            </summary>
+            <exception cref="T:System.IO.IOException">An I/O error occurs. </exception>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.Read(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+            When overridden in a derived class, reads a sequence of bytes from the current stream and advances the position within the stream by the number of bytes read.
+            </summary>
+            <param name="buffer">An array of bytes. When this method returns, the buffer contains the specified byte array with the values between <paramref name="offset"/> and (<paramref name="offset"/> + <paramref name="count"/> - 1) replaced by the bytes read from the current source.</param>
+            <param name="offset">The zero-based byte offset in <paramref name="buffer"/> at which to begin storing the data read from the current stream.</param>
+            <param name="count">The maximum number of bytes to be read from the current stream.</param>
+            <returns>
+            The total number of bytes read into the buffer. This can be less than the number of bytes requested if that many bytes are not currently available, or zero (0) if the end of the stream has been reached.
+            </returns>
+            <exception cref="T:System.ArgumentException">The sum of <paramref name="offset"/> and <paramref name="count"/> is larger than the buffer length. </exception>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="buffer"/> is null. </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <paramref name="offset"/> or <paramref name="count"/> is negative. </exception>
+            <exception cref="T:System.IO.IOException">An I/O error occurs. </exception>
+            <exception cref="T:System.NotSupportedException">The stream does not support reading. </exception>
+            <exception cref="T:System.ObjectDisposedException">Methods were called after the stream was closed. </exception>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.Seek(System.Int64,System.IO.SeekOrigin)">
+            <summary>
+            When overridden in a derived class, sets the position within the current stream.
+            </summary>
+            <param name="offset">A byte offset relative to the <paramref name="origin"/> parameter.</param>
+            <param name="origin">A value of type <see cref="T:System.IO.SeekOrigin"/> indicating the reference point used to obtain the new position.</param>
+            <returns>
+            The new position within the current stream.
+            </returns>
+            <exception cref="T:System.IO.IOException">An I/O error occurs. </exception>
+            <exception cref="T:System.NotSupportedException">The stream does not support seeking, such as if the stream is constructed from a pipe or console output. </exception>
+            <exception cref="T:System.ObjectDisposedException">Methods were called after the stream was closed. </exception>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.SetLength(System.Int64)">
+            <summary>
+            When overridden in a derived class, sets the length of the current stream.
+            </summary>
+            <param name="value">The desired length of the current stream in bytes.</param>
+            <exception cref="T:System.IO.IOException">An I/O error occurs. </exception>
+            <exception cref="T:System.NotSupportedException">The stream does not support both writing and seeking, such as if the stream is constructed from a pipe or console output. </exception>
+            <exception cref="T:System.ObjectDisposedException">Methods were called after the stream was closed. </exception>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.Write(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+            When overridden in a derived class, writes a sequence of bytes to the current stream and advances the current position within this stream by the number of bytes written.
+            </summary>
+            <param name="buffer">An array of bytes. This method copies <paramref name="count"/> bytes from <paramref name="buffer"/> to the current stream.</param>
+            <param name="offset">The zero-based byte offset in <paramref name="buffer"/> at which to begin copying bytes to the current stream.</param>
+            <param name="count">The number of bytes to be written to the current stream.</param>
+            <exception cref="T:System.ArgumentException">The sum of <paramref name="offset"/> and <paramref name="count"/> is greater than the buffer length. </exception>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="buffer"/> is null. </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <paramref name="offset"/> or <paramref name="count"/> is negative. </exception>
+            <exception cref="T:System.IO.IOException">An I/O error occurs. </exception>
+            <exception cref="T:System.NotSupportedException">The stream does not support writing. </exception>
+            <exception cref="T:System.ObjectDisposedException">Methods were called after the stream was closed. </exception>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.ConvertBytes(System.IO.Stream)">
+            <summary>
+            Convert given stream as byte Array
+            </summary>
+            <param name="input"></param>
+            <returns>byte Array</returns>        
+        </member>
+        <member name="M:Syncfusion.Maps.IO.ShapeFileStream.ReadHeader(System.IO.Stream)">
+            <summary>
+            Reads and parses the header of the .shp index file
+            </summary>
+            <remarks>        
+            
+            Byte
+            Position    Field           Value       Type    Order
+            -----------------------------------------------------
+            Byte 0      File Code       9994        Integer Big
+            Byte 4      Unused          0           Integer Big
+            Byte 8      Unused          0           Integer Big
+            Byte 12     Unused          0           Integer Big
+            Byte 16     Unused          0           Integer Big
+            Byte 20     Unused          0           Integer Big
+            Byte 24     File Length     File Length Integer Big
+            Byte 28     Version         1000        Integer Little
+            Byte 32     Shape Type      Shape Type  Integer Little
+            Byte 36     Bounding Box    Xmin        Double  Little
+            Byte 44     Bounding Box    Ymin        Double  Little
+            Byte 52     Bounding Box    Xmax        Double  Little
+            Byte 60     Bounding Box    Ymax        Double  Little
+            Byte 68*    Bounding Box    Zmin        Double  Little
+            Byte 76*    Bounding Box    Zmax        Double  Little
+            Byte 84*    Bounding Box    Mmin        Double  Little
+            Byte 92*    Bounding Box    Mmax        Double  Little
+            
+            * Unused, with value 0.0, if not Measured or Z type
+            
+            The "Integer" type corresponds to the CLS Int32 type, and "Double" to CLS Double (IEEE 754).
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileStream.CanRead">
+            <summary>
+            When overridden in a derived class, gets a value indicating whether the current stream supports reading.
+            </summary>
+            <value></value>
+            <returns>true if the stream supports reading; otherwise, false.</returns>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileStream.CanSeek">
+            <summary>
+            When overridden in a derived class, gets a value indicating whether the current stream supports seeking.
+            </summary>
+            <value></value>
+            <returns>true if the stream supports seeking; otherwise, false.</returns>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileStream.CanWrite">
+            <summary>
+            When overridden in a derived class, gets a value indicating whether the current stream supports writing.
+            </summary>
+            <value></value>
+            <returns>true if the stream supports writing; otherwise, false.</returns>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileStream.Length">
+            <summary>
+            When overridden in a derived class, gets the length in bytes of the stream.
+            </summary>
+            <value></value>
+            <returns>A long value representing the length of the stream in bytes.</returns>
+            <exception cref="T:System.NotSupportedException">A class derived from Stream does not support seeking. </exception>
+            <exception cref="T:System.ObjectDisposedException">Methods were called after the stream was closed. </exception>
+        </member>
+        <member name="P:Syncfusion.Maps.IO.ShapeFileStream.Position">
+            <summary>
+            When overridden in a derived class, gets or sets the position within the current stream.
+            </summary>
+            <value></value>
+            <returns>The current position within the stream.</returns>
+            <exception cref="T:System.IO.IOException">An I/O error occurs. </exception>
+            <exception cref="T:System.NotSupportedException">The stream does not support seeking. </exception>
+            <exception cref="T:System.ObjectDisposedException">Methods were called after the stream was closed. </exception>
+        </member>
+        <member name="M:Syncfusion.Maps.IO.Helpers.Split``1(``0[],System.Int32,System.Int32)">
+            <summary>
+            Get the array slice between the two indexes.
+            ... Inclusive for start index, exclusive for end index.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.Map.ColorExtensions">
+            <summary>
+            <para></para>
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.Map.Brushes">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.White">
+            <summary>
+            Gets the white.
+            </summary>
+            <value>The white.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.WhiteSmoke">
+            <summary>
+            Gets the white smoke.
+            </summary>
+            <value>The white smoke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.Yellow">
+            <summary>
+            Gets the yellow.
+            </summary>
+            <value>The yellow.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.Maroon">
+            <summary>
+            Gets the maroon.
+            </summary>
+            <value>The maroon.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.MidnightBlue">
+            <summary>
+            Gets the midnight blue.
+            </summary>
+            <value>The midnight blue.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.AliceBlue">
+            <summary>
+            Gets the alice blue.
+            </summary>
+            <value>The alice blue.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.Gray">
+            <summary>
+            Gets the gray.
+            </summary>
+            <value>The gray.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.Transparent">
+            <summary>
+            Gets the transparent.
+            </summary>
+            <value>The transparent.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.Map.Brushes.Red">
+            <summary>
+            Gets the red.
+            </summary>
+            <value>The red.</value>
+        </member>
+    </members>
+</doc>

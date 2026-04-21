@@ -1,0 +1,1890 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapChart.WPF</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Windows.Chart.Olap.WaitingAdorner">
+            <summary>
+            Represents WaitingAdorner.
+            </summary>
+            
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.WaitingAdorner.#ctor(System.Windows.UIElement)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.WaitingAdorner"/> class.
+            </summary>
+            <param name="adornedElement">The element to bind the adorner to.</param>
+            <exception cref="T:System.ArgumentNullException">
+            Raised when adornedElement is null.
+            </exception>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.WaitingAdorner.ArrangeOverride(System.Windows.Size)">
+            <summary>
+            When overridden in a derived class, positions child elements and determines a size for a <see cref="T:System.Windows.FrameworkElement"/> derived class.
+            </summary>
+            <param name="finalSize">The final area within the parent that this element should use to arrange itself and its children.</param>
+            <returns>The actual size used.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.WaitingAdorner.GetVisualChild(System.Int32)">
+            <summary>
+            Overrides <see cref="M:System.Windows.Media.Visual.GetVisualChild(System.Int32)"/>, and returns a child at the specified index from a collection of child elements.
+            </summary>
+            <param name="index">The zero-based index of the requested child element in the collection.</param>
+            <returns>
+            The requested child element. This should not return null; if the provided index is out of range, an exception is thrown.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.WaitingAdorner.MeasureOverride(System.Windows.Size)">
+            <summary>
+            Implements any custom measuring behavior for the adorner.
+            </summary>
+            <param name="constraint">A size to constrain the adorner to.</param>
+            <returns>
+            A <see cref="T:System.Windows.Size"/> object representing the amount of layout space needed by the adorner.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.WaitingAdorner.VisualChildrenCount">
+            <summary>
+            Gets the number of visual child elements within this element.
+            </summary>
+            <value></value>
+            <returns>
+            The number of visual child elements for this element.
+            </returns>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.Appearance">
+            <summary>
+            Interaction logic for Appearance.xaml
+            </summary>
+            
+            <summary>
+            Appearance
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.Appearance.#ctor(Syncfusion.Olap.Reports.ChartAppearanceSettings)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.Appearance"/> class.
+            </summary>
+            <param name="m_chartAppearance">The m_chart appearance.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.Appearance.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Appearance.ChartAppearance">
+            <summary>
+            Gets or sets the chart appearance.
+            </summary>
+            <value>The chart appearance.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.ImageFactory">
+            <summary>
+            Representing ImageFactory
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.ImageFactory.ChartImages">
+            <summary>
+            Gets the chart images.
+            </summary>
+            <value>The chart images.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.ImageFactory.Images">
+            <summary>
+            Gets the images.
+            </summary>
+            <value>The images.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.Images">
+            <summary>
+            Representing Images for different color palettes
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.Images.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.Images"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.ChartImages">
+            <summary>
+            Representing Images for different ChartType
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.ChartImages.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.ChartImages"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.ImageData">
+            <summary>
+            Representing ImageData
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.ImageData.#ctor(System.String,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.ImageData"/> class.
+            </summary>
+            <param name="imageName">Name of the image.</param>
+            <param name="text">The text.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.ImageData.ImageName">
+            <summary>
+            Gets or sets the name of the image.
+            </summary>
+            <value>The name of the image.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.ImageData.Text">
+            <summary>
+            Gets or sets the text.
+            </summary>
+            <value>The text.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.AxisTemplateSelector">
+            <summary>
+            Representing AxisTemplateSelector
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.AxisTemplateSelector.SelectTemplate(System.Object,System.Windows.DependencyObject)">
+            <summary>
+            When overridden in a derived class, returns a <see cref="T:System.Windows.DataTemplate"/> based on custom logic.
+            </summary>
+            <param name="item">The data object for which to select the template.</param>
+            <param name="container">The data-bound object.</param>
+            <returns>
+            Returns a <see cref="T:System.Windows.DataTemplate"/> or null. The default value is null.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.AxisTemplateSelector.CartesianAxisTemplate">
+            <summary>
+            Gets or sets the cartesian axis template.
+            </summary>
+            <value>The cartesian axis template.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.AxisTemplateSelector.OlapAxisTemplate">
+            <summary>
+            Gets or sets the olap axis template.
+            </summary>
+            <value>The olap axis template.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapChartAxis">
+            <summary>
+            Representing OlapChartAxis
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartAxis.GroupLineStrokeProperty">
+            <summary>
+             Identifies the GroupLineStroke dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartAxis.ShowGroupLineStrokeProperty">
+            <summary>
+             Identifies the ShowGroupLineStroke dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChartAxis.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChartAxis"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChartAxis.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChartAxis"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChartAxis.CoerceZoomFactor(System.Windows.DependencyObject,System.Object)">
+            <summary>
+            Coerces the zoom factor.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="baseValue">The base value.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChartAxis.RaiseLabelClick(Syncfusion.Windows.Chart.Olap.OlapLabelClickEvenArgs)">
+            <summary>
+            Raises the label click event.
+            </summary>
+            <param name="args">The args.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.Area">
+            <summary>
+            Gets the parent area for axis.
+            </summary>
+            <value></value>
+            <remarks>
+            This property is being set by Chart's system internally.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.ContentPath">
+            <summary>
+            Gets or sets the content path.
+            </summary>
+            <value>The content path.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.CustomLabels">
+            <summary>
+            Gets or sets the custom labels.
+            </summary>
+            <value>The custom labels.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.DesiredIntervalsCount">
+            <summary>
+            Gets or sets the desired intervals count.
+            </summary>
+            <value>The desired intervals count.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.GroupLineStroke">
+            <summary>
+            Gets or sets the GroupLineStroke. This is a dependency property.
+            </summary>
+            <value>The GroupLineStroke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.IntersectAction">
+            <summary>
+            Gets or sets the intersect action.
+            </summary>
+            <value>The intersect action.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.IntervalOffset">
+            <summary>
+            Gets or sets the interval offset.
+            </summary>
+            <value>The interval offset.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.IsAutoSetRange">
+            <summary>
+            Gets or sets a value indicating whether this instance is auto set range.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is auto set range; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.IsFractionEnabledOnZoom">
+            <summary>
+            Gets or sets a value indicating whether this instance is fraction enabled on zoom.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is fraction enabled on zoom; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.IsInversed">
+            <summary>
+            Gets or sets a value indicating whether this instance is inversed.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is inversed; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.IsLogarithmic">
+            <summary>
+            Gets or sets a value indicating whether this instance is logarithmic.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is logarithmic; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelBorderBrush">
+            <summary>
+            Gets or sets the label border brush.
+            </summary>
+            <value>The label border brush.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelBorderThickness">
+            <summary>
+            Gets or sets the label border thickness.
+            </summary>
+            <value>The label border thickness.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelCornerRadius">
+            <summary>
+            Gets or sets the label corner radius.
+            </summary>
+            <value>The label corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelDateTimeFormat">
+            <summary>
+            Gets or sets the label date time format.
+            </summary>
+            <value>The label date time format.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelFontWeight">
+            <summary>
+            Gets or sets the label font weight.
+            </summary>
+            <value>The label font weight.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelFormat">
+            <summary>
+            Gets or sets the label format.
+            </summary>
+            <value>The label format.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelsMode">
+            <summary>
+            Gets or sets the labels mode.
+            </summary>
+            <value>The labels mode.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LabelTemplate">
+            <summary>
+            Gets or sets the label template.
+            </summary>
+            <value>The label template.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.LineStroke">
+            <summary>
+            Gets or sets the line stroke.
+            </summary>
+            <value>The line stroke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.MaximalZoomFactor">
+            <summary>
+            Gets or sets the minimal zoom factor. Participates in coercing public ZoomFactor property.
+            </summary>
+            <value>The minimal zoom factor.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.OpposedPosition">
+            <summary>
+            Gets or sets a value indicating whether [opposed position].
+            </summary>
+            <value><c>true</c> if [opposed position]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.Orientation">
+            <summary>
+            Gets or sets the orientation.
+            </summary>
+            <value>The orientation.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.Origin">
+            <summary>
+            Gets or sets the origin.
+            </summary>
+            <value>The origin.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.ProcessingLabelsState">
+            <summary>
+            Gets or sets a value indicating whether axis is processing labels state.
+            </summary>
+            <value>
+            	<c>true</c> if axis is processing labels state; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.Range">
+            <summary>
+            Gets or sets the range.
+            </summary>
+            <value>The range.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.RangePadding">
+            <summary>
+            Gets or sets the range padding.
+            </summary>
+            <value>The range padding.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.ShowGroupLineStroke">
+            <summary>
+            Gets or sets the ShowGroupLineStroke. This is a dependency property.
+            </summary>
+            <value>The ShowGroupLineStroke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.SmallTickSize">
+            <summary>
+            Gets or sets the size of the small tick.
+            </summary>
+            <value>The size of the small tick.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.SmallTicksPerInterval">
+            <summary>
+            Gets or sets the small ticks per interval.
+            </summary>
+            <value>The small ticks per interval.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.TickLineStroke">
+            <summary>
+            Gets or sets the tick line stroke.
+            </summary>
+            <value>The tick line stroke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.TickSize">
+            <summary>
+            Gets or sets the size of the tick.
+            </summary>
+            <value>The size of the tick.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartAxis.ValueType">
+            <summary>
+            Gets or sets the type of the value.
+            </summary>
+            <value>The type of the value.</value>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.PrimaryAxisLabelConvertor.Convert(System.Object[],System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Initializes c_roundDecimals
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapLabelPresenter">
+            <summary>
+            Representing OlapLabelPresenter
+            </summary>
+            
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelPresenter.#ctor(Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapLabelPresenter"/> class.
+            </summary>
+            <param name="representedMember">The represented member.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapLabelPresenter.ExpanderState">
+            <summary>
+            Gets the state of the expander.
+            </summary>
+            <value>The state of the expander.</value>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.LabelsSourceProperty">
+            <summary>
+             Identifies the LabelsSource dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.LabelTemplateProperty">
+            <summary>
+             Identifies the LabelTemplate dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.OrientationProperty">
+            <summary>
+             Identifies the Orientation dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.MeasureOverride(System.Windows.Size)">
+            <summary>
+            Measures the children of a <see cref="T:System.Windows.Controls.Grid"/> in anticipation of arranging them during the <see cref="M:System.Windows.Controls.Grid.ArrangeOverride(System.Windows.Size)"/> pass.
+            </summary>
+            <param name="constraint">Indicates an upper limit size that should not be exceeded.</param>
+            <returns>
+            	<see cref="T:System.Windows.Size"/> that represents the required size to arrange child content.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.OnLabelsSourceChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when labels source changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.OnOrientationChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when orientation changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.RebuildLabels">
+            <summary>
+            Rebuilds the labels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.LabelsSource">
+            <summary>
+            Gets or sets the labels source.
+            </summary>
+            <value>The labels source.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.LabelTemplate">
+            <summary>
+            Gets or sets the LabelTemplate. This is a dependency property.
+            </summary>
+            <value>The LabelTemplate.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapLabelsPanel.Orientation">
+            <summary>
+            Gets or sets the Orientation. This is a dependency property.
+            </summary>
+            <value>The Orientation.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapLabelBorderConverter">
+            <summary>
+            Represent OlapLabelBorderConverter
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelBorderConverter.Convert(System.Object[],System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts source values to a value for the binding target. The data binding engine calls this method when it propagates the values from source bindings to the binding target.
+            </summary>
+            <param name="values">The array of values that the source bindings in the <see cref="T:System.Windows.Data.MultiBinding"/> produces. The value <see cref="F:System.Windows.DependencyProperty.UnsetValue"/> indicates that the source binding has no value to provide for conversion.</param>
+            <param name="targetType">The type of the binding target property.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value.
+            If the method returns null, the valid null value is used.
+            A return value of <see cref="T:System.Windows.DependencyProperty"/>.<see cref="F:System.Windows.DependencyProperty.UnsetValue"/> indicates that the converter did not produce a value, and that the binding will use the <see cref="P:System.Windows.Data.BindingBase.FallbackValue"/> if it is available, or else will use the default value.
+            A return value of <see cref="T:System.Windows.Data.Binding"/>.<see cref="F:System.Windows.Data.Binding.DoNothing"/> indicates that the binding does not transfer the value or use the <see cref="P:System.Windows.Data.BindingBase.FallbackValue"/> or the default value.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapLabelBorderConverter.ConvertBack(System.Object,System.Type[],System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a binding target value to the source binding values.
+            </summary>
+            <param name="value">The value that the binding target produces.</param>
+            <param name="targetTypes">The array of types to convert to. The array length indicates the number and types of values that are suggested for the method to return.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            An array of values that have been converted from the target value back to the source values.
+            </returns>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel">
+            <summary>
+            Representing OlapScrollingPanel
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.AxisProperty">
+            <summary>
+             Identifies the Axis dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.OrientationProperty">
+            <summary>
+             Identifies the Orientation dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.ZoomFactorProperty">
+            <summary>
+             Identifies the ZoomFactor dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.ZoomPositionProperty">
+            <summary>
+             Identifies the ZoomPosition dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.ArrangeOverride(System.Windows.Size)">
+            <summary>
+            When overridden in a derived class, positions child elements and determines a size for a <see cref="T:System.Windows.FrameworkElement"/> derived class.
+            </summary>
+            <param name="finalSize">The final area within the parent that this element should use to arrange itself and its children.</param>
+            <returns>The actual size used.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.MeasureOverride(System.Windows.Size)">
+            <summary>
+            When overridden in a derived class, measures the size in layout required for child elements and determines a size for the <see cref="T:System.Windows.FrameworkElement"/>-derived class.
+            </summary>
+            <param name="availableSize">The available size that this element can give to child elements. Infinity can be specified as a value to indicate that the element will size to whatever content is available.</param>
+            <returns>
+            The size that this element determines it needs during layout, based on its calculations of child element sizes.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.RequestZoomFactor(System.Double)">
+            <summary>
+            Tells panel to set passed zoom factor on corresponding axis.
+            </summary>
+            <param name="zoomFactor">The zoom factor.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.Axis">
+            <summary>
+            Gets or sets the Axis. This is a dependency property.
+            </summary>
+            <value>The Axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.Orientation">
+            <summary>
+            Gets or sets the Orientation. This is a dependency property.
+            </summary>
+            <value>The Orientation.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.ZoomFactor">
+            <summary>
+            Gets or sets the ZoomFactor. This is a dependency property.
+            </summary>
+            <value>The ZoomFactor.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapScrollingPanel.ZoomPosition">
+            <summary>
+            Gets or sets the ZoomPosition. This is a dependency property.
+            </summary>
+            <value>The ZoomPosition.</value>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.WaitingControl.GeometryProperty">
+            <summary>
+            Identifies the Geometry property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.WaitingControl.MaxRadiusPercentProperty">
+            <summary>
+            Identifies the MaxRadiusPercent property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.WaitingControl.MinRadiusPercentProperty">
+            <summary>
+            Identifies the MinRadiusPercent property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.WaitingControl.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Windows.Chart.Olap.WaitingControl"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.WaitingControl.MeasureOverride(System.Windows.Size)">
+            <summary>
+            Called to remeasure a control.
+            </summary>
+            <param name="constraint">The maximum size that the method can return.</param>
+            <returns>
+            The size of the control, up to the maximum specified by <paramref name="constraint"/>.
+            </returns>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapArea">
+            <summary>
+            Represents OLAP Chart area class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapArea.OlapDataManagerProperty">
+            <summary>
+             Identifies the OlapDataManager dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapArea.ChartTypeProperty">
+            <summary>
+             Identifies the ChartType dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapArea.PivotEngineProperty">
+            <summary>
+            Identifies the PivotEngine dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapArea.PrimaryAxisLabelVisibilityProperty">
+            <summary>
+             Toggles the Primary axis expander label scroll panel visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapArea"/> class.
+            </summary>
+            <remarks>
+            Primary and secondary axes are being created automatically.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapArea"/> class.
+            </summary>
+            <remarks>
+            Primary and secondary axes are being created automatically.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.CoercePivotEngine(System.Windows.DependencyObject,System.Object)">
+            <summary>
+            Called to coerce pivot engine.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="baseValue">The base value.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.CoercePrimaryAxis(System.Windows.DependencyObject,System.Object)">
+            <summary>
+            Coerces the primary axis.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="baseValue">The base value.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.DoEvents">
+            <summary>
+            Does the dispatcher events in order to invalidate GUI.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.GetSeriesReadonlyProperties">
+            <summary>
+            Gets the series readonly properties array.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.GetToolTipSupportingChartTypes">
+            <summary>
+            Gets the ToolTip supporting chart types.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.IsToolTipSupported(Syncfusion.Windows.Chart.ChartTypes)">
+            <summary>
+            Determines whether ToolTip is supported for the specified chart type.
+            </summary>
+            <param name="chartType">Type of the chart.</param>
+            <returns>
+            	<c>true</c> if ToolTip is supported for the specified chart type; otherwise, <c>false</c>.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnApplyTemplate">
+            <summary>
+            Invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnAxisElementChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles the <see cref="P:Syncfusion.Windows.Chart.Olap.OlapArea.OlapDataManager"/> state changes.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnChartTypeChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when chart type was changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnOlapDataManagerChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when cube model was changed.
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnPivotEnginePropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when pivot engine property changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnPrimaryAxisChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when primary axis was changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnPrimaryAxisLabelClick(Syncfusion.Windows.Chart.Olap.OlapChartAxis,Syncfusion.Windows.Chart.Olap.OlapLabelClickEvenArgs)">
+            <summary>
+            Called when primary axis label click occurs.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Invoked whenever the effective value of any dependency property on this <see cref="T:System.Windows.FrameworkElement"/> has been updated. The specific dependency property that changed is reported in the arguments parameter. Overrides <see cref="M:System.Windows.DependencyObject.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)"/>.
+            </summary>
+            <param name="e">The event data that describes the property that changed, as well as old and new values.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.SetToolTip(Syncfusion.Windows.Chart.ChartSeries)">
+            <summary>
+            Sets the ToolTip for series.
+            </summary>
+            <param name="series">The series.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.ToggleCellState(Syncfusion.Olap.Engine.PivotCellDescriptor,Syncfusion.Olap.Manager.OlapDataManager)">
+            <summary>
+            Expands or collapses the cell.
+            </summary>
+            <param name="member">The member.</param>
+            <param name="model">The model.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.UpdateSeries(Syncfusion.Olap.Engine.PivotEngine)">
+            <summary>
+            Rebuilds the series.
+            </summary>
+            <param name="engine">The engine.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapArea.UpdateKPIValues(Syncfusion.Olap.Engine.PivotCellDescriptor,Syncfusion.Windows.Chart.ChartSeries)">
+            <summary>
+            Updates the KPI values.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <param name="series">The series.</param>
+            <param name="data">The data.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapArea.ChartType">
+            <summary>
+            Gets or sets the ChartType. This is a dependency property.
+            </summary>
+            <value>The ChartType.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapArea.OlapDataManager">
+            <summary>
+            Gets or sets the cube model.
+            </summary>
+            <value>The cube model.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapArea.PivotEngine">
+            <summary>
+            Gets the value of the PivotEngine. This is a dependency property.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.Windows.Chart.Olap.OlapArea.Series" -->
+        <member name="T:Syncfusion.Windows.Chart.Olap.LabelExpanderState">
+            <summary>
+            Enumeration for LabelExpanderState
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.LabelExpanderState.Expanded">
+            <summary>
+            Expanded State
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.LabelExpanderState.Collapsed">
+            <summary>
+            Collapsed State
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.LabelExpanderState.Hidden">
+            <summary>
+            Hidden State
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle">
+            <summary>
+            Specifies the VisualStyle for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Blend">
+            <summary>
+            Provides Blend Style for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Default">
+            <summary>
+            Provides Default Style for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Metro">
+            <summary>
+            Provides Metro Style for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Office2003">
+            <summary>
+            Provides Office2003 Style for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Office2007Black">
+            <summary>
+            Provides Office2007Black Style for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Office2007Blue">
+            <summary>
+            Provides Office2007Blue Style for OlapChart
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChartVisualStyle.Office2007Silver">
+            <summary>
+            Provides Office2007Silver Style for OlapChart
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.SeriesReadOnlyCollection">
+            <summary>
+            Represents <see cref="T:Syncfusion.Windows.Chart.ChartSeries"/> read only collection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.SeriesReadOnlyCollection.#ctor(Syncfusion.Windows.Chart.ChartSeriesCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.SeriesReadOnlyCollection"/> class.
+            </summary>
+            <param name="series">The series.</param>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.DataPointInfoProvider">
+            <summary>
+            Represent DataPointInfoProvider
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.DataPointInfoProvider.#ctor(Syncfusion.Olap.Engine.PivotValueCellData)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.DataPointInfoProvider"/> class.
+            </summary>
+            <param name="cell">The cell.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.DataPointInfoProvider.Column">
+            <summary>
+            Gets the column.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.DataPointInfoProvider.Measure">
+            <summary>
+            Gets the measure.
+            </summary>
+            <value>The measure.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.DataPointInfoProvider.Row">
+            <summary>
+            Gets the row.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.SeriesToolTipConverter">
+            <summary>
+            Provides olap series tooltip depending on its chart type.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.SeriesToolTipConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value produced by the binding source.</param>
+            <param name="targetType">The type of the binding target property.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.SeriesToolTipConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value that is produced by the binding target.</param>
+            <param name="targetType">The type to convert to.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.IAxisElement.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Dimension.HierarchyName">
+            <summary>
+            Gets or sets the name of the hierarchy.
+            </summary>
+            <value>The name of the hierarchy.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Dimension.LevelName">
+            <summary>
+            Gets or sets the name of the level.
+            </summary>
+            <value>The name of the level.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Dimension.IncludeMembers">
+            <summary>
+            Gets or sets the include members.
+            </summary>
+            <value>The include members.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Dimension.DimensionType">
+            <summary>
+            Gets or sets the type of the dimension.
+            </summary>
+            <value>The type of the dimension.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Dimension.MemberProperties">
+            <summary>
+            Gets or sets the member properties.
+            </summary>
+            <value>The member properties.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Dimension.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Measure.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Kpi.ShowStatus">
+            <summary>
+            Gets or sets a value indicating whether [show status].
+            </summary>
+            <value><c>true</c> if [show status]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Kpi.ShowTrend">
+            <summary>
+            Gets or sets a value indicating whether [show trend].
+            </summary>
+            <value><c>true</c> if [show trend]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Kpi.ShowGoal">
+            <summary>
+            Gets or sets a value indicating whether [show goal].
+            </summary>
+            <value><c>true</c> if [show goal]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Kpi.ShowValue">
+            <summary>
+            Gets or sets a value indicating whether [show value].
+            </summary>
+            <value><c>true</c> if [show value]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Kpi.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.MemberProperty.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.MemberProperty.UniqueName">
+            <summary>
+            Gets or sets the name of the unique.
+            </summary>
+            <value>The name of the unique.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Sort.MeasureUniqueName">
+            <summary>
+            Gets or sets the name of the measure unique.
+            </summary>
+            <value>The name of the measure unique.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Sort.SortOrder">
+            <summary>
+            Gets or sets the sort order.
+            </summary>
+            <value>The sort order.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Sort.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.NamedSet.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.NamedSet.DimensionName">
+            <summary>
+            Gets or sets the name of the dimension.
+            </summary>
+            <value>The name of the dimension.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.NamedSet.DimensionUniqueName">
+            <summary>
+            Gets or sets the name of the dimension unique.
+            </summary>
+            <value>The name of the dimension unique.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.SubSet.StartIndex">
+            <summary>
+            Gets or sets the start index.
+            </summary>
+            <value>The start index.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.SubSet.EndIndex">
+            <summary>
+            Gets or sets the end index.
+            </summary>
+            <value>The end index.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.TopCount.FieldCount">
+            <summary>
+            Gets or sets the field count.
+            </summary>
+            <value>The field count.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.TopCount.MeasureName">
+            <summary>
+            Gets or sets the name of the measure.
+            </summary>
+            <value>The name of the measure.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.TopCount.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.CategoricalAxis">
+            <summary>
+            Holds the list of memebers in Categorical(Column) axis
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.SeriesAxis">
+            <summary>
+            Holds list of members in Series(Row) axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.SlicerAxis">
+            <summary>
+            Holds list of members in Slicer(Filter) axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.CalculatedMembers">
+            <summary>
+            Holds list of calculated members/measures.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.UniqueName">
+            <summary>
+            Gets or sets the name of the unique.
+            </summary>
+            <value>The name of the unique.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.Expression">
+            <summary>
+            Gets or sets the expression.
+            </summary>
+            <value>The expression.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.ElementName">
+            <summary>
+            Gets or sets the name of the element.
+            </summary>
+            <value>The name of the element.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.ElementHierarchyName">
+            <summary>
+            Gets or sets the name of the element hierarchy.
+            </summary>
+            <value>The name of the element hierarchy.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.ElementLevelName">
+            <summary>
+            Gets or sets the name of the element level.
+            </summary>
+            <value>The name of the element level.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.MemberType">
+            <summary>
+            Gets or sets the type of the member.
+            </summary>
+            <value>The type of the member.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.CalculatedMember.AxisPosition">
+            <summary>
+            Gets or sets the axis position.
+            </summary>
+            <value>The axis position.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.StringCollectionToList">
+            <summary>
+            Converter class which is used to convert the string collection into List of string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.StringCollectionToList.CanConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+            <summary>
+            Returns whether this converter can convert an object of the given type to the type of this converter, using the specified context.
+            </summary>
+            <param name="context">An <see cref="T:System.ComponentModel.ITypeDescriptorContext"/> that provides a format context.</param>
+            <param name="sourceType">A <see cref="T:System.Type"/> that represents the type you want to convert from.</param>
+            <returns>
+            true if this converter can perform the conversion; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.StringCollectionToList.ConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object)">
+            <summary>
+            Converts the given object to the type of this converter, using the specified context and culture information.
+            </summary>
+            <param name="context">An <see cref="T:System.ComponentModel.ITypeDescriptorContext"/> that provides a format context.</param>
+            <param name="culture">The <see cref="T:System.Globalization.CultureInfo"/> to use as the current culture.</param>
+            <param name="value">The <see cref="T:System.Object"/> to convert.</param>
+            <returns>
+            An <see cref="T:System.Object"/> that represents the converted value.
+            </returns>
+            <exception cref="T:System.NotSupportedException">The conversion cannot be performed. </exception>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.DimesnionType">
+            <summary>
+            Type of Dimension.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.DimesnionType.Include">
+            <summary>
+            Specifies the Included Dimension.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.DimesnionType.Exclude">
+            <summary>
+            Specifies the Excluded Dimension.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OrderOfSort">
+            <summary>
+            Sort Orders.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OrderOfSort.Asc">
+            <summary>
+            Ascending order.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OrderOfSort.Desc">
+            <summary>
+            Descending order
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OrderOfSort.BAsc">
+            <summary>
+            Break hierarchy with ascending(on sorting).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OrderOfSort.BDesc">
+            <summary>
+            Break hierachy with descending(on sorting).
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.PositionOfAxis">
+            <summary>
+            Axis Position.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.PositionOfAxis.Categorical">
+            <summary>
+            Categorical(column) axis.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.PositionOfAxis.Series">
+            <summary>
+            Series(row) axis.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.PositionOfAxis.Slicer">
+            <summary>
+            Slicer(filter) axis.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.MemberyType">
+            <summary>
+            Type of Calculated Member.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.MemberyType.Measure">
+            <summary>
+            Specifies Calculated Measure.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.MemberyType.Dimension">
+            <summary>
+            Specifies Calculated Dimension.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapLabelClickEvenArgs">
+            <summary>
+            Represents olap label click event arguments class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapChartRefreshEventArgs">
+            <summary>
+            Represents drill down event args.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartRefreshEventArgs.ChartArea">
+            <summary>
+            Gets the chart area.
+            </summary>
+            <value>The chart area.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartRefreshEventArgs.ShowDefaultLoadingIndicator">
+            <summary>
+            Gets or sets a value indicating whether default loading indicator should be shown.
+            </summary>
+            <value>
+            	<c>true</c> if default loading indicator is shown; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.OlapChart">
+            <summary>
+            Represents Olap Chart control.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.ChartTypeProperty">
+            <summary>
+            Identifies the ChartType dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.CornerRadiusProperty">
+            <summary>
+            Identifies the CornerRadius dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.GridBackgroundProperty">
+            <summary>
+            Identifies the GridBackground dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.GridLineStrokeProperty">
+            <summary>
+            Identifies the GridLineStroke dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.LegendProperty">
+            <summary>
+            Identifies the Legend dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.OlapDataManagerProperty">
+            <summary>
+            Identifies the OlapDataManager dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.PrimaryAxisProperty">
+            <summary>
+            Identifies the Primary axis dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.SecondaryAxisProperty">
+            <summary>
+            Identifies the SecondaryAxis dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Chart.Olap.OlapChart.VisualStyleProperty">
+            <summary>
+            Visual Style Dependency Property
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.CanExecuteCancelZoomingCommand(System.Object,System.Windows.Input.CanExecuteRoutedEventArgs)">
+            <summary>
+            Determines whether <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> can execute cancel zooming command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.CanExecuteRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.CanExecuteSwitchZoomingCommand(System.Object,System.Windows.Input.CanExecuteRoutedEventArgs)">
+            <summary>
+            Determines whether <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> can execute switch zooming command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.CanExecuteRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.CanExecuteZoomInCommand(System.Object,System.Windows.Input.CanExecuteRoutedEventArgs)">
+            <summary>
+            Determines whether <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> can execute zoom in command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.CanExecuteRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.CanExecuteZoomOutCommand(System.Object,System.Windows.Input.CanExecuteRoutedEventArgs)">
+            <summary>
+            Determines whether <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> can execute zoom out command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.CanExecuteRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.CanExecuteZoomResetCommand(System.Object,System.Windows.Input.CanExecuteRoutedEventArgs)">
+            <summary>
+            Determines whether this <see cref="T:Syncfusion.Windows.Chart.Olap.OlapChart"/> can execute zoom reset command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.CanExecuteRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.CoercePrimaryAxis(System.Windows.DependencyObject,System.Object)">
+            <summary>
+            Coerces the primary axis.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="baseValue">The base value.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnVisualStyleChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Calling method when [VisualStyle changed]
+            </summary>
+            <param name="dependencyObject">Olap Chart</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.DataBind">
+            <summary>
+            Binds the data.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnCancelZoomingCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles cancel zooming command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnCopyCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles copy command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnPrintCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Called when print command is executed.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnSaveCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles save command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnSwitchPrintingCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles switch printing command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnSwitchZoomingCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles switch zooming command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnZoomInCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles zoom in command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnZoomOutCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handles zoom out command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.OnZoomResetCommand(System.Object,System.Windows.Input.ExecutedRoutedEventArgs)">
+            <summary>
+            Handeles zoom reset command.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.ExecutedRoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.Print(System.Windows.Rect)">
+            <summary>
+            Prints the specified area of olap chart.
+            </summary>
+            <param name="printArea">The print area.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Chart.Olap.OlapChart.VerifyAreaAccess(System.String)">
+            <summary>
+            Verifies the area access.
+            </summary>
+            <param name="memberName">Name of the member.</param>
+            <exception cref="T:System.NotSupportedException"/>
+        </member>
+        <member name="E:Syncfusion.Windows.Chart.Olap.OlapChart.AfterRefresh">
+            <summary>
+            Occurs after OLAP area refresh.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Windows.Chart.Olap.OlapChart.BeforeRefresh">
+            <summary>
+            Occurs before area refresh.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.SharedDataManagerName">
+            <summary>
+            Gets or sets the name of the shared data manager.
+            </summary>
+            <value>The name of the shared data manager.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.ReportName">
+            <summary>
+            Gets or sets the name of the report.
+            </summary>
+            <value>The name of the report.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.CurrentCubeName">
+            <summary>
+            Gets or sets the name of the current cube.
+            </summary>
+            <value>The name of the current cube.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.CategoricalAxis">
+            <summary>
+            Gets or sets the categorical axis.
+            </summary>
+            <value>The categorical axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.SeriesAxis">
+            <summary>
+            Gets or sets the series axis.
+            </summary>
+            <value>The series axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.SlicerAxis">
+            <summary>
+            Gets or sets the slicer axis.
+            </summary>
+            <value>The slicer axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.CalculatedMembers">
+            <summary>
+            Gets or sets the calculated members.
+            </summary>
+            <value>The calculated members.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.DesignerSettings">
+            <summary>
+            Gets or sets the designer settings.
+            </summary>
+            <value>The designer settings.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.ChartAppearance">
+            <summary>
+            Gets or sets the chart appearance.
+            </summary>
+            <value>The chart appearance.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.ChartType">
+            <summary>
+            Gets or sets the type of the chart.
+            </summary>
+            <value>The type of the chart.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.ColorModel">
+            <summary>
+            Gets the color model used to paint series.
+            </summary>
+            <value>The color model.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.CornerRadius">
+            <summary>
+            Gets or sets the corner radius of OLAP Chart.
+            </summary>
+            <value>The corner radius.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.GridBackground">
+            <summary>
+            Gets or sets the grid background.
+            </summary>
+            <value>The grid background.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.LabelForeground">
+            <summary>
+            Get or sets AxisLabelForegroundbrush
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.GridLineStroke">
+            <summary>
+            Gets or sets the grid line stroke.
+            </summary>
+            <value>The grid line stroke.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.Legend">
+            <summary>
+            Gets or sets the cube model.
+            </summary>
+            <value>The cube model instance.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.OlapDataManager">
+            <summary>
+            Gets or sets the cube model.
+            </summary>
+            <value>The cube model instance.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.PrimaryAxis">
+            <summary>
+            Gets or sets the primary axis.
+            </summary>
+            <value>The primary axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.ShowPrimaryAxisLabelBoder">
+            <summary>
+            Gets or sets a value indicating whether [show primary axis label boder].
+            </summary>
+            <value>
+            	<c>true</c> if [show primary axis label boder]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.SecondaryAxis">
+            <summary>
+            Gets or sets the secondary axis.
+            </summary>
+            <value>The secondary axis.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.Series">
+            <summary>
+            Gets the series collection.
+            </summary>
+            <value>The series.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.DisplayMode">
+            <summary>
+            Gets or sets the display mode.
+            </summary>
+            <value>The display mode.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.SeriesToolTipTemplate">
+            <summary>
+            Gets or sets the tool tip template.
+            </summary>
+            <value>The tool tip template.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.KpiAlignment">
+            <summary>
+            Gets or sets the kpi alignment.
+            </summary>
+            <value>The kpi alignment.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.IsDataBindCalled">
+            <summary>
+            Gets or sets a value indicating whether this instance is data bind called.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is data bind called; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChart.VisualStyle">
+            <summary>
+            Gets or Sets the VisualStyle for OlapChart
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartCommands.ShowAppearanceDialog">
+            <summary>
+            Gets the command for show appearance dialog.
+            </summary>
+            <value>The show appearance dialog.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartCommands.DataBind">
+            <summary>
+            Gets the command for data bind.
+            </summary>
+            <value>The data bind.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.OlapChartCommands.SetChartApperanceDetails">
+            <summary>
+            Gets the command to set chart apperance details for OlapChart.
+            </summary>
+            <value>The set chart apperance details.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Appearance_Tab">
+            <summary>
+              Looks up a localized string similar to Appearance.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Axis_Tab">
+            <summary>
+              Looks up a localized string similar to Axis Labels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_AxisLabel_FontColor">
+            <summary>
+              Looks up a localized string similar to Font Color.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_AxisLabel_FontFace">
+            <summary>
+              Looks up a localized string similar to Font Face.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_AxisLabel_FontStyle">
+            <summary>
+              Looks up a localized string similar to Font Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_BackgroundStyle_Header">
+            <summary>
+              Looks up a localized string similar to Background Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_BorderColor">
+            <summary>
+              Looks up a localized string similar to Color:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_BorderStyle_Header">
+            <summary>
+              Looks up a localized string similar to Border Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_BorderWidth">
+            <summary>
+              Looks up a localized string similar to Width:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_CancleButton">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Chart_Tab">
+            <summary>
+              Looks up a localized string similar to Chart.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_ChartBackground">
+            <summary>
+              Looks up a localized string similar to Chart Control:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_ChartInterior">
+            <summary>
+              Looks up a localized string similar to Chart Interior:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_ChartPalette">
+            <summary>
+              Looks up a localized string similar to Chart Palette:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_ChartStyle_Header">
+            <summary>
+              Looks up a localized string similar to Chart Style.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_ChartType">
+            <summary>
+              Looks up a localized string similar to Chart Type:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_CircleAsSymbol">
+            <summary>
+              Looks up a localized string similar to Circle.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_LabelVisibility_Header">
+            <summary>
+              Looks up a localized string similar to Label Visibility.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_LegendCheckBoxVisiblity">
+            <summary>
+              Looks up a localized string similar to Show CheckBox.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_LegendPosition">
+            <summary>
+              Looks up a localized string similar to Position:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Legends_Header">
+            <summary>
+              Looks up a localized string similar to Legends.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_LegendVisibility">
+            <summary>
+              Looks up a localized string similar to Show Legend.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_OkButton">
+            <summary>
+              Looks up a localized string similar to OK.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Point_Labels_Tab">
+            <summary>
+              Looks up a localized string similar to Point Labels.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_RectanglAsSymbol">
+            <summary>
+              Looks up a localized string similar to Rectangle.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_SeriesNameAsLabelContent">
+            <summary>
+              Looks up a localized string similar to Series Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_SymbolVisibility_Header">
+            <summary>
+              Looks up a localized string similar to Symbol Visibility.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Title">
+            <summary>
+              Looks up a localized string similar to Chart Appearance Dialog.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_TriangleAsSymbol">
+            <summary>
+              Looks up a localized string similar to Triangle.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_XAxis_Header">
+            <summary>
+              Looks up a localized string similar to X Axis.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_XValueAsLabelContent">
+            <summary>
+              Looks up a localized string similar to X Value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_Yaxis_Header">
+            <summary>
+              Looks up a localized string similar to Y Axis.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Chart.Olap.Resources.Syncfusion_OlapChart_WPF.OlapChart_Dialog_YValueAsLabelContent">
+            <summary>
+              Looks up a localized string similar to Y Value.
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

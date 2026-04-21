@@ -1,0 +1,523 @@
+﻿<UserControl x:Class="EplusE.Inspire.Variantenmanagement.View.AnweisungEditView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:ctl="clr-namespace:EplusE.Inspire.Controls;assembly=EplusE.Inspire.Controls"
+             xmlns:design="clr-namespace:EplusE.Inspire.Variantenmanagement.Design"
+             xmlns:Windows="clr-namespace:EplusE.Inspire.Common.Windows;assembly=EplusE.Inspire.Common"
+             xmlns:Fluent="clr-namespace:Fluent;assembly=Fluent"
+             xmlns:Properties="clr-namespace:EplusE.Inspire.Variantenmanagement.Properties"
+             xmlns:local="clr-namespace:EplusE.Inspire.Mvvm;assembly=EplusE.Inspire.Mvvm"
+             xmlns:View="clr-namespace:EplusE.Inspire.Variantenmanagement.View"
+             xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+             xmlns:Command="clr-namespace:GalaSoft.MvvmLight.Command;assembly=GalaSoft.MvvmLight.Extras.WPF4"
+             mc:Ignorable="d" d:DesignHeight="500" d:DesignWidth="1200"
+             d:DataContext="{d:DesignInstance Type=design:AnweisungEditDesignData, IsDesignTimeCreatable=True}">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Fluent;component/Themes/Generic.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <DataTemplate x:Key="GalleryItemTemplate" DataType="{x:Type Windows:StyleInfo}">
+                <StackPanel Orientation="Vertical">
+                    <Label Content="AaBbCcDd" Style="{Binding Style}" Width="70" Height="31" VerticalContentAlignment="Bottom" />
+                    <TextBlock Text="{Binding Name}" HorizontalAlignment="Center" />
+                </StackPanel>
+            </DataTemplate>
+
+            <Style x:Key="MyRibbonTabControlStyle" TargetType="{x:Type Fluent:RibbonTabControl}">
+                <Setter Property="VerticalAlignment" Value="Top" />
+                <Setter Property="FocusManager.IsFocusScope" Value="False" />
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="{x:Type Fluent:RibbonTabControl}">
+                            <ControlTemplate.Resources>
+                                <!--Button in Scroll Control Style-->
+                                <ControlTemplate x:Key="ScrollButtonControlTemplate" TargetType="{x:Type RepeatButton}">
+                                    <Border x:Name="border" BorderThickness="1" CornerRadius="2" BorderBrush="{StaticResource ScrollViewerButtonBorderBrush}" Height="Auto" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="{StaticResource ScrollViewerButtonBackgroundBrush}">
+                                        <Border x:Name="border1" Height="Auto" BorderBrush="{StaticResource TransparentBrush}" BorderThickness="1" CornerRadius="2" Background="{StaticResource TransparentBrush}">
+                                            <Grid Height="Auto">
+                                                <Rectangle x:Name="rectangle" StrokeThickness="0" Visibility="Collapsed">
+                                                    <Rectangle.Fill>
+                                                        <RadialGradientBrush Center="0.503,1" GradientOrigin="0.503,1" RadiusY="0.202">
+                                                            <GradientStop Color="#7FFFFFFF" Offset="0" />
+                                                            <GradientStop Offset="1" />
+                                                        </RadialGradientBrush>
+                                                    </Rectangle.Fill>
+                                                </Rectangle>
+                                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                            </Grid>
+                                        </Border>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="False" />
+                                        <Trigger Property="IsPressed" Value="True">
+                                            <Setter Property="BorderBrush" TargetName="border" Value="{StaticResource ButtonPressedOuterBorderBrush}" />
+                                            <Setter Property="Background" TargetName="border" Value="{StaticResource ButtonPressedOuterBackgroundBrush}" />
+                                            <Setter Property="Background" TargetName="border1" Value="{StaticResource ButtonPressedInnerBackgroundBrush}" />
+                                            <Setter Property="BorderBrush" TargetName="border1" Value="{StaticResource ButtonPressedInnerBorderBrush}" />
+                                        </Trigger>
+                                        <Trigger Property="IsEnabled" Value="False" />
+                                        <MultiTrigger>
+                                            <MultiTrigger.Conditions>
+                                                <Condition Property="IsMouseOver" Value="True" />
+                                                <Condition Property="IsPressed" Value="False" />
+                                            </MultiTrigger.Conditions>
+                                            <Setter Property="BorderBrush" TargetName="border1" Value="{StaticResource ButtonHoverInnerBorderBrush}" />
+                                            <Setter Property="Background" TargetName="border1" Value="{StaticResource ButtonHoverInnerBackgroundBrush}" />
+                                            <Setter Property="Background" TargetName="border" Value="{StaticResource ButtonHoverOuterBackgroundBrush}" />
+                                            <Setter Property="BorderBrush" TargetName="border" Value="{StaticResource ButtonHoverOuterBorderBrush}" />
+                                            <Setter Property="Visibility" TargetName="rectangle" Value="Visible" />
+                                        </MultiTrigger>
+                                        <MultiTrigger>
+                                            <MultiTrigger.Conditions>
+                                                <Condition Property="IsKeyboardFocusWithin" Value="True" />
+                                                <Condition Property="IsPressed" Value="False" />
+                                            </MultiTrigger.Conditions>
+                                            <Setter Property="BorderBrush" TargetName="border1" Value="{StaticResource ButtonHoverInnerBorderBrush}" />
+                                            <Setter Property="Background" TargetName="border1" Value="{StaticResource ButtonHoverInnerBackgroundBrush}" />
+                                            <Setter Property="Background" TargetName="border" Value="{StaticResource ButtonHoverOuterBackgroundBrush}" />
+                                            <Setter Property="BorderBrush" TargetName="border" Value="{StaticResource ButtonHoverOuterBorderBrush}" />
+                                        </MultiTrigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                                <Style x:Key="ScrollButtonStyle" TargetType="{x:Type RepeatButton}">
+                                    <Setter Property="Template" Value="{StaticResource ScrollButtonControlTemplate}" />
+                                    <Setter Property="Foreground" Value="{StaticResource DefaultFontBrush}" />
+                                    <Setter Property="FocusVisualStyle" Value="{StaticResource ControlStyleEmptyFocus}" />
+                                </Style>
+                                <MenuScrollingVisibilityConverter x:Key="MenuScrollingVisibilityConverter" />
+                                <Style TargetType="{x:Type ScrollViewer}">
+                                    <Setter Property="FocusManager.IsFocusScope" Value="False" />
+                                    <Setter Property="Template">
+                                        <Setter.Value>
+                                            <ControlTemplate TargetType="{x:Type ScrollViewer}">
+                                                <Grid x:Name="Grid" Background="{TemplateBinding Background}" IsHitTestVisible="True">
+                                                    <ScrollContentPresenter Margin="{TemplateBinding Padding}" x:Name="PART_ScrollContentPresenter" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" CanContentScroll="{TemplateBinding CanContentScroll}" IsHitTestVisible="True" />
+                                                    <RepeatButton Command="{x:Static ScrollBar.LineLeftCommand}" CommandTarget="{Binding RelativeSource={RelativeSource TemplatedParent}}" Focusable="false" HorizontalAlignment="Left" Width="13" Height="Auto" VerticalAlignment="Stretch" Style="{StaticResource ScrollButtonStyle}">
+                                                        <RepeatButton.Visibility>
+                                                            <MultiBinding FallbackValue="Visibility.Collapsed" Converter="{StaticResource MenuScrollingVisibilityConverter}" ConverterParameter="0">
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="ComputedHorizontalScrollBarVisibility" />
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="HorizontalOffset" />
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="ExtentWidth" />
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="ViewportWidth" />
+                                                            </MultiBinding>
+                                                        </RepeatButton.Visibility>
+                                                        <Path Fill="Black" Stretch="Fill" Stroke="{x:Null}" StrokeThickness="0" HorizontalAlignment="Center" Margin="0" VerticalAlignment="Center" Width="3" Height="5" Data="M0,0L1,1 1,-1z" />
+                                                    </RepeatButton>
+                                                    <RepeatButton Command="{x:Static ScrollBar.LineRightCommand}" CommandTarget="{Binding RelativeSource={RelativeSource TemplatedParent}}" Focusable="false" HorizontalAlignment="Right" Width="13" Height="Auto" VerticalAlignment="Stretch" Style="{StaticResource ScrollButtonStyle}">
+                                                        <RepeatButton.Visibility>
+                                                            <MultiBinding FallbackValue="Visibility.Collapsed" Converter="{StaticResource MenuScrollingVisibilityConverter}" ConverterParameter="100">
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="ComputedHorizontalScrollBarVisibility" />
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="HorizontalOffset" />
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="ExtentWidth" />
+                                                                <Binding RelativeSource="{RelativeSource TemplatedParent}" Path="ViewportWidth" />
+                                                            </MultiBinding>
+                                                        </RepeatButton.Visibility>
+                                                        <Path Fill="Black" Stretch="Fill" Stroke="{x:Null}" StrokeThickness="0" HorizontalAlignment="Center" Margin="0" VerticalAlignment="Center" Width="3" Height="5" Data="M1,0L0,1 0,-1z" />
+                                                    </RepeatButton>
+                                                </Grid>
+                                            </ControlTemplate>
+                                        </Setter.Value>
+                                    </Setter>
+                                    <Setter Property="CanContentScroll" Value="True" />
+                                    <Setter Property="HorizontalScrollBarVisibility" Value="Auto" />
+                                    <Setter Property="VerticalScrollBarVisibility" Value="Disabled" />
+                                </Style>
+                            </ControlTemplate.Resources>
+                            <Grid x:Name="ContentGrid" Height="Auto" VerticalAlignment="Top">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="0" />
+                                    <RowDefinition x:Name="rowDefinition" Height="86" />
+                                    <RowDefinition x:Name="rowDefinition1" Height="{TemplateBinding ContentGapHeight}" />
+                                </Grid.RowDefinitions>
+                                <!--<Border x:Name="border" HorizontalAlignment="Stretch" Margin="0,-1,0,0" Width="Auto" BorderThickness="0,1" Grid.Row="1" BorderBrush="{Binding Path=SelectedItem.BorderBrush, RelativeSource={RelativeSource TemplatedParent}}" Background="{StaticResource RibbonBackgoundBrush}" />-->
+                                <!--<Rectangle Margin="0,-1,0,0" Grid.Row="1" Width="50" Stroke="Black" Height="1" HorizontalAlignment="Left" VerticalAlignment="Top" StrokeThickness="1">
+                                    <Rectangle.OpacityMask>
+                                        <LinearGradientBrush EndPoint="1,0.5" StartPoint="0,0.5">
+                                            <GradientStop Color="#66000000" Offset="0" />
+                                            <GradientStop Color="Transparent" Offset="1" />
+                                        </LinearGradientBrush>
+                                    </Rectangle.OpacityMask>
+                                </Rectangle>
+                                <Rectangle Margin="0,-1,0,0" Grid.Row="1" Width="50" Stroke="Black" Height="1" HorizontalAlignment="Right" VerticalAlignment="Top" StrokeThickness="1">
+                                    <Rectangle.OpacityMask>
+                                        <LinearGradientBrush EndPoint="0,0.5" StartPoint="1,0.5">
+                                            <GradientStop Color="#66000000" Offset="0" />
+                                            <GradientStop Color="Transparent" Offset="1" />
+                                        </LinearGradientBrush>
+                                    </Rectangle.OpacityMask>
+                                </Rectangle>-->
+                                <Border HorizontalAlignment="Stretch" Margin="1,0,1,1" Grid.Row="1" Grid.RowSpan="1">
+                                    <ContentControl x:Name="mainContentControl" Margin="0,1,0,0">
+                                        <ContentPresenter ContentSource="SelectedContent" x:Name="contentPresenter" HorizontalAlignment="Stretch" Margin="0" />
+                                    </ContentControl>
+                                </Border>
+                                <Border x:Name="shadowBorder" Margin="0,-1,0,0" VerticalAlignment="Stretch" Width="Auto" Grid.Row="2" Grid.RowSpan="1" BorderThickness="0,1,0,0" BorderBrush="{Binding Path=SelectedItem.BorderBrush, RelativeSource={RelativeSource TemplatedParent}}" Background="{Binding Path=SelectedItem.BorderBrush, RelativeSource={RelativeSource TemplatedParent}}">
+                                    <Border.OpacityMask>
+                                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                            <GradientStop Color="Black" Offset="0.003" />
+                                            <GradientStop Color="#00000000" Offset="0.991" />
+                                            <GradientStop Color="#7F0A0A0A" Offset="0.16" />
+                                            <GradientStop Color="#FF040404" Offset="0.15" />
+                                        </LinearGradientBrush>
+                                    </Border.OpacityMask>
+                                </Border>
+                                <Border x:Name="shadowBorder_Copy" Margin="0,-1,0,0" VerticalAlignment="Stretch" Width="Auto" Grid.Row="2" Grid.RowSpan="1" BorderThickness="0,1,0,0" Background="Black" BorderBrush="Black" Opacity="0.3">
+                                    <Border.OpacityMask>
+                                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                            <GradientStop Color="Black" Offset="0.003" />
+                                            <GradientStop Color="#00000000" Offset="0.991" />
+                                            <GradientStop Color="#7F0A0A0A" Offset="0.16" />
+                                            <GradientStop Color="#FF040404" Offset="0.15" />
+                                        </LinearGradientBrush>
+                                    </Border.OpacityMask>
+                                </Border>
+                                <Grid x:Name="TabsGrid" HorizontalAlignment="Stretch" Margin="0" Width="Auto" Grid.RowSpan="1">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <DockPanel LastChildFill="True">
+                                        <ContentPresenter VerticalAlignment="Top" ContentSource="Menu" DockPanel.Dock="Left" />
+                                        <Fluent:RibbonScrollViewer x:Name="scrollViewer" DockPanel.Dock="Right" HorizontalAlignment="Left" Margin="0,-7,1,0" Width="Auto" Style="{StaticResource RibbonTabScrollViewer}" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled" IsHitTestVisible="True">
+                                            <Fluent:RibbonTabsContainer x:Name="PART_TabsContainer" IsItemsHost="True" Height="Auto" HorizontalAlignment="Stretch" FocusManager.IsFocusScope="False" Margin="0" />
+                                        </Fluent:RibbonScrollViewer>
+                                    </DockPanel>
+                                    <!--<StackPanel x:Name="toolbarPlaceholder" HorizontalAlignment="Left" Grid.Column="1" Orientation="Horizontal" Margin="0,0,0,1">
+                                        <Grid Width="22" Height="22">
+                                            <Image x:Name="image" Source="/Fluent;Component/Themes/Office2010/Images/RibbonPin.png" Stretch="None" Visibility="Collapsed" />
+                                            <Fluent:ToggleButton x:Name="PART_MinimizeButton" Margin="0" Width="22" Height="22" Size="Small" Style="{StaticResource RibbonTabControlToggleButtonStyle}" IsChecked="{Binding Path=IsMinimized, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" />
+                                        </Grid>
+                                        <StackPanel x:Name="PART_ToolbarPanel" Orientation="Horizontal" FocusManager.IsFocusScope="False" />
+                                    </StackPanel>-->
+                                </Grid>
+                                <Popup x:Name="PART_Popup" PlacementTarget="{Binding Path=SelectedTabItem,RelativeSource={RelativeSource TemplatedParent}, Mode=OneWay}" StaysOpen="True" AllowsTransparency="True" PopupAnimation="Fade" VerticalOffset="-1" IsOpen="{TemplateBinding IsDropDownOpen}" HorizontalOffset="0" Placement="Custom">
+                                    <Grid Width="Auto" Height="Auto" Margin="0,20">
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="86" />
+                                            <RowDefinition Height="5" />
+                                        </Grid.RowDefinitions>
+                                        <Border Height="Auto" BorderBrush="{Binding Path=SelectedItem.BorderBrush, RelativeSource={RelativeSource TemplatedParent}}" Background="{StaticResource RibbonBackgoundBrush}" BorderThickness="0,1">
+                                            <ContentControl x:Name="contentControl" Margin="0" />
+                                        </Border>
+                                        <Border Margin="0,-1,0,0" VerticalAlignment="Bottom" Width="Auto" Grid.Row="1" Grid.RowSpan="1" BorderThickness="0,1,0,0" Height="6" BorderBrush="{Binding Path=SelectedItem.BorderBrush, RelativeSource={RelativeSource TemplatedParent}}" Background="{Binding Path=SelectedItem.BorderBrush, RelativeSource={RelativeSource TemplatedParent}}">
+                                            <Border.OpacityMask>
+                                                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                                    <GradientStop Color="Black" Offset="0.003" />
+                                                    <GradientStop Color="#00000000" Offset="0.991" />
+                                                    <GradientStop Color="#7F0A0A0A" Offset="0.16" />
+                                                    <GradientStop Color="#FF040404" Offset="0.15" />
+                                                </LinearGradientBrush>
+                                            </Border.OpacityMask>
+                                        </Border>
+                                        <Border Margin="0" VerticalAlignment="Bottom" Width="Auto" Grid.Row="1" Grid.RowSpan="1" BorderThickness="0,1,0,0" Height="6" BorderBrush="Black" Background="Black" Opacity="0.3">
+                                            <Border.OpacityMask>
+                                                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                                    <GradientStop Color="Black" Offset="0.003" />
+                                                    <GradientStop Color="#00000000" Offset="0.991" />
+                                                    <GradientStop Color="#7F0A0A0A" Offset="0.16" />
+                                                    <GradientStop Color="#FF040404" Offset="0.15" />
+                                                </LinearGradientBrush>
+                                            </Border.OpacityMask>
+                                        </Border>
+                                    </Grid>
+                                </Popup>
+                            </Grid>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMinimized" Value="True">
+                                    <Setter Property="Height" TargetName="rowDefinition" Value="0" />
+                                    <Setter Property="Height" TargetName="rowDefinition1" Value="0" />
+                                    <Setter Property="Content" TargetName="mainContentControl" Value="{x:Null}" />
+                                    <Setter Property="Content" TargetName="contentControl" Value="{Binding ElementName=contentPresenter, Mode=OneWay}" />
+                                    <!--<Setter Property="Visibility" TargetName="border" Value="Collapsed" /> -->
+                                    <Setter Property="Visibility" TargetName="shadowBorder" Value="Collapsed" />
+                                    <!--<Setter Property="Visibility" TargetName="image" Value="Collapsed" />-->
+                                </Trigger>
+                                <!--<MultiTrigger>
+                                    <MultiTrigger.Conditions>
+                                        <Condition Property="IsDropDownOpen" Value="True" />
+                                        <Condition Property="IsMinimized" Value="True" />
+                                    </MultiTrigger.Conditions>
+                                    <Setter Property="Visibility" TargetName="image" Value="Visible" />
+                                    <Setter Property="Opacity" TargetName="PART_MinimizeButton" Value="0" />
+                                </MultiTrigger>-->
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="Foreground" Value="{StaticResource DefaultFontBrush}" />
+                <Setter Property="FontFamily" Value="{StaticResource DefaultFontFamily}" />
+                <Setter Property="FontSize" Value="{StaticResource DefaultFontSize}" />
+            </Style>
+
+            <ControlTemplate x:Key="MyRibbonControlTemplate" TargetType="{x:Type Fluent:Ribbon}">
+                <ControlTemplate.Resources />
+                <Grid x:Name="PART_LayoutRoot" Width="Auto" Height="Auto">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <!--<Fluent:RibbonTitleBar x:Name="PART_RibbonTitleBar" Height="25" Style="{StaticResource RibbonTitleBarStyle}" Margin="20,0,113,0" VerticalAlignment="Top">
+                        <Fluent:RibbonTitleBar.Header>
+                            <Grid>
+                                <Rectangle x:Name="rectangle" Fill="#7FFFFFFF" Stroke="{x:Null}" StrokeThickness="0" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,2,0,3" Width="{Binding ActualWidth, ElementName=PART_Title, Mode=Default}" Height="{Binding ActualHeight, ElementName=PART_Title, Mode=Default}" RadiusX="2" RadiusY="2">
+                                    <Rectangle.Effect>
+                                        <BlurEffect Radius="10" />
+                                    </Rectangle.Effect>
+                                </Rectangle>
+                                <TextBlock x:Name="PART_Title" Margin="4,0,4,0" VerticalAlignment="Center" d:LayoutOverrides="Width" HorizontalAlignment="Center" Text="{Binding Path=Title,RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" Foreground="Black" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" />
+                            </Grid>
+                        </Fluent:RibbonTitleBar.Header>
+                    </Fluent:RibbonTitleBar>-->
+                    <Fluent:RibbonTabControl Menu="{TemplateBinding Menu}" Style="{StaticResource MyRibbonTabControlStyle}" x:Name="PART_RibbonTabControl" 
+                                             Margin="0,0,0,0" Focusable="False" ContextMenu="{Binding ContextMenu, ElementName=PART_LayoutRoot}" />
+                   
+                    <Border x:Name="border" Margin="0,-2,0,0" BorderBrush="{StaticResource QuickAccessToolBarOutterBorderBrush}" BorderThickness="0,1" Grid.Row="1" Height="26">
+                        <Border BorderBrush="{StaticResource QuickAccessToolBarInnerBorderBrush}" BorderThickness="0,1" Background="{StaticResource QuickAccessToolBarInnerBackgroundBrush}">
+                            <ContentControl x:Name="contentControl" HorizontalAlignment="Left">
+                                <Fluent:QuickAccessToolBar x:Name="PART_QuickAccessToolBar" Style="{StaticResource QuickAccessToolbarStyle}" ShowAboveRibbon="{Binding ShowQuickAccessToolBarAboveRibbon, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" HorizontalAlignment="Left" />
+                            </ContentControl>
+                        </Border>
+                    </Border>
+                    <Grid x:Name="grid" Margin="28,0,113,0" Height="30" IsHitTestVisible="False" VerticalAlignment="Top" Visibility="Collapsed" HorizontalAlignment="Left">
+                        <Rectangle x:Name="rectangle5" Fill="#7FFFFFFF" Stroke="{x:Null}" StrokeThickness="0" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="-4,5,-4,3" Width="{Binding ActualWidth, ElementName=PART_Title, Mode=Default}" Height="{Binding ActualHeight, ElementName=PART_Title, Mode=Default}" RadiusX="2" RadiusY="2">
+                            <Rectangle.Effect>
+                                <BlurEffect Radius="10" />
+                            </Rectangle.Effect>
+                        </Rectangle>
+                        <TextBlock x:Name="textBlock5" Margin="0,3,0,0" VerticalAlignment="Center" d:LayoutOverrides="Width" HorizontalAlignment="Left" Text="{Binding Path=Title,RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" Foreground="Black" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" />
+                    </Grid>
+                </Grid>
+                <ControlTemplate.Triggers>
+                   
+                    <Trigger Property="IsQuickAccessToolBarVisible" Value="False">
+                        <Setter Property="Visibility" TargetName="border" Value="Collapsed" />
+                        <Setter Property="Visibility" TargetName="PART_QuickAccessToolBar" Value="Collapsed" />
+                       
+                    </Trigger>
+                    <Trigger Property="IsCollapsed" Value="True">
+                        <!--<Setter Property="Visibility" TargetName="PART_RibbonTitleBar" Value="Collapsed" />-->
+                        <Setter Property="Visibility" TargetName="PART_RibbonTabControl" Value="Collapsed" />
+                        <!--<Setter Property="Visibility" TargetName="button" Value="Collapsed"/>-->
+                        <Setter Property="Visibility" TargetName="border" Value="Collapsed" />
+                        <Setter Property="Visibility" TargetName="grid" Value="Visible" />
+                        <Setter Property="Margin" TargetName="rectangle5" Value="0,5,0,3" />
+                        <Setter Property="Margin" TargetName="textBlock5" Value="4,3,4,0" />
+                        <Setter Property="Width" TargetName="rectangle5" Value="{Binding ActualWidth, ElementName=grid, Mode=Default}" />
+                    </Trigger>
+                    <Trigger Property="ShowQuickAccessToolBarAboveRibbon" Value="True">
+                        <Setter Property="Content" TargetName="contentControl" Value="{x:Null}" />
+                        <!--<Setter Property="QuickAccessToolBar" TargetName="PART_RibbonTitleBar" Value="{Binding ElementName=PART_QuickAccessToolBar, Mode=OneWay}" /> -->
+                        <Setter Property="Visibility" TargetName="border" Value="Collapsed" />
+                        <Setter Property="Margin" TargetName="PART_QuickAccessToolBar" Value="0,2,0,0" />
+                    </Trigger>
+                  
+                </ControlTemplate.Triggers>
+            </ControlTemplate>
+
+            <ContextMenu x:Key="ContextMenu">
+                <MenuItem DataContext="{Binding UndoCommand}" Style="{StaticResource MenuWithIcon}"/>
+                <MenuItem DataContext="{Binding RedoCommand}" Style="{StaticResource MenuWithIcon}"/>
+                <Separator />
+                <MenuItem DataContext="{Binding CutCommand}" Style="{StaticResource MenuWithIcon}"/>
+                <MenuItem DataContext="{Binding CopyCommand}" Style="{StaticResource MenuWithIcon}"/>
+                <MenuItem DataContext="{Binding PasteCommand}" Style="{StaticResource MenuWithIcon}"/>
+                <!--<Separator />
+                <MenuItem  DataContext="PropertiesCommand" Style="{StaticResource MenuWithIcon}"/>-->
+            </ContextMenu>
+
+            <Style x:Key="BoundRibbonButton" TargetType="{x:Type Fluent:Button}">
+                <Setter Property="Header" Value="{Binding DisplayName}"/>
+                <Setter Property="Command" Value="{Binding Command}"/>
+                <Setter Property="ToolTip" Value="{Binding ToolTip}"/>
+                <Setter Property="Icon" Value="{Binding ImageSource}"/>
+                <Setter Property="CommandTarget" Value="{Binding ElementName=Editor}"/>
+            </Style>
+
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="{Binding LabelColumnWidth}"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="26"/>
+        </Grid.RowDefinitions>
+
+        <local:ModalDialogManager DockPanel.Dock="Top" DataContext="{Binding BildSelectViewModel}" IsOpen="{Binding IsOpen}" DialogResult="{Binding DialogResult, Mode=TwoWay}" Title="{Binding Title}" Icon="{Binding Icon}" DialogHeight="600" WindowStartupLocation="CenterOwner" 
+			DialogWidth="800" DialogResizeMode="NoResize" Visibility="Hidden" />
+
+        <local:ModalDialogManager DockPanel.Dock="Top" DataContext="{Binding ProzessmodulEditViewModel}" IsOpen="{Binding IsOpen}" DialogResult="{Binding DialogResult, Mode=TwoWay}" Title="{Binding Title}" Icon="{Binding Icon}" DialogHeight="300" WindowStartupLocation="CenterOwner" 
+			DialogWidth="300" DialogResizeMode="{Binding DialogResizeMode}" Visibility="Hidden" />
+
+        <View:EntityWithBezeichnungEditView Margin="0" DataContext="{Binding}" x:Name="ctlBezeichnung" Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="2"/>
+
+        <Label Content="{Binding DisplayNames[Anweisungstyp]}" Target="{Binding ElementName=cmbAnweisungstyp}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="1"/>
+        <DockPanel Grid.Column="1" Grid.Row="1">
+            <!--<Button DockPanel.Dock="Right" DataContext="{Binding AddAnweisungstypCommand}" Command="{Binding Command}" Height="24" Width="24">
+                <Image Source="{Binding ImageSource}" ToolTip="{Binding ToolTip}" />
+            </Button>-->
+            <ComboBox x:Name="cmbAnweisungstyp" ItemsSource="{Binding Anweisungstypen}" DisplayMemberPath="Bezeichnung" 
+                      SelectedItem="{Binding Path=Anweisungstyp, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                      Validation.ErrorTemplate="{x:Null}"  HorizontalAlignment="Stretch" />
+        </DockPanel>
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="2" Content="{Binding ElementName=cmbAnweisungstyp, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Prozessmodul]}" Target="{Binding ElementName=cmbProzessmodul}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="3"/>
+        <DockPanel Grid.Column="1" Grid.Row="3">
+            <Button DockPanel.Dock="Right" DataContext="{Binding AddProzessmodulCommand}" Command="{Binding Command}" Height="24" Width="24">
+                <Image Source="{Binding ImageSource}" ToolTip="{Binding ToolTip}" />
+            </Button>
+            <ComboBox x:Name="cmbProzessmodul" ItemsSource="{Binding Prozessmodule}" DisplayMemberPath="Bezeichnung" 
+                      SelectedItem="{Binding Path=Prozessmodul, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                      Validation.ErrorTemplate="{x:Null}"  HorizontalAlignment="Stretch" />
+        </DockPanel>
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="4" Content="{Binding ElementName=cmbProzessmodul, Path=(Validation.Errors).CurrentItem}" />
+
+
+        <Label Content="{Binding DisplayNames[Kosten]}" Target="{Binding ElementName=txtKosten}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="5" />
+        <TextBox x:Name="txtKosten" Text="{Binding Path=Model.Kosten, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                  Validation.ErrorTemplate="{x:Null}" Grid.Column="1" Grid.Row="5"  HorizontalAlignment="Stretch" />
+
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="6" Content="{Binding ElementName=txtKosten, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Dauer]}" Target="{Binding ElementName=txtDauer}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="7" />
+        <TextBox x:Name="txtDauer" Text="{Binding Path=Model.Kosten, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                  Validation.ErrorTemplate="{x:Null}" Grid.Column="1" Grid.Row="7"  HorizontalAlignment="Stretch" />
+
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="8" Content="{Binding ElementName=txtDauer, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Produktionsmethode]}" Target="{Binding ElementName=cmbProduktionsmethode}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="9" />
+        <ComboBox x:Name="cmbProduktionsmethode" Grid.Row="9" Grid.Column="1" ItemsSource="{Binding Produktionsmethoden}" DisplayMemberPath="Name" 
+                      SelectedItem="{Binding Path=Produktionsmethode, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                      Validation.ErrorTemplate="{x:Null}"  HorizontalAlignment="Stretch" />
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="10" Content="{Binding ElementName=cmbProduktionsmethode, Path=(Validation.Errors).CurrentItem}" />
+
+        <Grid Grid.Row="11" Grid.ColumnSpan="2">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"  />
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0" x:Name="ribbonGrid"  VerticalAlignment="Top">
+            <Fluent:Ribbon IsQuickAccessToolBarVisible="False" ShowQuickAccessToolBarAboveRibbon="False" Template="{StaticResource MyRibbonControlTemplate}">
+
+                <!--To define reducing of InRibbonGalleries you must use special syntax (see below). Each time when group name in brackets is received it will reduce all InRibbonGalleries in this group by one item-->
+                <Fluent:RibbonTabItem Header="" HasLeftGroupBorder="False" Height="0" >
+                    <!--<Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Document}" >
+                        <Fluent:Button Fluent:KeyTip.Keys="S" DataContext="{Binding SaveCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       LargeIcon="{Binding ImageSource}" SizeDefinition="Large" />
+                    </Fluent:RibbonGroupBox>-->
+                    <Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Clipboard}" >
+                        <Fluent:Button Fluent:KeyTip.Keys="V" DataContext="{Binding PasteCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       LargeIcon="{Binding ImageSource}" SizeDefinition="Large" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="X" DataContext="{Binding CutCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="C" DataContext="{Binding CopyCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+                    </Fluent:RibbonGroupBox>
+                    
+                    <Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Edit}" >
+                        <Fluent:Button Fluent:KeyTip.Keys="U" DataContext="{Binding UndoCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle, Small" />
+                        <Fluent:Button Fluent:KeyTip.Keys="R" DataContext="{Binding RedoCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle, Small" />
+                        <Fluent:Button Fluent:KeyTip.Keys="D" DataContext="{Binding DeleteCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle, Small" />
+                    </Fluent:RibbonGroupBox>
+
+                    <Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Paragraph}" >
+                        <Fluent:Button Fluent:KeyTip.Keys="U" DataContext="{Binding BulletsCommand}" Style="{StaticResource BoundRibbonButton}" 
+                                       SizeDefinition="Middle, Small" />
+                        <Fluent:Button Fluent:KeyTip.Keys="U" DataContext="{Binding NumberingCommand}" Style="{StaticResource BoundRibbonButton}" 
+                                       SizeDefinition="Middle, Small" />
+                    </Fluent:RibbonGroupBox>
+
+                    <Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Templates}" >
+                        <Fluent:InRibbonGallery MinItemsInRow="3" MaxItemsInRow="5" Header="{x:Static Properties:Resources.AnweisungEditView_Templates}"
+                                      ItemWidth="68" ItemHeight="62" ItemsSource ="{Binding ContextStyles}" ItemTemplate="{StaticResource GalleryItemTemplate}" SelectedValue="{Binding SelectedStyle}" ResizeMode="Both">
+                        </Fluent:InRibbonGallery>
+                    </Fluent:RibbonGroupBox>
+
+                    <Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Insert}" >
+                        <Fluent:Button Fluent:KeyTip.Keys="I" DataContext="{Binding InsertPictureCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       LargeIcon="{Binding ImageSource}" SizeDefinition="Large" />
+                        <Fluent:Button Fluent:KeyTip.Keys="I" DataContext="{Binding InsertLineCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       LargeIcon="{Binding ImageSource}" SizeDefinition="Large" />
+                    </Fluent:RibbonGroupBox>
+
+                    <Fluent:RibbonGroupBox Header="{x:Static Properties:Resources.AnweisungEditView_Table}" >
+                        <Fluent:Button Fluent:KeyTip.Keys="V" DataContext="{Binding InsertTableCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       LargeIcon="{Binding ImageSource}" SizeDefinition="Large" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="X" DataContext="{Binding InsertRowBelowCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="C" DataContext="{Binding InsertRowAboveCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="FP" DataContext="{Binding InsertColumnLeftCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="FP" DataContext="{Binding InsertColumnRightCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="FP" DataContext="{Binding DeleteRowCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="FP" DataContext="{Binding DeleteColumnCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+
+                        <Fluent:Button Fluent:KeyTip.Keys="FP" DataContext="{Binding DeleteTableCommand}" Style="{StaticResource BoundRibbonButton}"
+                                       SizeDefinition="Middle,Small" />
+                    </Fluent:RibbonGroupBox>
+
+                </Fluent:RibbonTabItem> 
+            </Fluent:Ribbon>
+        </Grid>
+        <ScrollViewer Grid.Row="1" x:Name="scrollviewer" >
+            <Grid>
+                <Border Margin="98 8" Background="Black" Opacity="0.4">
+                    <Border.Effect>
+                        <BlurEffect Radius="10" RenderingBias="Performance"/>
+                    </Border.Effect>
+                </Border>
+                    <ctl:BindableRichTextBox Name="Editor" AcceptsTab="True" Margin="100 10" MinHeight="600" MinWidth="300"  Padding="50" Document="{Binding Document, UpdateSourceTrigger=PropertyChanged}" 
+                     ContextMenu="{StaticResource ContextMenu}" Selection="{Binding Selection}" CaretPosition="{Binding CaretPosition}" Styles="{Binding Styles}">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <Command:EventToCommand Command="{Binding TextChanged}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+
+                    </ctl:BindableRichTextBox>
+                </Grid>
+        </ScrollViewer>
+    </Grid>
+    </Grid>
+
+</UserControl>

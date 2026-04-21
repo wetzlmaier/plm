@@ -1,0 +1,876 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapChart.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapLabelPanel.GetRowCount(Syncfusion.OlapSilverlight.Engine.PivotEngine)">
+            <summary>
+            Gets the row count (No. of labels going to be present).
+            </summary>
+            <param name="engine">The engine.</param>
+            <returns>Row count as an integer</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapLabelPanel.GetParentArea">
+            <summary>
+            Gets the parent area.
+            </summary>
+            <returns>Parent area of OlapLablePanel</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapLabelPanel.ExpanderStyle">
+            <summary>
+            Gets or sets the expander style.
+            </summary>
+            <value>The expander style.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.ExpanderVisibilityConvertor">
+            <summary>
+            Process the cell descriptor and return expander visibility 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.ExpanderVisibilityConvertor.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Process the cell descriptor and return expander visibility 
+            </summary>
+            <param name="value"></param>
+            <param name="targetType"></param>
+            <param name="parameter"></param>
+            <param name="culture"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.ExpanderPathConvertor">
+            <summary>
+            Process the cell descriptor and returns the drawing path of the expander
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.ExpanderPathConvertor.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Process the cell descriptor and returns the drawing path of the expander
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Chart.Olap.OlapArea"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.OnLabelClick(Syncfusion.Silverlight.Chart.Olap.OlapLabelClickEvenArgs)">
+            <summary>
+            Called when [label click] occurs.
+            </summary>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.OnLabelCellClick(Syncfusion.Silverlight.Chart.Olap.OlapLabelClickEvenArgs)">
+            <summary>
+            Called when [label cell click].
+            </summary>
+            <param name="e">The e.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.GetMemberElement(Syncfusion.OlapSilverlight.Reports.MemberElementCollection,Syncfusion.OlapSilverlight.Data.Member)">
+            <summary>
+            Gets the previous member element.
+            </summary>
+            <param name="memberElementCollection">The member element collection.</param>
+            <param name="member">The member.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.GetCellValue(System.String)">
+            <summary>
+            Trying to convert the cell value to double, if its not converted then 
+            returning 0
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.chartAreaContainer_SizeChanged(System.Object,System.Windows.SizeChangedEventArgs)">
+            <summary>
+            Handles the SizeChanged event of the chartAreaContainer control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.SizeChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.UpdateAxisRange">
+            <summary>
+            Updates the axis range.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.GetRowCount(Syncfusion.OlapSilverlight.Engine.PivotEngine)">
+            <summary>
+            Gets the row count.
+            </summary>
+            <param name="engine">The engine.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.DataBind(Syncfusion.OlapSilverlight.Engine.PivotEngine)">
+            <summary>
+            Updating the OlapArea with the engine data
+            </summary>
+            <param name="engine"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.ConfigureChartTypes">
+            <summary>
+            Configures the chart types.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapArea.OnApplyTemplate">
+            <summary>
+            Invoke to render chart Area.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapArea.ChartControl">
+            <summary>
+            Parent chart controls
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapArea.CurrentEngine">
+            <summary>
+            Preserving the last updated engine
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapArea.OlapAreaAxisThickness">
+            <summary>
+            Gets or sets the olap area axis thickness.
+            </summary>
+            <value>The olap area axis thickness.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapArea.PreviousMemberElement">
+            <summary>
+            Gets or sets the previous member element.
+            </summary>
+            <value>The previous member element.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.OlapChart">
+            <summary>
+            Represents the OlapChart control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Chart.Olap.OlapChart"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.ServiceUriProperty">
+            <summary>
+            Service Uri Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.CurrentReportProperty">
+            <summary>
+            CurrentReport Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendVisibilityProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendVisibility"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendIconVisibilityProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendIconVisibility"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendCheckboxVisibilityProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendCheckboxVisibility"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendDockPositionProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendDockPosition"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartTypeProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartType"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.EdgeLabelsDrawingModeProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.EdgeLabelsDrawingMode"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.LabelFormatProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LabelFormat"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartAdornmentInfoProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartAdornmentInfo"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.TypeProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartType"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartColorPaletteProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartColorPalette"/> dependency property. 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes (such as a rebuilding layout pass) call <see cref="M:System.Windows.Controls.Control.ApplyTemplate"/>. In simplest terms, this means the method is called just before a UI element displays in an application. For more information, see Remarks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.OnChartTypeChangedCallBack(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [chart type changed call back].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.OnChartVisualStyleChangedCallback(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [chart visual style changed callback].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.DataBind">
+            <summary>
+            Binds the data to the OlapChart control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.GetChartControl(System.Boolean@,System.Windows.UIElement@)">
+            <summary>
+            Gets the chart control.
+            </summary>
+            <param name="baseChartFound">if set to <c>true</c> [base chart found].</param>
+            <param name="currentUIElement">The current UI element.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChart.MapWithBaseChartType(Syncfusion.Silverlight.Chart.Olap.OlapChartTypes)">
+            <summary>
+            Maps the olap chart type with the base chart's chart type.
+            </summary>
+            <param name="chartType">Returns a valid base chart's chart type.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartProgressBarPopup">
+            <summary>
+            Chart processing progress bar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartProgressBar">
+            <summary>
+            Gets or sets the chart progress bar.
+            </summary>
+            <value>The chart progress bar.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.CurrentMDXQuery">
+            <summary>
+            Gets or sets the current MDX query.
+            </summary>
+            <value>The current MDX query.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.DefaultReport">
+            <summary>
+            Gets or Sets the Temporary Report
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.DataProvider">
+            <summary>
+            Gets or Sets the DataProvider
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ExpanderStyle">
+            <summary>
+            Gets or sets the expander style.
+            </summary>
+            <value>The expander style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartSettings">
+            <summary>
+            Gets or sets the chart settings.
+            </summary>
+            <value>The chart settings.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapArea">
+            <summary>
+            Gets or sets the internal olap area.
+            </summary>
+            <value>The internal olap area.</value>        
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendDockPosition">
+            <summary>
+            Gets or sets the legend dock position.
+            </summary>
+            <value>The legend dock position.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendIconVisibility">
+            <summary>
+            Gets or sets the legend icon visibility.
+            </summary>
+            <value>The legend icon visibility.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendCheckboxVisibility">
+            <summary>
+            Gets or sets the legend checkbox visibility.
+            </summary>
+            <value>The legend checkbox visibility.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LegendVisibility">
+            <summary>
+            Gets or sets the legend visibility.
+            </summary>
+            <value>The legend visibility.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartType">
+            <summary>
+            Gets or sets the type of the chart.
+            </summary>
+            <value>The type of the chart.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartType">
+            <summary>
+            Gets or sets the olap chart type.
+            </summary>
+            <value>The chart type.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartColorPalette">
+            <summary>
+            Gets or sets the olap chart color palette.
+            </summary>
+            <value>The olap chart color palette.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.EdgeLabelsDrawingMode">
+            <summary>
+            Gets or sets the edge labels drawing mode.
+            </summary>
+            <value>The edge labels drawing mode.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.LabelFormat">
+            <summary>
+            Gets or sets the label format for the secondary axis.
+            </summary>
+            <value>The label format.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ServiceUri">
+            <summary>
+            Gets or Sets the Service Path
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.CurrentReport">
+            <summary>
+            Gets or Sets the CurrentReport
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapDataManager">
+            <summary>
+            Gets or sets OlapDataManager.
+            </summary>
+            <value>The olap data manager.</value>
+            <remarks></remarks>        
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ShowProcessingBar">
+            <summary>
+            Gets or sets a value indicating whether [show processing bar].
+            </summary>
+            <value><c>true</c> if [show processing bar]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.IsProcessing">
+            <summary>
+            Gets or sets a value indicating whether this instance is processing.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is processing; otherwise, <c>false</c>.
+            </value>        
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.OlapChartAdornmentInfo">
+            <summary>
+            Gets or sets the olap chart adornment info.
+            </summary>
+            <value>The olap chart adornment info.</value>        
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ShowSeriesToolTip">
+            <summary>
+            Gets or sets a value indicating whether [show series tool tip].
+            </summary>
+            <value><c>true</c> if [show series tool tip]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.ChartVisualStyle">
+            <summary>
+            Gets or sets the chart visual style.
+            </summary>
+            <value>The chart visual style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChart.PrimaryAxisLabelRoatationAngle">
+            <summary>
+            Gets or sets the primary axis label rotation angle.
+            </summary>
+            <value>The primary axis label rotation angle.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.OlapChartPoint">
+            <summary>
+            Data object for defining the chart points
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartPoint.BindingX">
+            <summary>
+            Gets or sets the binding X.
+            </summary>
+            <value>The binding X.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartPoint.BindingY">
+            <summary>
+            Gets or sets the binding Y.
+            </summary>
+            <value>The binding Y.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartPoint.Tag">
+            <summary>
+            Gets or sets the tag.
+            </summary>
+            <value>The tag.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.ChartCommonStyles">
+            <summary>
+            Represents an object that participates in the style for Legend, PrimaryAxis and SecondaryAxis.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Column">
+            <summary>
+            Default.
+            Compares values across categories. The series values are displayed 
+            as individual columns, grouped by category. The height of each column 
+            is determined by the series value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Bar">
+            <summary>
+            A bar chart, also known as a bar graph, is a chart with rectangular bars 
+            of lengths proportional to that value that they represent. 
+            Bar charts are used for comparing two or more values.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Area">
+            <summary>
+            A type of presentation graphic that emphasizes 
+            a change in values by filling in the portion of the graph beneath 
+            the line connecting various data points.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Line">
+            <summary>
+            A style of chart that is created by connecting a series of data points 
+            together with a line. This is the most basic type of chart used in finance and 
+            it is generally created by connecting a series of past prices together with a line.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Spline">
+            <summary>
+            A spline chart is simply a line chart that plots a fitted curve through 
+            each data point in a series.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Scatter">
+            <summary>
+            A scatter type contains one or more scatter plots each of which use Cartesian 
+            co-ordinates to display values for two series values for a set of data. 
+            The data is displayed as a collection of points, each having the value 
+            of one variable determining the position on the horizontal axis and 
+            the value of the other variable determining the position on the vertical axis.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Pie">
+            <summary>
+            A pie chart (or a circle graph) is a circular chart divided into sectors, 
+            illustrating relative magnitudes or frequencies or percent. 
+            In a pie chart, the arc length of each sector (and consequently its central angle and area), 
+            is proportional to the quantity it represents. Together, the sectors create a full disk.
+            It is named for its resemblance to a pie which has been sliced.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StackingColumn">
+            <summary>
+            A stacked column chart displays the relationship of individual items to the whole, 
+            comparing the contributions of each value to a total across categories.
+            The series values are stacked in a single column for each category. 
+            The height of each column is determined by the total of all series values for the category.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StackingColumn100">
+            <summary>
+            A column chart where multiple series are stacked vertically to fit 100% 
+            of the chart area. If there is only one series in your chart, 
+            all the column bars will fit to 100% of the chart area.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StackingBar">
+            <summary>
+            A stacked bar chart displays the relationship of individual items to the whole, 
+            comparing the contributions of each value to a total across categories.
+            The series values are stacked in a single column for each category. 
+            The height of each column is determined by the total of all series values for the category.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StackingBar100">
+            <summary>
+            A bar chart where multiple series are stacked horizontally to fit 100% 
+            of the chart area. If there is only one series in chart, 
+            all the bars will fit to 100% of area.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StackingArea">
+            <summary>
+            StackingArea is an area chart with Y values stacked over one another, in series order.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StepArea">
+            <summary>
+            The StepArea chart consists of pairs of values (plotted as points) on a line 
+            for each series in the given dataset. Each pair of values consists of one date (value) and one numeric value. 
+            This chart will have one date\time (value) based axis (the domain axis) and one numeric axis (the range axis).  
+            Each line is drawn at a 90 degree angle from point to point. 
+            Each line will fill from the line to the bottom of the plot with its series color.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.SplineArea">
+            <summary>
+            Spline Chart is an Area chart in which each area is given a color to 
+            emphasize the relationships between the pieces of charted information.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.StepLine">
+            <summary>
+            Step Line charts are line charts, with values drawn continuously, step by step without any gaps between them.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.RotatedSpline">
+            <summary>
+            Rotated Spline chart defines chart series points as interconnected rotated smooth curves.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Radar">
+            <summary>
+            A radar chart is two-dimensional chart of three or more quantitative 
+            variables represented on axes starting from the same point. The relative position 
+            and angle of the axes is uninformative.  Radar charts are usually used to compare 
+            performance of different entities on a same set of axes.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Polar">
+            <summary>
+            Polar chart is used to display chart data points, connected with a line, 
+            in a polar co-ordinate system.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Funnel">
+            <summary>
+            The Funnel Chart type displays data that equals 100% when totaled. This type
+            of chart is a single series chart representing the data as portions of 100%, 
+            and this chart does not use any axes.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Chart.Olap.OlapChartTypes.Pyramid">
+            <summary>
+            Pyramid charts are another type of accumulation chart which has a triangular 
+            upper surface that converges at one point. Similar to a 
+            Syncfusion.Windows.Chart.ChartTypes.Funnel chart, the height of a segment is 
+            proportional to the Y value of the corresponding point.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.GetParentArea">
+            <summary>
+            Gets the parent OlapArea iterating the VisualTreeHelper
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.GetOlapLabelPanelOrientation(Syncfusion.Windows.Chart.ChartTypes)">
+            <summary>
+            Gets the olap label panel orientation.
+            </summary>
+            <param name="chartTypes">The chart types.</param>
+            <returns>The Orientation of the OlapLabel</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.ParentArea">
+            <summary>
+            Gets the parent OlapArea
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.ChartVisualStyle">
+            <summary>
+            Gets or sets the chart visual style.
+            </summary>
+            <value>The chart visual style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.GridLineBrush">
+            <summary>
+            Gets or sets the grid line brush.
+            </summary>
+            <value>The grid line brush.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.LabelForeground">
+            <summary>
+            Gets or sets the label foreground.
+            </summary>
+            <value>The label foreground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.OlapChartAxisPanel.ExpanderStyle">
+            <summary>
+            Gets or sets the expander style.
+            </summary>
+            <value>The expander style.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.Resources.ResourceWrapper">
+            <summary>
+            ResourceWrapper is used to apply the static resource to Silverlight-Components
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.ResourceWrapper.MeasureValue">
+            <summary>
+            Gets or Sets the MeasureValue for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.ResourceWrapper.RowValue">
+            <summary>
+            Gets or Sets the RowValue for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.ResourceWrapper.ColumnValue">
+            <summary>
+            Gets or Sets the ColumnValue for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.ResourceWrapper.ValueCellValue">
+            <summary>
+            Gets or Sets the ValueCellValue for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.ResourceWrapper.LoadingIndicatorText">
+            <summary>
+            Gets or Sets the LoadingIndicatorText for localization use.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.#ctor">
+            <summary>
+            Intialize the type SR
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetLocalizedResourceManager(System.Reflection.Assembly)">
+            <summary>
+            Returns the local ResourceManager according to the input assembly
+            </summary>
+            <param name="controlAssembly">Assembly</param>
+            <returns>ResourceManager</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.ReleaseResources">
+            <summary>
+            Free up all the resource related instances.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetLoader">
+            <summary>
+            Returns the instances of own.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetString(System.Globalization.CultureInfo,System.String,System.Object[])">
+            <summary>
+            Returns the localized string to the corresponding culture and name.
+            </summary>
+            <param name="culture">CultureInfo</param>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetString(System.String)">
+            <summary>
+            Returns the localized string according to the name.
+            </summary>
+            <param name="name">string</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetString(System.String,System.Object[])">
+            <summary>
+            Returns the localized string according the name
+            </summary>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetString(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized string
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized String</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetObject(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetObject(System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetBoolean(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetBoolean(System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetByte(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetByte(System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetChar(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetChar(System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetDouble(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetDouble(System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetFloat(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetFloat(System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetInt(System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetInt(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetLong(System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetLong(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetShort(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Chart.Olap.Resources.SR.GetShort(System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.OlapChart_LoadingIndicator_Text">
+            <summary>
+              Looks up a localized string similar to Loading.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.OlapChart_Tooltip_Column">
+            <summary>
+              Looks up a localized string similar to Column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.OlapChart_Tooltip_Measure">
+            <summary>
+              Looks up a localized string similar to Measure.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.OlapChart_Tooltip_Row">
+            <summary>
+              Looks up a localized string similar to Row.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Chart.Olap.Resources.Syncfusion_OlapChart_Silverlight.OlapChart_Tooltip_Value">
+            <summary>
+              Looks up a localized string similar to Value.
+            </summary>
+        </member>
+    </members>
+</doc>

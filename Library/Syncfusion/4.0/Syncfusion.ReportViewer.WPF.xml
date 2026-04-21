@@ -1,0 +1,1894 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.ReportViewer.Wpf</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials">
+            <summary>
+            Represents the Credential window.
+            </summary>
+            <summary>
+            Credentials
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials.#ctor(Syncfusion.Windows.Reports.Controls.Data.ReportModel,Syncfusion.Windows.Reports.Controls.Data.ReportingConnectionEventArgs)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials"/> class.
+            </summary>
+            <param name="connectionProp">The connection prop.</param>
+            <param name="dataSourceName">Name of the data source.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials.btn_OK_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btn_OK control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials.btn_Cancel_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the btn_Cancel control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.Credentials.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog">
+            <summary>
+            Represents the Page Setup Dialog.
+            </summary>
+            <summary>
+            PageSetupDialog
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.#ctor(System.Object)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog"/> class.
+            </summary>
+            <param name="sender">The sender.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.Window_Loaded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Loaded event of the Window control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.Txt_PreviewKeyDown(System.Object,System.Windows.Input.KeyEventArgs)">
+            <summary>
+            Handles the PreviewKeyDown event of the Txt control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.KeyEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.MarginTxt_TextChanged(System.Object,System.Windows.Controls.TextChangedEventArgs)">
+            <summary>
+            Handles the TextChanged event of the MarginTxt control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.TextChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.Txt_LostFocus(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the LostFocus event of the Txt control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.CheckValid(System.Object)">
+            <summary>
+            Checks the valid.
+            </summary>
+            <param name="sender">The sender.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.RadioButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the RadioButton control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.RectSizeChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Rects the size changed.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.Ok_button_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Ok_button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.ShowError(System.String)">
+            <summary>
+            Function to Display the appropriate error message
+            </summary>
+            <param name="type">Error Type</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.LoadValues">
+            <summary>
+            Function that load the values while showdialog is called
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.SetValues(Syncfusion.Windows.Reports.Viewer.ReportViewer)">
+            <summary>
+            Function that initialize the controls
+            </summary>
+            <param name="sender">ReportViewer</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.LoadPageDimention">
+            <summary>
+            Function to Load the Different Dimension in Combobox
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.NewKey(System.Object,System.Windows.Input.KeyEventArgs)">
+            <summary>
+            TO Disable the Non Numeric keys
+            </summary>
+            <param name="sender">ReportViewer</param>
+            <param name="e">Newly Pressed Key</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.PreviewRectangeResize">
+            <summary>
+            To Resize the PreviewRctangel based on the Dimension chossed by the user
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.FinalSetup">
+            <summary>
+            Finallizes the Page dimension.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.LeftMargin">
+            <summary>
+            Gets the left margin.
+            </summary>
+            <value>The left margin.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.RightMargin">
+            <summary>
+            Gets the right margin.
+            </summary>
+            <value>The right margin.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.TopMargin">
+            <summary>
+            Gets the top margin.
+            </summary>
+            <value>The top margin.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.BottomMargin">
+            <summary>
+            Gets the bottom margin.
+            </summary>
+            <value>The bottom margin.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.PageWidth">
+            <summary>
+            Gets or sets the width of the page.
+            </summary>
+            <value>The width of the page.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.PageHeight">
+            <summary>
+            Gets or sets the height of the page.
+            </summary>
+            <value>The height of the page.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.DimentionName">
+            <summary>
+            Gets or sets the name of the dimention.
+            </summary>
+            <value>The name of the dimention.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PageSetupDialog.PageType">
+            <summary>
+            Gets or sets the type of the page.
+            </summary>
+            <value>The type of the page.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Dialogs.PaperSize">
+            <summary>
+            Helper Class that have the widht and height of a page
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Dialogs.PaperSize.#ctor(System.Double,System.Double)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Dialogs.PaperSize"/> class.
+            </summary>
+            <param name="x">The x.</param>
+            <param name="y">The y.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PaperSize.Width">
+            <summary>
+            Gets or sets the width.
+            </summary>
+            <value>The width.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Dialogs.PaperSize.Height">
+            <summary>
+            Gets or sets the height.
+            </summary>
+            <value>The height.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ReportViewer">
+            <summary>
+            Represents the Report Viewer control.
+            </summary>
+            
+            <summary>
+            ReportViewer
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.HasReportParametersProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.HasReportParameters"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowToolBarProperty">
+            <summary>
+            Identifies the <see cref="!:Syncfusion.Windows.Reports.Viewer.ReportViewer.ToolBarVisibility"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageLayoutControlProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageLayoutControl"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageNavigationControlsProperty">
+            <summary>
+            Identifies the <see cref="!:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageNavigationControl"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsShowHideDocumentMapButtonCollapsedProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsShowHideDocumentMapButtonCollapsed"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowRefreshButtonProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowRefreshButton"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPrintButtonProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPrintButton"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowZoomControlProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowZoomControl"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowParametersBlockProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowParametersBlock"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowFindControlsProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowFindControls"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.CurrentPageProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.CurrentPage"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.TotalPageTextBoxValueProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.TotalPageTextBoxValue"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.CultureProperty">
+            <summary>
+            Identifies the <see cref="!:Syncfusion.Windows.Reports.Viewer.ReportViewer.CultureName"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewModeProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewMode"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ProcessingModeProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewMode"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPdfExportButtonProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPdfExportButton"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowExportControlsProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowXpsExportButton"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsPageSetupButtonCollapsedProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsPageSetupButtonCollapsed"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowContextMenuProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowContextMenu"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowXpsExportButtonProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowXpsExportButton"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.CanClipPortionProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.CanClipPortion"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.DesignerReportProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.DesignerReport"/> dependency property. 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportPathProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportPath"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerUrlProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerUrl"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerCredentialProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerCredential"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerFormsCredentialProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerFormsCredential"/> dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.ReportViewer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonFirst_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Navigate to First page
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonLast_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Navigate to Last page
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonNext_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Next page navigation
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonPrevious_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Previous page navigation
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.comboBoxPageZoom_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Zooming operation
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates selction changed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonPrint_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Printing file
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.Button_View_Report_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Button_View_Report control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.PdfExport_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Exporting Operations
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonExportToTiff_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Exporting to tiff.
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.buttonExport_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Exporting Operations
+            </summary>
+            <param name="sender">Indicates sender.</param>
+            <param name="e">Indicates routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.IntializeReportViewerSettings">
+            <summary>
+            Intialize Report Viewer with new settings
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.GoTo(System.Int32)">
+            <summary>
+            Move to the specified page number in the report
+            </summary>
+            <param name="pageNo">Page Number Want to Go</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.FindPageStart(System.Double,System.Double)">
+            <summary>
+            Finds the starting page for the control
+            </summary>
+            <param name="y">Indicates the control top.</param>
+            <param name="pageHeight">Indicates the page height.</param>
+            <returns>Returns the Starting page.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.GetProviderName(Syncfusion.Windows.Reports.Controls.Data.IReportModeler)">
+            <summary>
+            Gets the name of the provider.
+            </summary>
+            <param name="pageContent">Content of the page.</param>
+            <returns>Returns the name of the data provider.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ApplyStyle(System.Windows.FrameworkElement,Syncfusion.Windows.Reports.DOM.Style,Syncfusion.Windows.Reports.Viewer.PageContentType)">
+            <summary>
+            Applies the style.
+            </summary>
+            <param name="reportContent">Content of the report.</param>
+            <param name="arrayList">The array list.</param>
+            <param name="styleHelper">The style helper.</param>
+            <param name="contentType">Type of the content.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.SetBuiltInFunctions(System.Int32,System.Int32,System.Windows.Controls.Canvas)">
+            <summary>
+            Sets the built in functions.
+            </summary>
+            <param name="pageLayoutPagesCount">The page layout pages count.</param>
+            <param name="totalPages">The total pages.</param>
+            <param name="canvasPageHeader">The canvas page header.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.SetRichTextBoxValue(System.Int32,System.Int32,Syncfusion.Windows.Reports.Controls.ReportingTextBox)">
+            <summary>
+            Sets the rich text box value.
+            </summary>
+            <param name="pageLayoutPagesCount">The page layout pages count.</param>
+            <param name="totalPages">The total pages.</param>
+            <param name="rich">The rich.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.CreateExceptionWindow(System.String)">
+            <summary>
+            Creates the exception window.
+            </summary>
+            <param name="message">The message.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowException(System.Exception)">
+            <summary>
+            Shows the exception.
+            </summary>
+            <param name="ex">The exception.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.CreatePageViewFooter(System.Windows.Controls.Canvas)">
+            <summary>
+            Creates the page view footer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.CreatePageViewHeader(System.Windows.Controls.Canvas)">
+            <summary>
+            Creates the page view header.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.HideVisibility(System.Windows.Controls.Canvas)">
+            <summary>
+            Hides the visibility.
+            </summary>
+            <param name="canvasObj">The canvas obj.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.DrawHeaderControls(Syncfusion.Windows.Reports.Controls.Internal.ReportModelContentCollection{Syncfusion.Windows.Reports.Controls.Data.IReportModeler},System.Windows.Controls.Canvas)">
+            <summary>
+            Draws controls in the given Header or Footer
+            </summary>
+            <param name="pageModelCollection">Page Model content collection of either Page header or Page footer</param>
+            <param name="canvasHeaderFooter">Header or Footer canvas</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.DrawBodyControls(Syncfusion.Windows.Reports.Controls.Internal.ReportModelContentCollection{Syncfusion.Windows.Reports.Controls.Data.IReportModeler},System.Boolean)">
+            <summary>
+            Draws controls in the content page
+            </summary>
+            <param name="reportModelCollection">Indicates the page model content collection.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.GetHeaderFooter(System.Windows.Controls.Canvas,System.Windows.Controls.Canvas)">
+            <summary>
+            Gets the header footer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.AddReportParameters">
+            <summary>
+            Check the report parameter, if any, render in report parameter block
+            </summary>
+            <param name="reportDataSets">RDL(C) specification DataSet</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsValidParameterValues(System.String@)">
+            <summary>
+            Checks the valid parm values.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.UpdateReportModel">
+            <summary>
+            Updating the report model content collection
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.RefreshViewer">
+            <summary>
+            Refreshing the Viewer with Page Model
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.MoveFirst">
+            <summary>
+            Navigates to the First possible page of the current report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.MoveLast">
+            <summary>
+            Navigates to the Last possible page of the current report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.MoveNext">
+            <summary>
+            Navigates to the Next page of the current report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.MovePrevious">
+            <summary>
+            Navigates to the Previous page of the current report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.RaiseViewModeChanged">
+            <summary>
+            Raises the toggled to normal view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.RaiseReportLoadedEvent">
+            <summary>
+            Raises to nofity loaded information.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.RaiseNavigationChanged">
+            <summary>
+            Raises the navigation changed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.UpdateNavigationButtonVisibility">
+            <summary>
+            Updates the navigation button visibility.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnNavigationButtonsStateChanged(System.Object,Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs)">
+            <summary>
+            Called when [navigation buttons state changed].
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnViewModeChanged(System.Object,Syncfusion.Windows.Reports.Viewer.ViewModeChangedEventArgs)">
+            <summary>
+            Called when [toggled to normal view].
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Reports.Viewer.ViewModeChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnHasReportParametersPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [has report parameters property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowToolBarChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [toolbar visibility property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowPageLayoutControlPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is page layout button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowPageNavigationControlsPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is page layout button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnIsShowHideDocumentMapButtonCollapsedPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is show hide document map button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowRefreshButtonPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is refresh button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowPrintButtonPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is print button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowZoomControlPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is zoom button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowParametersBlockChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is zoom button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnShowFindControlsPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is find button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnIsLastButtonCollapsedPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is last button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnCultureChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Cultures the name changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewModePropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            View Mode changed.
+            </summary>
+            <param name="d">The d.</param>
+            <param name="args">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowExportControlsPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when export control button collapsed property changed.
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPdfExportButtonPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when export to PDF button collapsed property changed.
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnDesignerReportPropertyPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [internal report settings property property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnIsPageSetupButtonCollapsedPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [is page setup button collapsed property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowXpsExportButtonPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when export to XPS button collapsed property changed.
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.OnCanClipPortionPropertyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [can clip portion property changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.Refresh">
+            <summary>
+            Refresh the report and Navigates to the first possible page and refresh data of the report.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ResetToolbar">
+            <summary>
+            Resets the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowNormalView">
+            <summary>
+            Toggles the view to Normal view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.UpdatePageDetails(System.Int32)">
+            <summary>
+            Updates the Current and Total page text boxes
+            </summary>
+            <param name="q">Indicates the current page number.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageSetup">
+            <summary>
+            Shows the page setup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageSetupInitialization">
+            <summary>
+            Pages the setup initialization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.UpdateToolBarIcons">
+            <summary>
+            Updates the tool bar icons.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.GetVisual(System.Int32)">
+            <summary>
+            Gets the visual.
+            </summary>
+            <param name="pageNumber">The page number.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ClearViewer">
+            <summary>
+            Clears the viewer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.SetCulture(System.String)">
+            <summary>
+            Sets the culture.
+            </summary>
+            <param name="cultureName">Name of the culture.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ExportToXps">
+            <summary>
+            Exports the currently rendered report.
+            </summary>
+            <remarks>Currently this will supports exporting the report as XML Paper Specification format (XPS)</remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.SaveToXps">
+            <summary>
+            Saves to XPS.
+            </summary>
+            <param name="fileName">Name of the file.</param> 
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.GetFixedDocument">
+            <summary>
+            Return FixedDocument
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.SaveVisuals(System.Windows.Xps.XpsDocumentWriter,System.Windows.Media.Visual,System.Windows.Xps.VisualsToXpsDocument)">
+            <summary>
+            Saves the visuals.
+            </summary>
+            <param name="xpsdw">The XPSDW.</param>
+            <param name="v">The v.</param>
+            <param name="visualToXpsDocument">The visual to XPS document.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ExportAsImage">
+            <summary>
+            Exports the currently rendered report to various image formats.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ExportAsImage(System.String)">
+            <summary>
+            Exports as image.
+            </summary>
+            <param name="filePath">The file path.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ExportPNGJPEGImage(System.String,System.Windows.Controls.StackPanel,System.Windows.Media.Imaging.BitmapEncoder)">
+            <summary>
+            Exports the PNGJPEG image.
+            </summary>
+            <param name="path">The path.</param>
+            <param name="surface">The surface.</param>
+            <param name="encoder">The encoder.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ExportToTiff(System.String,System.Windows.Controls.StackPanel,System.Int32)">
+            <summary>
+            Exports to tiff.
+            </summary>
+            <param name="path">The path.</param>
+            <param name="surface">The surface.</param>
+            <param name="currentPage">The current page.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.Grid_MouseRightButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseRightButtonDown event of the Grid control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.UpdateContextMenuItemsState">
+            <summary>
+            Updates the state of the context menu items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportViewer_ContextMenuNavigationButtonsStateChanged(System.Object,Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs)">
+            <summary>
+            Handles the ContextMenuNavigationButtonsStateChanged event of the ReportViewer control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.UpdateContextMenuNavigationItemsState">
+            <summary>
+            Updates the state of the context menu navigation items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.menuItemPrintLayout_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the menuItemPrintLayout control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.TooglePrintLayoutContextMenu">
+            <summary>
+            Toogles the print layout context menu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.menuItemRefresh_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the menuItemRefresh control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ReportViewer.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Windows.Reports.Viewer.ReportViewer.NavigationButtonsStateChanged">
+            <summary>
+            Occurs when navigation buttons state changed.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewModeChanged">
+            <summary>
+            Occurs when toggled to normal view.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportLoaded">
+            <summary>
+            Occurs when report loaded for ReportViewer.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewButtonClick">
+            <summary>
+            Occurs when view report button clicked.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.Current">
+            <summary>
+            Gets or sets the current.
+            </summary>
+            <value>The current.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.EncryptedMessage">
+            <summary>
+            Gets or sets the encrypted message.
+            </summary>
+            <value>The encrypted message.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.Culture">
+            <summary>
+            Gets or sets the name of the culture.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.HasPageFooter">
+            <summary>
+            Gets or sets a value indicating whether this instance has page footer.
+            </summary>
+            <value>
+            	<c>true</c> if this instance has page footer; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.HasPageHeader">
+            <summary>
+            Gets or sets a value indicating whether this instance has page header.
+            </summary>
+            <value>
+            	<c>true</c> if this instance has page header; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.HasReportParameters">
+            <summary>
+            Gets or sets a value indicating whether this instance has report parameters.
+            </summary>
+            <value>
+            	<c>true</c> if this instance has report parameters; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowParametersBlock">
+            <summary>
+            Gets or sets a value indicating whether the zoom button in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportPath">
+            <summary>
+            Gets or sets RDL(C) report path. This initializes the report viewer.
+            </summary>
+            <value>The report path.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerUrl">
+            <summary>
+            Get or Set the Report Server Url.
+            </summary>
+            <value>The Report server url.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerCredential">
+            <summary>
+            Get or Set the Report Server Credential.
+            </summary>
+            <value>The Report server Credential.</value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportServerFormsCredential" -->
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ProcessingMode">
+            <summary>
+            Gets or sets a value for Whether RDLC support or not.
+            </summary>
+            <value><c>Local</c> if this instance is RDLC; otherwise, <c>Remote</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowExportControls">
+            <summary>
+            Gets or sets a value indicating whether the Export button and related buttons in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPdfExportButton">
+            <summary>
+            Gets or sets a value indicating whether this instance is export to PDF button collapsed.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is export to PDF button collapsed; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsDesignerCall">
+            <summary>
+            Gets or sets a value indicating whether this instance is internal call.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is internal call; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.DesignerReport">
+            <summary>
+            Gets or sets report settings. This initializes the Report Viewer with ReportSettings.
+            </summary>
+            <value>The internal report settings.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsPageSetupButtonCollapsed">
+            <summary>
+            Gets or sets a value indicating whether the page setup button in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowXpsExportButton" -->
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowZoomControl">
+            <summary>
+            Gets or sets a value indicating whether the zoom button in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowFindControls">
+            <summary>
+            Gets or sets a value indicating whether the find button and related buttons in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowContextMenu">
+            <summary>
+            Gets or sets a value indicating whether the context menu can be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.CanClipPortion">
+            <summary>
+            Gets or sets a value indicating whether the portion clip can be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsFirstVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is first visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is first visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsLastVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is last visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is last visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsNextVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is next visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is next visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsPreviousVisible">
+            <summary>
+            Gets a value indicating whether the
+            </summary>
+            <value>
+            	<c>true</c> if this instance is previous visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsExportable">
+            <summary>
+            Gets or sets the is exportable.
+            </summary>
+            <value>The is exportable.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsExporting">
+            <summary>
+            Gets or sets the is exportable.
+            </summary>
+            <value>The is exportable.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsPageLayout">
+            <summary>
+            Gets or sets a value indicating whether the current layout is page layout or not. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.Message">
+            <summary>
+            Gets or sets the exception message.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageFooter">
+            <summary>
+            Gets or sets teh page footer. Internal use.
+            </summary>
+            <value>The page footer.</value>        
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageHeader">
+            <summary>
+            Gets or sets the page header. Internal use.
+            </summary>
+            <value>The page header.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.MarginLeft">
+            <summary>
+            Gets or sets the Left margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.MarginRight">
+            <summary>
+            Gets or sets the Right margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.MarginTop">
+            <summary>
+            Gets or sets the Top margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.MarginBottom">
+            <summary>
+            Gets or sets the Bottom margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PaperWidth">
+            <summary>
+            Gets or sets the Print Layout PaperWidth. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PaperHeight">
+            <summary>
+            Gets or sets the Print Layout PaperHeight. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PaperName">
+            <summary>
+            Gets or sets the Print Layout Paper Dimension Name. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PaperType">
+            <summary>
+            Gets or sets the Print Layout Paper Type. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageBottom">
+            <summary>
+            Gets or sets the bottom margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageMarginLeft">
+            <summary>
+            Gets or sets the left margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageMarginRight">
+            <summary>
+            Gets or sets the right margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageMarginTop">
+            <summary>
+            Gets or sets the top margin of the page. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.PageWidthPixel">
+            <summary>
+            Gets or sets the page width in pixel format. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ReportModelCollection">
+            <summary>
+            Gets or sets teh Page Model content collection. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.StackTrace">
+            <summary>
+            Gets or sets the stack trace. Internal use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.CurrentPage">
+            <summary>
+            Gets the current page number of the report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.TotalPageTextBoxValue">
+            <summary>
+            Gets the total number of pages of the report.
+            </summary>        
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowToolBar">
+            <summary>
+            Gets or sets a value indicating whether the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageLayoutControl">
+            <summary>
+            Gets or sets a value indicating whether the page layout button should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPageNaviagationControls">
+            <summary>
+            Gets or sets a value indicating whether the page Navigation button should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsShowHideDocumentMapButtonCollapsed">
+            <summary>
+            Gets or sets a value indicating whether the show/hide document map button should be visible or not in the toolbar.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowRefreshButton">
+            <summary>
+            Gets or sets a value indicating whether the refresh button in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ShowPrintButton">
+            <summary>
+            Gets or sets a value indicating whether the print button in the toolbar should be visible or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.IsLayoutCreated">
+            <summary>
+            Gets a value indicating whether the layout is created or not.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.DataSources">
+            <summary>
+            Gets the data sources.
+            </summary>
+            <value>The data sources.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.ReportViewer.ViewMode">
+            <summary>
+            Get or Set the Report Render Mode.
+            </summary>
+            <value>The Render Mode.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.PageContentType">
+            <summary>
+            Type of the page area.
+            Used for identifying the type in ReportViewer for applying styles
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.PageContentType.PageHeader">
+            <summary>
+            Represents page header as page content.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.PageContentType.PageFooter">
+            <summary>
+            Represents page footer as page content.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.PageContentType.Body">
+            <summary>
+            Represents body as page content.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventHandler">
+            <summary>
+            Represents the method that will handle the <see cref="T:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventHandler"/> attached event.
+            </summary>   
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ToggledToPrintViewEventHandler">
+            <summary>
+            Represents the method that will handle the <see cref="T:Syncfusion.Windows.Reports.Viewer.ToggledToPrintViewEventHandler"/> attached event.
+            </summary> 
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ViewModeChangedEventHandler">
+            <summary>
+            Represents the method that will handle the <see cref="!:ToggledToNormalViewEventHandler"/> attached event.
+            </summary> 
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs">
+            <summary>
+            Event for Updating the navigational button status.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs.#ctor(System.Boolean,System.Boolean,System.Boolean,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs"/> class.
+            </summary>
+            <param name="first">if set to <c>true</c> [first].</param>
+            <param name="previous">if set to <c>true</c> [previous].</param>
+            <param name="next">if set to <c>true</c> [next].</param>
+            <param name="last">if set to <c>true</c> [last].</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs.IsFirstVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is first visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is first visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs.IsLastVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is last visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is last visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs.IsNextVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is next visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is next visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.NavigationButtonVisibilityChangedEventArgs.IsPreviousVisible">
+            <summary>
+            Gets or sets a value indicating whether this instance is previous visible.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is previous visible; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ToggledToPrintViewEventArgs">
+            <summary>
+            Event for notifying report view toggled to print view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ToggledToPrintViewEventArgs.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.ToggledToPrintViewEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ViewModeChangedEventArgs">
+            <summary>
+            Event for notifying report view toggled back to normal view from print view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.ViewModeChangedEventArgs.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:ToggledToNormalViewEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ToolBarMode">
+            <summary>
+            Represents different modes of toolbar.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ToolBarMode.Default">
+            <summary>
+            Default. It displays all the buttons in the toolbar.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ToolBarMode.Navigation">
+            <summary>
+            Mini. Mini toolbar mode allows to view toolbar with four navigation arrows namely First, Previous, Next and Last along with current page number and total pages.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ToolBarMode.FullNavigation">
+            <summary>
+            Micro. Micro toolbar mode allows to view toolbar with two navigation arrows namely previous and next.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.ViewMode">
+            <summary>
+            Represents different view mode of Report Viewer.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ViewMode.Normal">
+            <summary>
+            Default. It will display the reports in Normal Mode.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.ViewMode.Print">
+            <summary>
+            Default. It will display the reports in Print Mode.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.ReportViewer.WPF.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.btnCancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.btnIssue">
+            <summary>
+              Looks up a localized string similar to Report Issue.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.btnOK">
+            <summary>
+              Looks up a localized string similar to OK.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.btnToolTipIssue">
+            <summary>
+              Looks up a localized string similar to Do you want report this issue?.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.btnViewReport">
+            <summary>
+              Looks up a localized string similar to View Report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.headerDimensionPreview">
+            <summary>
+              Looks up a localized string similar to Dimension Preview.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.headerOrientation">
+            <summary>
+              Looks up a localized string similar to Orientation.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.headerPaper">
+            <summary>
+              Looks up a localized string similar to Paper.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.labelBottom">
+            <summary>
+              Looks up a localized string similar to Bottom :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.labelLeft">
+            <summary>
+              Looks up a localized string similar to Left :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.labelRight">
+            <summary>
+              Looks up a localized string similar to Right :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.labelSize">
+            <summary>
+              Looks up a localized string similar to Size :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.labelSource">
+            <summary>
+              Looks up a localized string similar to Source :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.labelTop">
+            <summary>
+              Looks up a localized string similar to Top :.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemExport">
+            <summary>
+              Looks up a localized string similar to Export.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemExportToExcel">
+            <summary>
+              Looks up a localized string similar to Export to Excel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemExportToPDF">
+            <summary>
+              Looks up a localized string similar to Export to Pdf.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemExportToXps">
+            <summary>
+              Looks up a localized string similar to Export to Xps.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemFirst">
+            <summary>
+              Looks up a localized string similar to First.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemLast">
+            <summary>
+              Looks up a localized string similar to Last.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemNext">
+            <summary>
+              Looks up a localized string similar to Next.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemNormalLayout">
+            <summary>
+              Looks up a localized string similar to Normal Layout.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemOpen">
+            <summary>
+              Looks up a localized string similar to Open.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemPrevious">
+            <summary>
+              Looks up a localized string similar to Previous.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemPrint">
+            <summary>
+              Looks up a localized string similar to Print.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemPrintLayout">
+            <summary>
+              Looks up a localized string similar to Print Layout.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemRefresh">
+            <summary>
+              Looks up a localized string similar to Refresh.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.menuItemShowHide">
+            <summary>
+              Looks up a localized string similar to Show /Hide Document.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.optionLandScape">
+            <summary>
+              Looks up a localized string similar to Land Scape.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.optionPortrait">
+            <summary>
+              Looks up a localized string similar to Portrait.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.textBlockPassword">
+            <summary>
+              Looks up a localized string similar to Password:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.textBlockUserName">
+            <summary>
+              Looks up a localized string similar to User name:.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.tglBtnShowDetails">
+            <summary>
+              Looks up a localized string similar to Show Details.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.titleCredentialsWindow">
+            <summary>
+              Looks up a localized string similar to Enter Data Source Credentials.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.titlePageSetup">
+            <summary>
+              Looks up a localized string similar to PageSetup.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipBackToParent">
+            <summary>
+              Looks up a localized string similar to Back To Parent.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipExportToExcel">
+            <summary>
+              Looks up a localized string similar to Export to Excel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipExportToPDF">
+            <summary>
+              Looks up a localized string similar to Export to Pdf.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipExportToXps">
+            <summary>
+              Looks up a localized string similar to Export to Xps.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipFind">
+            <summary>
+              Looks up a localized string similar to Find.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipFindNext">
+            <summary>
+              Looks up a localized string similar to Find Next.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipFindTextBox">
+            <summary>
+              Looks up a localized string similar to Find text in the report..
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipNormalLayout">
+            <summary>
+              Looks up a localized string similar to Switch to normal layout.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipPageSetUp">
+            <summary>
+              Looks up a localized string similar to Page Setup.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipParameters">
+            <summary>
+              Looks up a localized string similar to Parameters.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipPrintLayout">
+            <summary>
+              Looks up a localized string similar to Switch to print layout.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipRefresh">
+            <summary>
+              Looks up a localized string similar to Refresh.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipStop">
+            <summary>
+              Looks up a localized string similar to Stop.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.ReportViewer.WPF.Properties.Resources.toolTipZoom">
+            <summary>
+              Looks up a localized string similar to Zoom.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip">
+            <summary>
+            Represents the Portion clipper.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.CanPortionClippingEnabledProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.CanPortionClippingEnabled"/> dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.InitializeClipArea(System.Windows.Controls.Canvas,Syncfusion.Windows.Reports.Viewer.ReportViewer)">
+            <summary>
+            Initializes the clip area.
+            </summary>
+            <param name="initializeClip">The initialize clip.</param>
+            <param name="reportViewer">The report viewer.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.InitializeRectangleStyles(System.Windows.Shapes.Rectangle)">
+            <summary>
+            Initializes the rectangle styles.
+            </summary>
+            <param name="rect">The rect.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.NullifyRectangle">
+            <summary>
+            Nullifies the rectangle.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.ExportToTiff(System.Uri,System.Windows.Controls.Canvas)">
+            <summary>
+            Exports to tiff.
+            </summary>
+            <param name="path">The path.</param>
+            <param name="surface">The surface.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.initializeClip_MouseLeftButtonUp(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseLeftButtonUp event of the initializeClip control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.InitializeClip_MouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseLeftButtonDown event of the InitializeClip control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.InitializeClip_MouseMove(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseMove event of the InitializeClip control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.rect_PreviewMouseRightButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the PreviewMouseRightButtonDown event of the rect control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.rect_MouseRightButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseRightButtonDown event of the rect control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.menuItem_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the menuItem control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.IsClipRectangleVisibile">
+            <summary>
+            Gets or sets a value indicating whether this instance is clip rectangle visibile.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is clip rectangle visibile; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PortionClip.CanPortionClippingEnabled">
+            <summary>
+            Gets or sets a value indicating whether this instance can portion clipping enabled.
+            </summary>
+            <value>
+            	<c>true</c> if this instance can portion clipping enabled; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Utils.FindTool">
+            <summary>
+            Represents the Text Find tool.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.#ctor(System.Windows.Controls.Canvas)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Utils.FindTool"/> class.
+            </summary>
+            <param name="contentCanvas">The content canvas.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.Parse(System.String)">
+            <summary>
+            Parses the specified temp key.
+            </summary>
+            <param name="tempKey">The temp key.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.Initiate">
+            <summary>
+            Find the first Match to highlight
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.SortLeft">
+            <summary>
+            To Sort the Contols in the Canvas Based on their left position
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.QuickSort(System.Collections.Generic.List{Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder}@,System.Int32,System.Int32)">
+            <summary>
+            Quicks the sort.
+            </summary>
+            <param name="position">The position.</param>
+            <param name="low">The low.</param>
+            <param name="up">Up.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.Search">
+            <summary>
+            Enumarate through the different control and search the key text
+            </summary>
+            <returns>No control that have key Text</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.FindNext">
+            <summary>
+            To Highlight the next Match 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.FindLeft(System.Int32,System.Windows.UIElement)">
+            <summary>
+            To Find the Left value of the current Cell
+            </summary>
+            <param name="col">Indicates Current Column</param>
+            <param name="type">The type.</param>
+            <returns>Left Margin value of the current Cell</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.FindTop(System.Int32,System.Windows.UIElement)">
+            <summary>
+            To Find the Top value of the current Cell
+            </summary>
+            <param name="row">Indicates Current Row</param>
+            <param name="type">The type.</param>
+            <returns>Top Margin value of current Cell</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.Draw(System.Int32,System.Int32)">
+            <summary>
+            To Highlight the Matching Text
+            </summary>
+            <param name="blockIndex">Indicate the Control</param>
+            <param name="wordIndex">Indicate No Matches</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.FindTool.Find(System.Windows.Input.KeyEventArgs,System.String)">
+            <summary>
+            Find the Match on Key press
+            </summary>        
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder">
+            <summary>
+            Class that holds the information about the controls and its positon
+            And holds the Matched words in the controls
+            </summary> 
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.System#IComparable{Syncfusion#Windows#Reports#Viewer#Utils#PositionFinder}#CompareTo(Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder)">
+            <summary>
+            Implementation of IComparable to sort the objects
+            </summary>
+            <param name="pos">Obect to Compare</param>
+            <returns>Returns Sorted controls based on Top position.</returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.Left">
+            <summary>
+            Gets or sets the left.
+            </summary>
+            <value>The left.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.Top">
+            <summary>
+            Gets or sets the top.
+            </summary>
+            <value>The top.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.UIElement">
+            <summary>
+            Gets or sets the UI element.
+            </summary>
+            <value>The UI element.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.MatchedWords">
+            <summary>
+            Gets or sets the matched words.
+            </summary>
+            <value>The matched words.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.Row">
+            <summary>
+            Gets or sets the row.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Reports.Viewer.Utils.PositionFinder.Column">
+            <summary>
+            Gets or sets the column.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Reports.Viewer.Utils.LoadingIndicator">
+            <summary>
+            Represents the loading indicator.
+            </summary>
+            <summary>
+            LoadingIndicator
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.LoadingIndicator.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Reports.Viewer.Utils.LoadingIndicator"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Reports.Viewer.Utils.LoadingIndicator.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

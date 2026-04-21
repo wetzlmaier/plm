@@ -1,0 +1,92 @@
+﻿<UserControl x:Class="EplusE.Inspire.Variantenmanagement.View.BeschraenkungEditView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:design="clr-namespace:EplusE.Inspire.Variantenmanagement.Design"
+             xmlns:Converter="clr-namespace:EplusE.Inspire.Variantenmanagement.Converter" mc:Ignorable="d" d:DesignHeight="260" d:DesignWidth="303" MinWidth="250" MinHeight="60"
+             d:DataContext="{d:DesignInstance Type=design:BeschraenkungEditDesignData, IsDesignTimeCreatable=True}">    
+    
+    <UserControl.Resources>
+        <CollectionViewSource x:Key="src" Source="{Binding Produktmerkmale}">
+            <CollectionViewSource.GroupDescriptions>
+                <PropertyGroupDescription PropertyName="Merkmalsgruppe" />
+            </CollectionViewSource.GroupDescriptions>
+        </CollectionViewSource>
+
+        <Converter:EntityWithBezeichnungToMenuItemHeaderConverter x:Key="converter" />
+        <Style x:Key="WennContainerStyle" TargetType="{x:Type MenuItem}">
+            <Setter Property="Header" Value="{Binding Converter={StaticResource converter}}" />
+            <Setter Property="ItemsSource" Value="{Binding Auspraegungen}"/>
+            <Setter Property="Command" Value="{Binding DataContext.AddWennCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Menu}}}"/>
+            <Setter Property="CommandParameter" Value="{Binding}"/>
+        </Style>
+
+        <Style x:Key="DannContainerStyle" TargetType="{x:Type MenuItem}">
+            <Setter Property="Header" Value="{Binding Converter={StaticResource converter}}" />
+            <Setter Property="ItemsSource" Value="{Binding Auspraegungen}"/>
+            <Setter Property="Command" Value="{Binding DataContext.AddDannCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Menu}}}"/>
+            <Setter Property="CommandParameter" Value="{Binding}"/>
+        </Style>
+
+        <GroupStyle x:Key="MenuGroupStyle">
+            <GroupStyle.HeaderTemplate>
+                <DataTemplate>
+                    <Grid Background="#d9e4ec">
+                        <TextBlock Text="{Binding Name.Bezeichnung}" Margin="4" />
+                        <Rectangle Stroke="{x:Static SystemColors.MenuBrush}" VerticalAlignment="Top" Height="1" />
+                        <Rectangle Stroke="#bbb" VerticalAlignment="Bottom" Height="1" />
+                    </Grid>
+                </DataTemplate>
+            </GroupStyle.HeaderTemplate>
+        </GroupStyle>
+
+    </UserControl.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="{Binding LabelColumnWidth}"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+        </Grid.RowDefinitions>
+
+        <Label Content="{Binding DisplayNames[Wenn]}" Target="{Binding ElementName=txtWenn}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="0" />
+        <DockPanel Grid.Row="0" Grid.Column="1" >
+            <Menu HorizontalAlignment="Right" DockPanel.Dock="Right">
+                <MenuItem x:Name="mnuWenn" Header="+" ItemsSource="{Binding Source={StaticResource src}}" ItemContainerStyle="{StaticResource WennContainerStyle}">
+                </MenuItem>
+            </Menu>
+            <TextBox x:Name="txtWenn" Text="{Binding Model.Wenn, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                  Validation.ErrorTemplate="{x:Null}" />
+        </DockPanel>
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="1" Content="{Binding ElementName=txtWenn, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Verknuepfung]}" Target="{Binding ElementName=cmbVerknuepfung}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="2" />
+        <ComboBox x:Name="cmbVerknuepfung" Grid.Row="2" Grid.Column="1" ItemsSource="{Binding Verknuepfungen}" DisplayMemberPath="Name" 
+                      SelectedItem="{Binding Path=Verknuepfung, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                      Validation.ErrorTemplate="{x:Null}"  HorizontalAlignment="Stretch" />
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="3" Content="{Binding ElementName=cmbVerknuepfung, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Dann]}" Target="{Binding ElementName=txtDann}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="4" />
+
+        <DockPanel Grid.Row="4" Grid.Column="1" >
+            <Menu HorizontalAlignment="Right" DockPanel.Dock="Right">
+                <MenuItem x:Name="mnuDann" Header="+" ItemsSource="{Binding Source={StaticResource src}}" ItemContainerStyle="{StaticResource DannContainerStyle}">
+                </MenuItem>
+            </Menu>
+            <TextBox x:Name="txtDann" Grid.Row="4" Grid.Column="1" Text="{Binding Model.Dann, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                  Validation.ErrorTemplate="{x:Null}" />
+        </DockPanel>
+
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="5" Content="{Binding ElementName=txtDann, Path=(Validation.Errors).CurrentItem}" />
+    </Grid>
+</UserControl>

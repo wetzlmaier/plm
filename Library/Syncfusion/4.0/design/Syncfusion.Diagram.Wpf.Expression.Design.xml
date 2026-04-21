@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Diagram.Wpf.Expression.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusiom.Diagram.WPF.Expression.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.Expression.Design.DiagramControlSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            DiagramControlSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.Expression.Design.DiagramControlSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.Expression.Design.DiagramPageSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            DiagramPageSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.Expression.Design.DiagramPageSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.Expression.Design.DiagramViewSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            DiagramViewSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.Expression.Design.DiagramViewSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.Expression.Design.HorizontalRulerSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            HorizontalRulerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.Expression.Design.HorizontalRulerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Diagram.WPF.Expression.Design.VerticalRulerSmartTag">
+            <summary>
+            Interaction logic for EditSmartTag.xaml
+            </summary>
+            <summary>
+            VerticalRulerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Diagram.WPF.Expression.Design.VerticalRulerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

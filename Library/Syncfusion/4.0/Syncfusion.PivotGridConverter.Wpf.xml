@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PivotGridConverter.Wpf</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport">
+            <summary>
+            GridExcelExport exports the Pivot data to Excel sheet with the applied style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport"/> class.
+            </summary>
+            <param name="gridControl">The grid control.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl,Syncfusion.XlsIO.ExcelVersion)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport"/> class.
+            </summary>
+            <param name="gridControl">The grid control.</param>
+            <param name="version"> Excel Version.<remarks> Accessible through adding Syncfusion.XlsIO.Base as project reference.</remarks></param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl,Syncfusion.Windows.Controls.PivotGrid.Converter.ExportModes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport">GridExcelExport</see> class. 
+            </summary>
+            <param name="gridControl">PivotGridControl</param>
+            <param name="mode">Export Mode</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl,Syncfusion.XlsIO.ExcelVersion,Syncfusion.Windows.Controls.PivotGrid.Converter.ExportModes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport">GridExcelExport</see> class. 
+            </summary>
+            <param name="gridControl">PivotGridControl</param>
+            <param name="version">Excel Version.<remarks> Accessible through adding Syncfusion.XlsIO.Base as project reference.</remarks></param>
+            <param name="mode">Export Mode</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl[],Syncfusion.XlsIO.ExcelVersion,Syncfusion.Windows.Controls.PivotGrid.Converter.ExportModes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport">GridExcelExport</see> class. 
+            </summary>
+            <param name="gridControls">Array of PivotGridControl.</param>
+            <param name="version">Excel Version.<remarks>Accessible through adding Syncfusion.XlsIO.Base as project reference.</remarks></param>
+            <param name="mode">Export Mode</param>        
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.Export(System.String)">
+            <summary>
+            Exports the specified file name.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.ApplyFilteredView(Syncfusion.XlsIO.IPivotField)">
+            <summary>
+            Apply filtered view to respective pivot field.
+            </summary>
+            <param name="field">PivotField to which filtered view to apply.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.ApplyNumberFormat(System.Object,Syncfusion.XlsIO.IPivotField)">
+            <summary>
+            Applies the number format to pivot fields.
+            </summary>
+            <param name="item">An object of type PivotItem or PivotComputationInfo</param>
+            <param name="field">Pivot Field</param>        
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.GetSubTotalType(Syncfusion.PivotAnalysis.Base.SummaryType)">
+            <summary>
+            Converts the summary type of PivotGrid to respective type supported by XlsIO.
+            </summary>
+            <param name="summaryType">SummaryType</param>
+            <returns>PivotSubtotalType</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.FormatExcel">
+            <summary>
+            Apply styles to rows and column for Excel sheet .
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.GetColorFromGradient(System.Windows.Media.Brush)">
+            <summary>
+            Gets the color from gradient.
+            </summary>
+            <param name="brush">The brush.</param>
+            <returns>Color</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.HexToColor(System.String)">
+            <summary>
+            Converts Hexadecimal value to Color format.
+            </summary>
+            <param name="hexVal">Hexadecimal value as string</param>
+            <returns>Color of hexadecimal value.</returns>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.application">
+            <summary>
+            Declare IAplication to instantiate variouss kinds applications  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.excelEngine">
+            <summary>
+            Create instance for Excel Engine
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.workBook">
+            <summary>
+            Declare Workbook to be added in Excel  file
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.sheet">
+            <summary>
+            Declare sheets to be added in workBook . 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.GridControl">
+            <summary>
+            Gets the grid control.
+            </summary>
+            <value>The grid control.</value>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridExcelExport.ExportMode">
+            <summary>
+            Gets or sets the mode(Cell/PivotTable) to export.
+            </summary>
+            <value>ExportMode</value>        
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.PivotGrid.Converter.ExportModes">
+            <summary>
+            Export Modes
+            </summary>
+            <remarks>To export the PivotGrid either cell wise or as PivotTable.</remarks>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridPdfExport">
+            <summary>
+            GridPdfExport exports the Pivot data to PDF document with the applied style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridPdfExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridPdfExport"/> class.
+            </summary>
+            <param name="gridControl">The grid control.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridPdfExport.Export(System.String)">
+            <summary>
+            Exports the specified file name.
+            </summary>
+            <param name="fileName">Name of the file.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridPdfExport.PivotGridControl">
+            <summary>
+            Gets or sets the pivot grid control.
+            </summary>
+            <value>The pivot grid control.</value>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridWordExport">
+            <summary>
+            GridWordExport exports the Pivot data to Word with the applied style
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridWordExport.#ctor(Syncfusion.Windows.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Windows.Controls.PivotGrid.Converter.GridWordExport"/> class.
+            </summary>
+            <param name="gridControl">The grid control.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.Converter.GridWordExport.Export(System.String)">
+            <summary>
+            Exports the specified filename.
+            </summary>
+            <param name="filename">The filename.</param>
+        </member>
+        <member name="P:Syncfusion.Windows.Controls.PivotGrid.Converter.GridWordExport.GridControl">
+            <summary>
+            Gets or sets the grid control.
+            </summary>
+            <value>The grid control.</value>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapSampleUtils</name>
+    </assembly>
+    <members>
+        <member name="T:SampleUtils.SampleWebPage">
+            <summary>
+            WebSample BaseWebPage
+            </summary>
+        </member>
+        <member name="T:SampleUtils.WaitingDialog">
+            <summary>
+            Interaction logic for WaitingDialog.xaml
+            </summary>
+            <summary>
+            WaitingDialog
+            </summary>
+        </member>
+        <member name="M:SampleUtils.WaitingDialog.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:SampleUtils.WaitingDialog"/> class.
+            </summary>
+        </member>
+        <member name="M:SampleUtils.WaitingDialog.CloseWindow">
+            <summary>
+            Closes the window.
+            </summary>
+        </member>
+        <member name="M:SampleUtils.WaitingDialog.Display">
+            <summary>
+            Displays this instance.
+            </summary>
+        </member>
+        <member name="M:SampleUtils.WaitingDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

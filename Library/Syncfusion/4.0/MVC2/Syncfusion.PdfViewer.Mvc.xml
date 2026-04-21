@@ -1,0 +1,1410 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PdfViewer.Mvc</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Pdf.ImageStructure.GetColorSpace">
+            <summary>
+            Process the ColorSpace property in the Image dictionary
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.DecodeASCII85Stream(System.IO.MemoryStream)">
+            <summary>
+            Decodes the ASCII85 encoded stream
+            </summary>
+            <param name="encodedStream">Encoded stream</param>
+            <returns>Decoded Stream</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.DecodeFlateStream(System.IO.MemoryStream)">
+            <summary>
+            Decodes the Flate encoded stream
+            </summary>
+            <param name="encodedStream">Encoded stream</param>
+            <returns>Decoded Stream</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.MergeImages(System.Drawing.Bitmap,System.IO.MemoryStream)">
+            <summary>
+            Merges the stream of the two images
+            </summary>
+            <param name="imageStream">Stream of the original image</param>
+            <param name="maskStream">Encoded stream of the mask image</param>
+            <returns>Stream of the merged image</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.ConvertToFloat(System.Byte)">
+            <summary>
+            sRgbToScRgb conversion
+            </summary>
+            <param name="byteValue">Byte value of the color</param>
+            <returns>Equivalent float value</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.ConvertToByte(System.Single)">
+            <summary>
+            ScRgbTosRgb conversion
+            </summary>
+            <param name="value">Float value of the color</param>
+            <returns>Equivalent byte value</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.DecodeMaskImage(System.IO.MemoryStream)">
+            <summary>
+            Decodes the stream of the mask image in the PDF document
+            </summary>
+            <param name="mask">Encoded stream from the PDF document</param>
+            <returns>Decoded stream of the image</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.DecodePredictor(System.Int32,System.Int32,System.Int32,System.IO.MemoryStream)">
+            <summary>
+            Decodes the stream based on the predictor values
+            </summary>
+            <param name="predictor">Predictor from the decode params</param>
+            <param name="colors">Colors from the decode params</param>
+            <param name="columns">Columns from the decode params</param>
+            <param name="data">Stream the encoded image</param>
+            <returns>Decoded stream</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.YCCKtoRGB(System.Byte[])">
+            <summary>
+            Converts YCCK colorspace to RGB colorspace
+            </summary>
+            <param name="encodedData">Byte array of YCCK image</param>
+            <returns>Byte array of RGB image</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.ImageStructure.YCCToRGB(System.Byte[])">
+            <summary>
+            Converts YCC colorspace image to RGB image
+            </summary>
+            <param name="encodedData">Byte array of YCC image</param>
+            <returns>Byte array of RGB image</returns>
+        </member>
+        <member name="P:Syncfusion.Pdf.ImageStructure.MaskStream">
+            <summary>
+            Holds the stream of the mask image associated with the original image
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Pdf.ImageStructure.BitsPerComponent">
+            <summary>
+            Gets BitsPerComponent value of the original image
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Pdf.ImageStructure.ImagePreRenderEventHandler">
+            <summary>
+            Occurs prior to the rendering of every image in the document
+            </summary>
+            <param name="sender"></param>
+            <param name="args"> ImagePreRenderEventArgs</param>
+        </member>
+        <member name="T:Syncfusion.Pdf.TiffDecode">
+            <summary>
+            Decodes the image stream in the PDF document into an image
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Pdf.TiffDecode.SetField(System.Int32,System.Int32,Syncfusion.Pdf.TiffTag,Syncfusion.Pdf.TiffType)">
+            <summary>
+            Sets the fields associated with the TIFF image
+            </summary>
+            <param name="count">Number of fields</param>
+            <param name="offset">Value of the field</param>
+            <param name="tag">Name of the TIFF tag</param>
+            <param name="type">Type of the tag value</param>
+        </member>
+        <member name="M:Syncfusion.Pdf.TiffDecode.WriteHeader(Syncfusion.Pdf.TiffHeader)">
+            <summary>
+            Writes the header to the TIFF image
+            </summary>
+            <param name="header">Specifies the header of the TIFF image</param>
+        </member>
+        <member name="M:Syncfusion.Pdf.TiffDecode.WriteDirEntry(System.Collections.Generic.List{Syncfusion.Pdf.TiffDirectoryEntry})">
+            <summary>
+            Writes the list of fields associated with the TIFF image
+            </summary>
+            <param name="entries">List of TIFF fields</param>
+        </member>
+        <member name="M:Syncfusion.Pdf.TiffDecode.WriteShort(System.Int16)">
+            <summary>
+            Writes short value into the TIFF stream
+            </summary>
+            <param name="value">Short value to be written</param>
+        </member>
+        <member name="M:Syncfusion.Pdf.TiffDecode.WriteInt(System.Int32)">
+            <summary>
+            Writes integer value into the TIFF stream
+            </summary>
+            <param name="value">Integer value to be written</param>
+        </member>
+        <member name="T:Syncfusion.Pdf.TiffHeader">
+            <summary>
+            Structure of the TIFF header
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffHeader.m_byteOrder">
+            <summary>
+            Size of the byte order of the tiff image
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffHeader.m_version">
+            <summary>
+            TIFF version number
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffHeader.m_dirOffset">
+            <summary>
+            byte offset to first directory
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Pdf.TiffDirectoryEntry">
+            <summary>
+            Tag entry to the TIFF stream
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffDirectoryEntry.DirectoryTag">
+            <summary>
+            Represents the TIFF tag
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffDirectoryEntry.DirectoryType">
+            <summary>
+            Represents the type of the TIFF tag
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffDirectoryEntry.DirectoryCount">
+            <summary>
+            number of items; length in spec
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffDirectoryEntry.DirectoryOffset">
+            <summary>
+            byte offset to field data
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.ImageWidth">
+            <summary>
+            Width of the image in pixels
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.ImageLength">
+            <summary>
+            Height of the image in pixels
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.BitsPerSample">
+            <summary>
+            Bits per channel (sample).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.Compression">
+            <summary>
+            Compression technique
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.Photometric">
+            <summary>
+            Photometric interpretation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.StripOffset">
+            <summary>
+            Offsets to data strips.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.SamplesPerPixel">
+            <summary>
+            Samples per pixel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffTag.StripByteCounts">
+            <summary>
+            Bytes counts for strips.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffType.Short">
+            <summary>
+            16-bit unsigned integer.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Pdf.TiffType.Long">
+            <summary>
+            32-bit unsigned integer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.Decode(System.String,System.Boolean)">
+            <summary>
+            Takes in the encoded text, identifies the type of encoding used, decodes the encoded text, returns the decoded text.
+            </summary>
+            <param name="textToDecode">
+            Encoded string from the PDF document.
+            </param>
+            <returns>
+            Decoded string, human readable.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetLiteralString(System.String)">
+            <summary>
+            Decodes the octal text in the encoded text.
+            </summary>
+            <param name="encodedText">The text encoded from the PDF document</param>
+            <returns>Decoded text with replaced octal texts</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetHexaDecimalString(System.String)">
+            <summary>
+            Decodes the HEX encoded string.
+            </summary>
+            <param name="hexEncodedText">
+            HEX encoded string.
+            </param>
+            <returns>
+            Decoded string.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetFontName">
+            <summary>
+            Extracts the font name associated with the string.
+            </summary>
+            <returns>
+            Font name.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetFontStyle">
+            <summary>
+            Extracts the font style associated with the text string
+            </summary>
+            <returns>
+            Font style.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetFontEncoding">
+            <summary>
+            Extracts the font encoding associated with the text string
+            </summary>
+            <returns>
+            Font style.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetCharacterMapTable">
+            <summary>
+            Builds the mapping table that is used to map the decoded text to get the expected text.
+            </summary>
+            <returns>
+            A dictionary with key as the encoded element and value as the value to be mapped to.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.GetDifferencesDictionary">
+            <summary>
+            Builds the mapping table that is used to map the decoded text to get the expected text.
+            </summary>		
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.MapCharactersFromTable(System.String)">
+            <summary>
+            Takes in the decoded text and maps it with its corresponding entry in the CharacterMapTable
+            </summary>
+            <param name="decodedText">decoded text </param>
+            <returns>Expected text string</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.MapDifferences(System.String)">
+            <summary>
+            Takes in the decoded text and maps it with its corresponding entry in the CharacterMapTable
+            </summary>
+            <param name="encodedText">encoded text </param>
+            <returns>Expected text string</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.FontStructure.EscapeSymbols(System.String)">
+            <summary>
+            Method to remove the new line character
+            </summary>
+            <param name="text">Text with new line character</param>
+            <returns>Text without new line character</returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Pdf.FontStructure.GetHexCode(System.String)" -->
+        <member name="P:Syncfusion.Pdf.FontStructure.FontName">
+            <summary>
+            Holds the font name associated with the text element
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Pdf.FontStructure.FontStyle">
+            <summary>
+            Holds the font style of the text to be decoded.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Pdf.FontStructure.FontEncoding">
+            <summary>
+            Holds the font encoding associated with the text element
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Pdf.FontStructure.CharacterMapTable">
+            <summary>
+            Represents the mapping table which contains the mapping value to the encoded text in the PDF document
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.GetPageResources(Syncfusion.Pdf.PdfPageBase)">
+            <summary>
+            Extracts the pageResource from the page
+            </summary>
+            <param name="page">Page whose resouce is needed</param>
+            <returns>pageResource of the given page</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.GetExtendedGraphicResources(Syncfusion.Pdf.Primitives.PdfDictionary)">
+            <summary>
+            Collects all the ExtendedGraphicsSatate elements in the pdf document
+            </summary>
+            <param name="resourceDictionary">containing all the resources of the document</param>
+            <returns>dictionary of ExtGState elements</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.GetFontResources(Syncfusion.Pdf.Primitives.PdfDictionary)">
+            <summary>
+            Collects all the fonts in the page in a dictionary
+            </summary>
+            <param name="resourceDictionary">dictionary containing all the resources in the Xobjects</param>
+            <returns>dictionary containing font name and the font</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.DecodeTest(Syncfusion.Pdf.PdfPageBase,System.String,System.String)">
+            <summary>
+            Extracts the text from the page given
+            </summary>
+            <param name="page">page from which text is extracted</param>
+            <param name="fontName">font used in the text</param>
+            <param name="textToDecode">text in the page to be decoded</param>
+            <returns>decoded text</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.GetFontResources(Syncfusion.Pdf.Primitives.PdfDictionary,Syncfusion.Pdf.PdfPageBase)">
+            <summary>
+            Collects all the fonts in the page in a dictionary
+            </summary>
+            <param name="resourceDictionary">dictionary containing all the resources in the page</param>
+            <param name="page">page in which text is to be extracted</param>
+            <returns>dictionary containing font name and the font</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.GetImageResources(Syncfusion.Pdf.Primitives.PdfDictionary,Syncfusion.Pdf.PdfPageBase,System.Collections.Generic.Dictionary{System.String,Syncfusion.Pdf.IO.PdfMatrix}@)">
+            <summary>
+            Collects all the images in the pdf document
+            </summary>
+            <param name="resourceDictionary">containing all the resources of the document</param>
+            <returns>dictionary of images</returns>
+        </member>
+        <member name="M:Syncfusion.Pdf.PageResourceLoader.UpdatePageResources(Syncfusion.Pdf.PdfPageResources,System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Updates the resources in the page
+            </summary>
+            <param name="pageResources">Existing page resources</param>
+            <param name="objects">Dictionary items to the updated</param>
+            <returns>Updated page resource</returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Base.TextElement.Render(System.Drawing.Graphics,System.Drawing.PointF)">
+            <summary>
+            Renders the Text to the panel
+            </summary>
+            <param name="g">graphics element</param>
+            <param name="currentLocation">location in which the graphics is to be drawn</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Base.TextElement.SkipEscapeSequence(System.String)">
+            <summary>
+            Removes the escape sequence characters in the given text
+            </summary>
+            <param name="text">text with the escape sequence</param>
+            <returns>Text without escape sequence</returns>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.PdfViewerParams">
+            <summary>
+             PdfViewer Paramaters to an Ajax Post
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerParams.PageStart">
+            <summary>
+            Gets or sets the page start of pdf document.
+            </summary>
+            <value>The page start.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerParams.PageEnd">
+            <summary>
+            Gets or sets the page end of pdf document.
+            </summary>
+            <value>The page end.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerParams.ZoomFactor">
+            <summary>
+            Gets or sets the zoom factorof pdf document page.
+            </summary>
+            <value>The zoom factor.</value>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult">
+            <summary>
+            PdfViewerHtmlActionResult returns the response to the client after 
+            renders the control with all our required properties set.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.MaxJsonDataLength">
+            <summary>
+            Stores the maximum length for jsondata to serialize
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.JsonSerializer">
+            <summary>
+            used to serialize the response
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.isModelBuilder">
+            <summary>
+            it specifies whether it calls through controller or view side
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.#ctor(Syncfusion.PdfViewer.Mvc.PdfViewerModel,Syncfusion.PdfViewer.Mvc.PdfViewerParams)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult"/> class.
+            </summary>
+            <param name="model">The model.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.#ctor(Syncfusion.PdfViewer.Mvc.PdfViewerModel,Syncfusion.PdfViewer.Mvc.PdfViewerParams,System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult"/> class.
+            </summary>
+            <param name="model">The model.</param>
+            <param name="args">The args.</param>
+            <param name="isModelBuilder">if set to <c>true</c> [is model builder].</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            Enables processing of the result of an action method by a custom type that inherits from the <see cref="T:System.Web.Mvc.ActionResult"/> class.
+            </summary>
+            <param name="context">The context in which the result is executed. The context information includes the controller, HTTP content, request context, and route data.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.Requestargs">
+            <summary>
+            Gets or sets the requestargs.
+            </summary>
+            <value>The requestargs.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerHtmlActionResult.PdfViewerNewModel">
+            <summary>
+            Gets or sets the PDF viewer new model.
+            </summary>
+            <value>The PDF viewer new model.</value>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.IResourceInfo">
+            <summary>
+            Acts as the Type of the Resource for MvcStaticResourceManager
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.IResourceInfo.WriteTo(System.IO.Stream)">
+            <summary>
+            Responsible for saving to stream.
+            </summary>
+            <param name="stream">The stream</param>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.IResourceInfo.Id">
+            <summary>
+            Gets Id of object.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.IResourceInfo.ControlGUID">
+            <summary>
+            Gets Id of owner control. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.IResourceInfo.ContentType">
+            <summary>
+            Gets the HTTP MIME type of the output stream.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.IResourceInfo.Extension">
+            <summary>
+            Gets the file name extension of the Resource object.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.ImageResourceInfo">
+            <summary>
+            It is responsible for registering of images resources.
+            </summary>   
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.format">
+            <summary>
+            Initializes the image format as null
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.id">
+            <summary>
+            Initializes the id
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.image">
+            <summary>
+            Initializes the image as null
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.resourceControlGUID">
+            <summary>
+            Initializes the guid control
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.#ctor(System.Drawing.Image,System.Drawing.Imaging.ImageFormat,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.ImageResourceInfo"/> class.
+            </summary>
+            <param name="img">Image instance.</param>
+            <param name="format">Image format.</param>
+            <param name="parentGUID">Parent control id.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.#ctor(System.Drawing.Image,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.ImageResourceInfo"/> class.
+            </summary>
+            <param name="img">Image instance.</param>
+            <param name="parentId">Parent control id.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.WriteTo(System.IO.Stream)">
+            <summary>
+            Initializes a new instance of the StreamWriter class for the specified stream and write ImageFormat to the stream
+            </summary>
+            <param name="stream">The stream</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.Dispose">
+            <summary>
+            Releases all resources;
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.GetMimeType(System.Drawing.Imaging.ImageFormat)">
+            <summary>
+            Gets MIME type.
+            </summary>
+            <param name="format">The format.</param>
+            <returns>The MIME type</returns>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.ContentType">
+            <summary>
+            Gets the HTTP MIME type of the output stream.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.ControlGUID">
+            <summary>
+            Gets Id of owner control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.Extension">
+            <summary>
+            Gets the file name extension of the Resource object.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.Id">
+            <summary>
+            Gets Id of object.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.Image">
+            <summary>
+            Gets the image.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ImageResourceInfo.ImageSize">
+            <summary>
+            Gets the size of image resource.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo">
+            <summary>
+            To divides the image, to calculate the image height and width and to draw that image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.#ctor(System.Drawing.Imaging.Metafile,System.Drawing.Rectangle,System.Drawing.Imaging.ImageFormat,System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo"/> class.
+            </summary>
+            <param name="metafile">The metafile.</param>
+            <param name="srcRect">The SRC rect.</param>
+            <param name="format">The format.</param>
+            <param name="parentGUID">The parent GUID.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.WriteTo(System.IO.Stream)">
+            <summary>
+            Responsible for saving to stream.
+            </summary>
+            <param name="stream"></param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.Dispose">
+            <summary>
+            Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.GetMimeType(System.Drawing.Imaging.ImageFormat)">
+            <summary>
+            Gets MIME type.
+            </summary>
+            <param name="format">The format.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.Id">
+            <summary>
+            Gets Id of object.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.ControlGUID">
+            <summary>
+            Gets Id of owner control.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.Extension">
+            <summary>
+            Gets the file name extension of the Resource object.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.ContentType">
+            <summary>
+            Gets the HTTP MIME type of the output stream.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.Size">
+            <summary>
+            Gets the size.
+            </summary>
+            <value>The size.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.MetafileResourceInfo.SourceRectangle">
+            <summary>
+            Gets the source rectangle.
+            </summary>
+            <value>The source rectangle.</value>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.Page.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.PdfViewer.Mvc.Page"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.Page.#ctor(Syncfusion.Pdf.PdfPageBase)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.Page"/> class.
+            </summary>
+            <param name="page">The page.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.Page.Initialize(Syncfusion.Pdf.PdfPageBase,System.Boolean)">
+            <summary>
+            Initializes the specified page.
+            </summary>
+            <param name="page">The page.</param>
+            <param name="needParsing">if set to <c>true</c> [need parsing].</param>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.ActualWidth">
+            <summary>
+            Gets the actual width of Pdf page.
+            </summary>
+            <value>The actual width.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.ActualHeight">
+            <summary>
+            Gets the actual height of Pdf page.
+            </summary>
+            <value>The actual height.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.Graphics">
+            <summary>
+            Gets the graphics.
+            </summary>
+            <value>The graphics.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.Bounds">
+            <summary>
+            Gets or sets the bounds.
+            </summary>
+            <value>The bounds.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.Width">
+            <summary>
+            Gets or sets the width.
+            </summary>
+            <value>The width.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.Height">
+            <summary>
+            Gets or sets the height.
+            </summary>
+            <value>The height.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.Resources">
+            <summary>
+            Gets the resources.
+            </summary>
+            <value>The resources.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.Page.RecordCollection">
+            <summary>
+            Gets the record collection.
+            </summary>
+            <value>The record collection.</value>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.PdfDocumentView">
+            <summary>
+            Pdfviewer document view class
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.Load(System.String)">
+            <summary>
+            Loads a Pdf document in the Pdf viewer
+            </summary>
+            <param name="filePath">The path for the Pdf document to display in the pdf viewer</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.Load(System.String,System.String)">
+            <summary>
+            Loads a Pdf document in the Pdf viewer
+            </summary>
+            <param name="filePath">The path for the Pdf document to display in the pdf viewer</param>
+            <param name="password">The password for opening the document.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.Load(System.IO.Stream)">
+            <summary>
+            Loads a Pdf document  in the Pdf viewer from the specified stream.
+            </summary>
+            <param name="stream">A stream that contains the data for the Pdf document</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.Load(Syncfusion.Pdf.Parsing.PdfLoadedDocument)">
+            <summary>
+            Loads a pdf document in the Pdf viewer from the specified PdfLoadedDocuemnt.
+            </summary>
+            <param name="loadedDocument">The PdfLoadedDocument to be viewed in the PdfViewer</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.LoadPages">
+            <summary>
+            Loads the pdf document pages.
+            </summary>
+            <returns>pdf pages</returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.InitializePagePanel(Syncfusion.PdfViewer.Mvc.Page[])">
+            <summary>
+            Initializes the page panel.
+            </summary>
+            <param name="pages">The pages.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfDocumentView.ExportAsImage(System.Int32,System.Int32,System.Double)">
+            <summary>
+            Exports the specified pages as Images
+            </summary>
+            <param name="startIndex">The starting page index</param>
+            <param name="endIndex">The ending page index</param>
+            <returns>Returns the specified pages as Images</returns>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfDocumentView.LoadedDocument">
+            <summary>
+            Gets or sets the loaded pdf document.
+            </summary>
+            <value>The loaded document.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfDocumentView.PageWidth">
+            <summary>
+            Gets or sets the width of the pdf page.
+            </summary>
+            <value>The width of the page.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfDocumentView.PageHeight">
+            <summary>
+            Gets or sets the height of the pdf page.
+            </summary>
+            <value>The height of the page.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfDocumentView.Pages">
+            <summary>
+            Gets the pages of pdf document.
+            </summary>
+            <value>The pages.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfDocumentView.Model">
+            <summary>
+            Gets or sets the model.
+            </summary>
+            <value>The model.</value>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.PdfViewerControl">
+            <summary>
+            Defines the PdfViewer Class
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerControl.#ctor(System.String,Syncfusion.PdfViewer.Mvc.PdfViewerModel,System.Collections.Generic.IDictionary{System.String,System.Object},System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.PdfViewerControl"/> class.
+            </summary>
+            <param name="controlId">The control id.</param>
+            <param name="model">The model.</param>
+            <param name="htmlAttributes">The HTML attributes.</param>
+            <param name="htmlHelper">The HTML helper.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerControl.RegisterCSSResource">
+            <summary>
+            CSS Resource registration
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerControl.RenderStyleSheet">
+            <summary>
+            Rendering the style sheets
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerControl.RenderControl">
+            <summary>
+            Renders the control.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerControl.PageSetting">
+            <summary>
+            Pages the setting.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerControl.RegisterResources">
+            <summary>
+            Adds the elements in script descriptor.
+            </summary>
+            <param name="descriptor">The descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerControl.ID">
+            <summary>
+            Gets or sets the ID.
+            </summary>
+            <value>The ID.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerControl.Model">
+            <summary>
+            Gets or sets the model.
+            </summary>
+            <value>The model.</value>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.#ctor(System.String,System.Collections.Generic.IDictionary{System.String,System.Object},System.Web.Mvc.HtmlHelper)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder"/> class.
+            </summary>
+            <param name="controlId">The control id.</param>
+            <param name="htmlAttributes">The HTML attributes.</param>
+            <param name="htmlHelper">The HTML helper.</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Height(System.Web.UI.WebControls.Unit)">
+            <summary>
+            Heights the specified height to PdfViewer control.
+            </summary>
+            <param name="height">The height.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Width(System.Web.UI.WebControls.Unit)">
+            <summary>
+            Widthes the specified width to PdfViewer control.
+            </summary>
+            <param name="width">The width.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.PdfParamsArgs(Syncfusion.PdfViewer.Mvc.PdfViewerParams)">
+            <summary>
+            PDFs the params args.
+            </summary>
+            <param name="pdfParamArgs">The PDF param args.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Load(System.String)">
+            <summary>
+            Loads the specified file path.
+            </summary>
+            <param name="filePath">The file path.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Load(System.String,System.String)">
+            <summary>
+            Loads the specified file path.
+            </summary>
+            <param name="filePath">The file path.</param>
+            <param name="password">The password.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Load(Syncfusion.Pdf.Parsing.PdfLoadedDocument)">
+            <summary>
+            Loads the specified loaded Pdf document.
+            </summary>
+            <param name="loadedDocument">The loaded document.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Load(System.IO.Stream)">
+            <summary>
+            Loads the specified stream.
+            </summary>
+            <param name="stream">The stream.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.RequestParamUrl(System.String)">
+            <summary>
+            Requests the param URL.
+            </summary>
+            <param name="requestParamUrl">The request param URL.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.ZoomFactor(System.Single)">
+            <summary>
+            Zooms the factor of Pdf document pages.
+            </summary>
+            <param name="zoomFactor">The zoom factor.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.ShowToolbar(System.Boolean)">
+            <summary>
+            Shows the toolbar.
+            </summary>
+            <param name="showToolbar">if set to <c>true</c> [show toolbar].</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.GotoPageIndex(System.Int32)">
+            <summary>
+            Gotoes the index of the page.
+            </summary>
+            <param name="pageIndex">Index of the page.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Render">
+            <summary>
+            Renders raw HTML as <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            void
+            </returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.Model">
+            <summary>
+            Gets or sets the model.
+            </summary>
+            <value>The model.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.ID">
+            <summary>
+            Gets or sets the ID of control.
+            </summary>
+            <value>The ID.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.htmlHelper">
+            <summary>
+            Gets or sets the HTML helper.
+            </summary>
+            <value>The HTML helper.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.htmlAttributes">
+            <summary>
+            Gets or sets the HTML attributes.
+            </summary>
+            <value>The HTML attributes.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerBuilder.requestArgs">
+            <summary>
+            Gets or sets the request args.
+            </summary>
+            <value>The request args.</value>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions">
+            <summary>
+             Html helper method to create the PdfViewer control on the web page.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions.PdfViewer(Syncfusion.Mvc.Shared.ComponentFactory,System.String,Syncfusion.PdfViewer.Mvc.PdfViewerModel)">
+            <summary>
+            <para>PdfViewer helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="controlID">Used to get the ID of the control</param>
+            <param name="model">Instance of PdfViewerModel containg all the properties and events</param> 
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions.PdfViewer(Syncfusion.Mvc.Shared.ComponentFactory,System.String,Syncfusion.PdfViewer.Mvc.PdfViewerModel,System.Object)">
+            <summary>
+            <para>PdfViewer helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="controlID">Used to get the ID of the control</param>
+            <param name="model">Instance of PdfViewerModel containg all the properties and events</param> 
+            <param name="htmlAttributes">Html attributes can be applied for this control</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions.PdfViewer(Syncfusion.Mvc.Shared.ComponentFactory,System.String,Syncfusion.PdfViewer.Mvc.PdfViewerModel,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            <para>PdfViewer helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="controlID">Used to get the ID of the control</param>
+            <param name="model">Instance of PdfViewerModel containg all the properties and events</param> 
+            <param name="htmlAttributes">Html attributes can be applied for this control</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions.PdfViewer(Syncfusion.Mvc.Shared.ComponentFactory,System.String)">
+            <summary>
+            <para>PdfViewer helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="controlID">Used to get the ID of the control</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions.PdfViewerHtmlActionResult(Syncfusion.PdfViewer.Mvc.PdfViewerModel,Syncfusion.PdfViewer.Mvc.PdfViewerParams)">
+            <summary>
+            PdfViewer HTML action result.
+            </summary>
+            <param name="model">The model.</param>
+            <param name="args">The args.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerExtensions.PdfViewerHtmlActionResult(Syncfusion.PdfViewer.Mvc.PdfViewerModel,Syncfusion.PdfViewer.Mvc.PdfViewerParams,System.Boolean)">
+            <summary>
+            PdfViewer HTML action result.
+            </summary>
+            <param name="model">The model.</param>
+            <param name="args">The args.</param>
+            <param name="isModelBuilder">if set to <c>true</c> [is model builder].</param>
+            <returns></returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.PdfViewer.Mvc.PdfViewerModel" -->
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PdfViewer.Mvc.PdfViewerModel"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.Height">
+            <summary>
+            Gets or sets the height of PdfViewer control.
+            </summary>
+            <value>The height.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.Width">
+            <summary>
+            Gets or sets the width of PdfViewer control.
+            </summary>
+            <value>The width.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.BitmapImage">
+            <summary>
+            Gets or sets the bitmap images.
+            </summary>
+            <value>The bitmap images.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.PageStart">
+            <summary>
+            Gets or sets the page start of the loaded Pdf document.
+            </summary>
+            <value>The page start.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.PageEnd">
+            <summary>
+            Gets or sets the page end of the loaded Pdf document.
+            </summary>
+            <value>The page end.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.Pages">
+            <summary>
+            Gets or sets the pages of the loaded Pdf document.
+            </summary>
+            <value>The pages.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.m_pagePanel">
+            <summary>
+            Gets or sets the m_page panel.
+            </summary>
+            <value>The m_page panel.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.PageCount">
+            <summary>
+            Gets or sets the page count of the loaded Pdf document.
+            </summary>
+            <value>The page count.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.GUID">
+            <summary>
+            Gets or sets the control GUID.
+            </summary>
+            <value>The GUID value.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.ImageUrls">
+            <summary>
+            Gets or sets the image URL.
+            </summary>
+            <value>The image URL.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.RequestParamUrl">
+            <summary>
+            Gets or Sets the RequestParamUrl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.ShowToolbar">
+            <summary>
+            Gets or sets a value indicating whether [show toolbar].
+            </summary>
+            <value><c>true</c> if [show toolbar]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.GotoPageIndex">
+            <summary>
+            Gets or sets the index of the go to page at.
+            </summary>
+            <value>The index of the go to page at.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.Load">
+            <summary>
+            Gets or sets the file path of the pdf document to be loaded.
+            </summary>
+            <value>The file path.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.LoadedDocument">
+            <summary>
+            Gets or sets the loaded pdf document.
+            </summary>
+            <value>The loaded pdf document.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.Password">
+            <summary>
+            Gets or sets the password.
+            </summary>
+            <value>The password.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.Stream">
+            <summary>
+            Gets or sets the stream of the Pdf document.
+            </summary>
+            <value>The stream.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.ZoomFactor">
+            <summary>
+            Gets or sets the zoom factor of Pdf document pages.
+            </summary>
+            <value>The zoom factor.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.PdfCache">
+            <summary>
+            Gets or sets the PDF cache.
+            </summary>
+            <value>The PDF cache.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.ResourceHolder">
+            <summary>
+            Gets the resource holder.
+            </summary>
+            <value>The resource holder.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerModel.ImageUrlPath">
+            <summary>
+            Gets or sets the image URL path.
+            </summary>
+            <value>The image URL path.</value>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.Initialize">
+            <summary>
+            Initializes this instance.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.ComputePageBounds">
+            <summary>
+            Computes the page bounds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.ComputeWidth">
+            <summary>
+            Computes the width.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.ActualWidth">
+            <summary>
+            Gets the actual width of the pdf page.
+            </summary>
+            <value>The actual width.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.ActualHeight">
+            <summary>
+            Gets the actual heightof the pdf page.
+            </summary>
+            <value>The actual height.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.PageWidth">
+            <summary>
+            Gets or sets the width of the page.
+            </summary>
+            <value>The width of the page.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.PageHeight">
+            <summary>
+            Gets or sets the height of the page.
+            </summary>
+            <value>The height of the page.</value>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.VirtualizingPagePanel.Pages">
+            <summary>
+            Gets the pdf document pages.
+            </summary>
+            <value>The pages.</value>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.ResourceOutputFormat">
+            <summary>
+            ResourceOutputFormat enum
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceOutputFormat.Handler">
+            <summary>
+            Indicates Resource handler
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceOutputFormat.DiskFile">
+            <summary>
+            Indicates disk file
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.PdfViewerHandler">
+            <summary>
+            Defines attributes and compilation options for HTTP handler.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.PdfViewerHandler.KeyClear">
+            <summary>
+            Contants value of key clear
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.PdfViewerHandler.KeyId">
+            <summary>
+            Contants value of key id
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerHandler.ProcessRequest(System.Web.HttpContext)">
+            <summary>
+            Enables processing of HTTP Web requests by a <see cref="!:MvcChartHandler"/>
+            </summary>
+            <param name="context">The html context</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.PdfViewerHandler.DisposingImageResources(System.Web.Caching.Cache,System.String)">
+            <summary>
+            Indicates the Image resource disposing
+            </summary>
+            <param name="currentCache">The current cache</param>
+            <param name="ctrlGuid">The control Guid</param>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.PdfViewerHandler.IsReusable">
+            <summary>
+            Gets a value indicating whether reusable is enabled.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.PdfViewer.Mvc.ResourceHolder">
+            <summary>
+            Image resource holder
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.FileUrlFormat">
+            <summary>
+            Contant value of file url format
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.HandlerUrlForamt">
+            <summary>
+            Contant value of handler url format
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.KeyId">
+            <summary>
+            Contant value of  key id
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.PageUrl">
+            <summary>
+            Constant value of page URL
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.autoCleanupcacheExpiration">
+            <summary>
+            Initializes the auto cleanup cache expiration
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.autoTempFileCleanUp">
+            <summary>
+            Initializes the auto file clean-up
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.cache">
+            <summary>
+            Initializes the cache as null
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.pdf">
+            <summary>
+            Create the chart model 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.outputFolder">
+            <summary>
+            Initializes the output folder
+            </summary>
+        </member>
+        <member name="F:Syncfusion.PdfViewer.Mvc.ResourceHolder.outputFormat">
+            <summary>
+            Initializes the output format
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ResourceHolder.#ctor(System.Web.Caching.Cache)">
+            <summary>
+            Initializes a new instance of the ResourceHolder class
+            </summary>
+            <param name="page">The cahe</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ResourceHolder.#ctor(System.Web.Caching.Cache,Syncfusion.PdfViewer.Mvc.PdfViewerModel)">
+            <summary>
+            Initializes a new instance of the ResourceHolder class
+            </summary>
+            <param name="cache">The cache</param>
+            <param name="PdfViewer">The PdfViewer model</param>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ResourceHolder.AddResource(Syncfusion.PdfViewer.Mvc.IResourceInfo)">
+            <summary>
+            Adds the specified resource to the <see cref="T:Syncfusion.PdfViewer.Mvc.ResourceHolder"/>
+            </summary>
+            <param name="resInfo">The resource information</param>
+            <returns>The resource URL</returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ResourceHolder.GetHandlerUrl(Syncfusion.PdfViewer.Mvc.IResourceInfo)">
+            <summary>
+            Used to get the handler URL
+            </summary>
+            <param name="srcInfo">The resource information</param>
+            <returns>The resource URL</returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ResourceHolder.GetResourceUrl(Syncfusion.PdfViewer.Mvc.IResourceInfo)">
+            <summary>
+            Used to return a URL reference to an embedded resource.
+            </summary>
+            <param name="resInfo">The resource information</param>
+            <returns>The resource URL</returns>
+        </member>
+        <member name="M:Syncfusion.PdfViewer.Mvc.ResourceHolder.AddToHandler(Syncfusion.PdfViewer.Mvc.IResourceInfo)">
+            <summary>
+            Used to add the handler
+            </summary>
+            <param name="srcInfo">The resource information</param>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ResourceHolder.AutoCleanUpCacheExpiration">
+            <summary>
+            Gets or sets the auto cache clean.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ResourceHolder.AutoTempFileCleanUp">
+            <summary>
+            Gets or sets a value indicating whether the temporary file should be clean.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ResourceHolder.OutputFolder">
+            <summary>
+            Gets or sets path to the output folder.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ResourceHolder.OutputFormat">
+            <summary>
+            Gets or sets output format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.PdfViewer.Mvc.ResourceHolder.RHCache">
+            <summary>
+            Gets or sets the resource holder cache
+            </summary>
+        </member>
+    </members>
+</doc>

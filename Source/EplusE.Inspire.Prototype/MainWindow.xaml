@@ -1,0 +1,27 @@
+﻿<Window x:Class="EplusE.Inspire.Prototype.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ViewModel="clr-namespace:EplusE.Inspire.Mvvm.ViewModel;assembly=EplusE.Inspire.Mvvm" Title="MainWindow" Height="350" Width="525"
+        xmlns:Markup="clr-namespace:EplusE.Inspire.Common.Windows.Markup;assembly=EplusE.Inspire.Common"
+        FocusManager.FocusedElement="{Markup:FirstFocusedElement}">
+    <Window.Resources>
+        <ResourceDictionary>
+        <ResourceDictionary.MergedDictionaries>
+            <ResourceDictionary Source="DataTemplates.xaml"/>
+            
+            <ResourceDictionary>
+                <DataTemplate x:Key="ClosableTabItemTemplate" DataType="{x:Type ViewModel:IWorkspaceViewModel}">
+                    <DockPanel Width="Auto">
+                        <ContentPresenter Content="{Binding Path=DisplayName}" VerticalAlignment="Center" />
+                    </DockPanel>
+                </DataTemplate>
+
+            </ResourceDictionary>
+        </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+    </Window.Resources>
+    
+    <DockPanel>
+        <TabControl IsSynchronizedWithCurrentItem="True" ItemsSource="{Binding Pages}" ItemTemplate="{StaticResource ClosableTabItemTemplate}" Margin="4" />
+    </DockPanel>
+</Window>

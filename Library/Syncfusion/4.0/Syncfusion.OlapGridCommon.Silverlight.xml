@@ -1,0 +1,180 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapGridCommon.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo">
+            <summary>
+            ExportingGridStyleInfo contains a list of appearance properties which is used while exporting the 
+            pivot data to excel,word,pdf
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.#ctor">
+            <summary>
+            Sets default value for the properties
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.fontFamily">
+            <summary>
+            List of font family names.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.fontStyle">
+            <summary>
+            List of font size values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.LoadStyles">
+            <summary>
+            Loads the styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.Convert(System.Windows.Media.Color)">
+            <summary>
+            Converts the specified System.Windows.Media.Color to SolidColorBrush.
+            </summary>
+            <param name="value">System.Windows.Media.Color.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.Convert(System.String)">
+            <summary>
+            Converts the specified System.Windows.Media.Color to SolidColorBrush.
+            </summary>
+            <param name="value">The value.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderBackgroundColor">
+            <summary>
+            Gets or sets the color of the header background.
+            </summary>
+            <value>The color of the header background.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderForeGroundColor">
+            <summary>
+            Gets or sets the color of the header fore ground.
+            </summary>
+            <value>The color of the header fore ground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderRowBackgroundColor">
+            <summary>
+            Gets or sets the color of the header row background.
+            </summary>
+            <value>The color of the header row background.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderRowForegroundColor">
+            <summary>
+            Gets or sets the color of the header row foreground.
+            </summary>
+            <value>The color of the header row foreground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderFontName">
+            <summary>
+            Gets or sets the name of the header font.
+            </summary>
+            <value>The name of the header font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderFontSize">
+            <summary>
+            Gets or sets the size of the header font.
+            </summary>
+            <value>The size of the header font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.HeaderFontStyle">
+            <summary>
+            Gets or sets the header font style.
+            </summary>
+            <value>The header font style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryColumnBackgroundColor">
+            <summary>
+            Gets or sets the color of the summary column background.
+            </summary>
+            <value>The color of the summary column background.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryColumnForegroundColor">
+            <summary>
+            Gets or sets the color of the summary column foreground.
+            </summary>
+            <value>The color of the summary column foreground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryRowBackgroundColor">
+            <summary>
+            Gets or sets the color of the summary row background.
+            </summary>
+            <value>The color of the summary row background.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryRowForegroundColor">
+            <summary>
+            Gets or sets the color of the summary row foreground.
+            </summary>
+            <value>The color of the summary row foreground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.ValueTextColor">
+            <summary>
+            Gets or sets the color of the value text.
+            </summary>
+            <value>The color of the value text.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.GridlineColor">
+            <summary>
+            Gets or sets the color of the gridline.
+            </summary>
+            <value>The color of the gridline.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.GridBackColor">
+            <summary>
+            Gets or sets the color of the grid back.
+            </summary>
+            <value>The color of the grid back.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.GridlineThickness">
+            <summary>
+            Gets or sets the gridline thickness.
+            </summary>
+            <value>The gridline thickness.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryFontName">
+            <summary>
+            Gets or sets the name of the summary font.
+            </summary>
+            <value>The name of the summary font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryFontSize">
+            <summary>
+            Gets or sets the size of the summary font.
+            </summary>
+            <value>The size of the summary font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.CellFontColor">
+            <summary>
+            Gets or sets the color of the cell font.
+            </summary>
+            <value>The color of the cell font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.CellFontName">
+            <summary>
+            Gets or sets the name of the cell font.
+            </summary>
+            <value>The name of the cell font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.CellFontStyle">
+            <summary>
+            Gets or sets the cell font style.
+            </summary>
+            <value>The cell font style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.SummaryFontStyle">
+            <summary>
+            Gets or sets the summary font style.
+            </summary>
+            <value>The summary font style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Grid.Olap.Common.ExportingGridStyleInfo.CellFontSize">
+            <summary>
+            Gets or sets the size of the cell font.
+            </summary>
+            <value>The size of the cell font.</value>
+        </member>
+    </members>
+</doc>

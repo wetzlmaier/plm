@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{06923115-E669-4606-98FC-3E6E19255B06}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EplusE.Inspire.DomainModel.EntityFramework</RootNamespace>
+    <AssemblyName>EplusE.Inspire.DomainModel.EntityFramework</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>true</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <HintPath>..\..\Library\EntityFramework.5.0.0\lib\net40\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\GeneralAssemblyInfo.cs">
+      <Link>GeneralAssemblyInfo.cs</Link>
+    </Compile>
+    <Compile Include="Anweisung.cs" />
+    <Compile Include="Anweisungstyp.cs" />
+    <Compile Include="Arbeitsplatzgruppe.cs" />
+    <Compile Include="Auspraegung.cs" />
+    <Compile Include="Baugruppe.cs" />
+    <Compile Include="BaugruppeVerwendung.cs" />
+    <Compile Include="Baumknoten.cs" />
+    <Compile Include="Bauteil.cs" />
+    <Compile Include="BauteilVerwendung.cs" />
+    <Compile Include="Benutzer.cs" />
+    <Compile Include="Beschraenkung.cs" />
+    <Compile Include="Bestellcode.cs" />
+    <Compile Include="Bild.cs" />
+    <Compile Include="BildProvider.cs" />
+    <Compile Include="EntityWithBezeichnung.cs" />
+    <Compile Include="FieldLength.cs" />
+    <Compile Include="FieldRange.cs" />
+    <Compile Include="IBildProvider.cs" />
+    <Compile Include="Mapping\AnweisungMapping.cs" />
+    <Compile Include="Mapping\AnweisungstypMapping.cs" />
+    <Compile Include="Mapping\ArbeitsplatzgruppeMapping.cs" />
+    <Compile Include="Mapping\AuspraegungMapping.cs" />
+    <Compile Include="Mapping\BaugruppeMapping.cs" />
+    <Compile Include="Mapping\BaugruppeVerwendungMapping.cs" />
+    <Compile Include="Mapping\BaumknotenMapping.cs" />
+    <Compile Include="Mapping\BauteilMapping.cs" />
+    <Compile Include="Mapping\BauteilVerwendungMapping.cs" />
+    <Compile Include="Mapping\BenutzerMapping.cs" />
+    <Compile Include="Mapping\BeschraenkungMapping.cs" />
+    <Compile Include="Mapping\BestellcodeMapping.cs" />
+    <Compile Include="Mapping\BildMapping.cs" />
+    <Compile Include="Mapping\EntityWithBezeichnungMapping.cs" />
+    <Compile Include="Mapping\MerkmalsgruppeMapping.cs" />
+    <Compile Include="Mapping\NotizMapping.cs" />
+    <Compile Include="Mapping\ProduktgruppeMapping.cs" />
+    <Compile Include="Mapping\ProduktMapping.cs" />
+    <Compile Include="Mapping\ProduktmerkmalMapping.cs" />
+    <Compile Include="Mapping\ProduktmerkmalZuordnungMapping.cs" />
+    <Compile Include="Mapping\ProduktversionMapping.cs" />
+    <Compile Include="Mapping\ProzessmodulMapping.cs" />
+    <Compile Include="Mapping\StatusMapping.cs" />
+    <Compile Include="Mapping\StatusverlaufMapping.cs" />
+    <Compile Include="Mapping\VarianteMapping.cs" />
+    <Compile Include="Merkmalsgruppe.cs" />
+    <Compile Include="Notiz.cs" />
+    <Compile Include="Produkt.cs" />
+    <Compile Include="Produktgruppe.cs" />
+    <Compile Include="Produktmerkmal.cs" />
+    <Compile Include="ProduktmerkmalZuordnung.cs" />
+    <Compile Include="Produktversion.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Prozessmodul.cs" />
+    <Compile Include="Status.cs" />
+    <Compile Include="Statusverlauf.cs" />
+    <Compile Include="Variante.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EplusE.Inspire.Common\EplusE.Inspire.Common.csproj">
+      <Project>{74F0A212-5216-4C5A-9DE6-75760DBEFA4E}</Project>
+      <Name>EplusE.Inspire.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EplusE.Inspire.DomainModel\EplusE.Inspire.DomainModel.csproj">
+      <Project>{2B3773D8-EA14-487B-BE75-962FBB77581C}</Project>
+      <Name>EplusE.Inspire.DomainModel</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\InvalidImage.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

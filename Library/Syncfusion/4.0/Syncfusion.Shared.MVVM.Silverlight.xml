@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Shared.MVVM.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Windows.Shared.CommandBehaviorBase`1">
+            <summary>
+            Base behavior to handle connecting a <see cref="T:System.Windows.Controls.Control"/> to a Command.
+            </summary>
+            <typeparam name="T">The target object must derive from Control</typeparam>
+            <remarks>
+            CommandBehaviorBase can be used to provide new behaviors for commands.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.CommandBehaviorBase`1.#ctor">
+            <summary>
+            Constructor specifying the target object.
+            </summary>
+            <param name="targetObject">The target object the behavior is attached to.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.CommandBehaviorBase`1.UpdateEnabledState">
+            <summary>
+            Updates the target object's IsEnabled property based on the commands ability to execute.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Shared.CommandBehaviorBase`1.ExecuteCommand">
+            <summary>
+            Executes the command, if it's set, providing the <see cref="P:Syncfusion.Windows.Shared.CommandBehaviorBase`1.CommandParameter"/>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.CommandBehaviorBase`1.Command">
+            <summary>
+            Corresponding command to be execute and monitored for <see cref="E:System.Windows.Input.ICommand.CanExecuteChanged"/>
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.CommandBehaviorBase`1.CommandParameter">
+            <summary>
+            The parameter to supply the command during execution
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Windows.Shared.CommandBehaviorBase`1.TargetObject">
+            <summary>
+            Object to which this behavior is attached.
+            </summary>
+        </member>
+    </members>
+</doc>

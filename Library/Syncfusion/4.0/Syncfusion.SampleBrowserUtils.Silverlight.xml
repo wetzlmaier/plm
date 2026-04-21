@@ -1,0 +1,201 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.SampleBrowserUtils.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.BetaIcon.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.BusinessIntelligenceStudio.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.Download.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.SilverlightStudio.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.PreviewIcon.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.NewIcon.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.ReportingStudio.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowserUtils.UserControls.SilverlightIcon.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.SyntaxRichTextBoxXAML.ColorXAML(System.String)">
+            <summary>
+            Colors the XAML.
+            </summary>
+            <param name="line">The line.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizerMode">
+            <summary>
+            Used so you can restart the tokenizer for the next line of XML 
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer">
+            <summary>
+            XML tokenizer, tokens are designed to match Visual Studio syntax highlighting 
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.Tokenize(System.String)">
+            <summary>
+            Tokenizes the specified input.
+            </summary>
+            <param name="input">The input.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.Tokenize(System.String,Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizerMode@)">
+            <summary>
+            Tokenizes the specified input.
+            </summary>
+            <param name="input">The input.</param>
+            <param name="_mode">The _mode.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.Tokenize">
+            <summary>
+            Tokenizes this instance.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokensToStrings(System.Collections.Generic.List{Syncfusion.Silverlight.SampleBrowser.Utils.XmlToken},System.String)">
+            <summary>
+            Tokenses to strings.
+            </summary>
+            <param name="list">The list.</param>
+            <param name="input">The input.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.NextToken">
+            <summary>
+            Nexts the token.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.IsNameCharacter(System.Char)">
+            <summary>
+            Determines whether [is name character] [the specified character].
+            </summary>
+            <param name="character">The character.</param>
+            <returns>
+            	<c>true</c> if [is name character] [the specified character]; otherwise, <c>false</c>.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeName(Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenKind,Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizerMode)">
+            <summary>
+            Tokenizes the name.
+            </summary>
+            <param name="kind">The kind.</param>
+            <param name="nextMode">The next mode.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeElementWhitespace">
+            <summary>
+            Tokenizes the element whitespace.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.StartsWith(System.String)">
+            <summary>
+            Startses the with.
+            </summary>
+            <param name="text">The text.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeInsideElement">
+            <summary>
+            Tokenizes the inside element.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeText">
+            <summary>
+            Tokenizes the text.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeOutsideElement">
+            <summary>
+            Tokenizes the outside element.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeSimple(System.String,Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenKind,Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizerMode)">
+            <summary>
+            Tokenizes the simple.
+            </summary>
+            <param name="text">The text.</param>
+            <param name="kind">The kind.</param>
+            <param name="nextMode">The next mode.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeOpen">
+            <summary>
+            Tokenizes the open.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeEntity">
+            <summary>
+            Tokenizes the entity.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeInsideProcessingInstruction">
+            <summary>
+            Tokenizes the inside processing instruction.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeInsideCData">
+            <summary>
+            Tokenizes the inside C data.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.TokenizeInsideComment">
+            <summary>
+            Tokenizes the inside comment.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.ColorForToken(Syncfusion.Silverlight.SampleBrowser.Utils.XmlToken,System.String)">
+            <summary>
+            Colors for token.
+            </summary>
+            <param name="token">The token.</param>
+            <param name="tokenText">The token text.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.SampleBrowser.Utils.XmlTokenizer.RemainingText">
+            <summary>
+            Gets the remaining text.
+            </summary>
+            <value>The remaining text.</value>
+        </member>
+    </members>
+</doc>

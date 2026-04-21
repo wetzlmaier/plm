@@ -1,0 +1,57 @@
+﻿<UserControl x:Class="EplusE.Inspire.Variantenmanagement.View.ProduktEditView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:design="clr-namespace:EplusE.Inspire.Variantenmanagement.Design"
+             xmlns:View="clr-namespace:EplusE.Inspire.Variantenmanagement.View"
+             xmlns:local="clr-namespace:EplusE.Inspire.Mvvm;assembly=EplusE.Inspire.Mvvm" 
+             mc:Ignorable="d" d:DesignHeight="260" d:DesignWidth="303" MinWidth="250" MinHeight="60"
+             d:DataContext="{d:DesignInstance Type=design:ProduktEditDesignData, IsDesignTimeCreatable=True}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="{Binding LabelColumnWidth}"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="26"/>
+        </Grid.RowDefinitions>
+
+        <local:ModalDialogManager DockPanel.Dock="Top" DataContext="{Binding EditViewModel}" IsOpen="{Binding IsOpen}" DialogResult="{Binding DialogResult, Mode=TwoWay}" Title="{Binding Title}" Icon="{Binding Icon}" DialogHeight="300" WindowStartupLocation="CenterOwner" 
+			DialogWidth="300" DialogResizeMode="{Binding DialogResizeMode}" Visibility="Hidden" />
+
+        <View:EntityWithBezeichnungEditView Margin="0" DataContext="{Binding}" x:Name="ctlBezeichnung" Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="2"/>
+
+        <Label Content="{Binding DisplayNames[Nummer]}" Target="{Binding ElementName=txtNummer}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="1"/>
+        <TextBox x:Name="txtNummer" Text="{Binding Path=Model.Nummer, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                  Validation.ErrorTemplate="{x:Null}" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Stretch" />
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="2" Content="{Binding ElementName=txtNummer, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Produktgruppe]}" Target="{Binding ElementName=cmbProduktgruppe}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="3"/>
+        <DockPanel Grid.Column="1" Grid.Row="3">
+            <Button DockPanel.Dock="Right" DataContext="{Binding AddProduktgruppeCommand}" Command="{Binding Command}" Height="24" Width="24">
+                <Image Source="{Binding ImageSource}" ToolTip="{Binding ToolTip}" />
+            </Button>
+            <ComboBox x:Name="cmbProduktgruppe" ItemsSource="{Binding Produktgruppen}" DisplayMemberPath="Bezeichnung" 
+                      SelectedItem="{Binding Path=Produktgruppe, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                      Validation.ErrorTemplate="{x:Null}"  HorizontalAlignment="Stretch" />
+        </DockPanel>
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="4" Content="{Binding ElementName=cmbProduktgruppe, Path=(Validation.Errors).CurrentItem}" />
+
+        <Label Content="{Binding DisplayNames[Grundpreis]}" Target="{Binding ElementName=txtGrundpreis}" HorizontalAlignment="Stretch" 
+               VerticalAlignment="Stretch" HorizontalContentAlignment="Left" Grid.Column="0" Grid.Row="5"/>
+        <TextBox x:Name="txtGrundpreis" Text="{Binding Path=Model.Grundpreis, UpdateSourceTrigger=PropertyChanged, ValidatesOnExceptions=true, ValidatesOnDataErrors=true, NotifyOnValidationError=true}"
+                  Validation.ErrorTemplate="{x:Null}" Grid.Column="1" Grid.Row="5" HorizontalAlignment="Stretch" />
+        <ContentPresenter Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="6" Content="{Binding ElementName=txtGrundpreis, Path=(Validation.Errors).CurrentItem}" />
+
+    </Grid>
+</UserControl>

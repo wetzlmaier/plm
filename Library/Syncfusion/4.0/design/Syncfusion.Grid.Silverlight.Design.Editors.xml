@@ -1,0 +1,280 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Grid.Silverlight.Design.Editors</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Grid.Silverlight.Design.Editors.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Grid.Silverlight.Design.Editors.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Grid.Silverlight.Design.Editors.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.None">
+            <summary>
+            Disable selecting cells.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Row">
+            <summary>
+            Rows can be selected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Column">
+            <summary>
+            Columns can be selected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Table">
+            <summary>
+            Whole table can be selected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Cell">
+            <summary>
+            Indidvidual cells can be selected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Multiple">
+            <summary>
+            Multiple ranges of cells can be selected. The user has to press Control Key to select multiple ranges.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Shift">
+            <summary>
+            Allow extend existing selection when user holds Shift Key and clicks on a cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Keyboard">
+            <summary>
+            Allow extend existing selection when user holds Shift Key and arrow keys.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.MixRangeType">
+            <summary>
+            Allow both rows and columns to be selected at same time when <see cref="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Multiple"/> is specified. By default, the grid does not allow having rows and column
+            ranges be selected at the same time.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionFlagsView.Any">
+            <summary>
+            Default behavior for selecting cells: Rows, Columns, Table, Cell, Multiple, Extends Shift Key support, and alphablending.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionModeView.None">
+            <summary>
+            No items can be selected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionModeView.One">
+            <summary>
+            Only one item can be selected.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridSelectionModeView.MultiExtended">
+            <summary>
+            Multiple items can be selected, and the user can use the SHIFT, CTRL, and
+            arrow keys to make selections
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridCellActivateActionView.None">
+            <summary>
+            Do not set focus to text box.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridCellActivateActionView.ClickOnCell">
+            <summary>
+            Begin editing / focus on text box after user clicked on cell.
+            </summary>
+            <remarks>
+            The cancelable <see cref="!:GridControlBase.CurrentCellStartEditing"/> event may block editing mode for the current cell.
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridCellActivateActionView.SetCurrent">
+            <summary>
+            Begin editing / focus on text box whenever a cell becomes current cell no matter if user clicked on cell or moved with arrow keys.
+            </summary>
+            <remarks>
+            When GridCellActivateAction.SetCurrent is specified <see cref="!:GridCurrentCell.BeginEdit"/> will be called
+            before the <see cref="!:GridControlBase.CurrentCellActivated"/> event is raised. <para/>
+            See the <see cref="!:GridControlBase.CurrentCellActivated"/> event if you want to programmatically call <see cref="!:GridCurrentCell.BeginEdit"/>.<para/>
+            The cancelable <see cref="!:GridControlBase.CurrentCellStartEditing"/> event may block editing mode for the current cell.
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridCellActivateActionView.DblClickOnCell">
+            <summary>
+            Begin editing / focus on text box when user double clicked on cell.
+            </summary>
+            <remarks>
+            The cancelable <see cref="!:GridControlBase.CurrentCellStartEditing"/> event may block editing mode for the current cell.
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridCellActivateActionView.SelectAll">
+            <summary>
+            Begin editing / focus on text box and select all text whenever a cell becomes current cell no matter if user clicked on cell or moved with arrow keys.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.GridCellActivateActionView.PositionCaret">
+            <summary>
+            Forward mouse click to the text box so that the caret can be positioned at the character under the mouse pointer.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Default">
+            <summary>
+            Default skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office2007Blue">
+            <summary>
+            Office 2007 Blue skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office2007Silver">
+            <summary>
+            Office 2007 Silver skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office2007Black">
+            <summary>
+            Office 2007 Black skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office2003">
+            <summary>
+            Office 2003 skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Blend">
+            <summary>
+            Blend skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Custom">
+            <summary>
+            Custom skin. Implement <see cref="!:IGridVisualStyle"/> interface for this skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.GlassyGreen">
+            <summary>
+            Glassy Green skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.SunBlack">
+            <summary>
+            Sun Black skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.ShinyRed">
+            <summary>
+            Shiny Red skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.ShinyBlue">
+            <summary>
+            Shiny Blue skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.BureauBlue">
+            <summary>
+            Bureau Blue skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.BureauBlack">
+            <summary>
+            Bureau Black skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.DefaultOffice2007Blue">
+            <summary>
+            Default Office 2007 Blue skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.DefaultOffice2007Silver">
+            <summary>
+            Default Office 2007 Silver skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.DefaultOffice2007Black">
+            <summary>
+            Default Office 2007 Black skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office14Blue">
+            <summary>
+            Office 14 Blue skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office14Silver">
+            <summary>
+            Office 14 Silver skin.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Grid.WPF.VisualStudio.Design.VisualStyleView.Office14Black">
+            <summary>
+            Office 14 Black skin.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.BasicProperties">
+            <summary>
+            Interaction logic for BasicProperties.xaml
+            </summary>
+            <summary>
+            BasicProperties
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.BasicProperties.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.ViewDesign">
+            <summary>
+            Interaction logic for UserControl1.xaml
+            </summary>
+            <summary>
+            ViewDesign
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.ViewDesign.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.VisibleColumn">
+            <summary>
+            Interaction logic for VisibleColumn.xaml
+            </summary>
+            <summary>
+            VisibleColumn
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.VisibleColumn.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Grid.WPF.VisualStudio.Design.Window1">
+            <summary>
+            Interaction logic for Window1.xaml
+            </summary>
+            <summary>
+            Window1
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Grid.WPF.VisualStudio.Design.Window1.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

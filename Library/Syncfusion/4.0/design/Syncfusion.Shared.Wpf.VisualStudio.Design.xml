@@ -1,0 +1,729 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Shared.Wpf.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditAdornerProvider">
+            <summary>
+            Represents CalenderEditAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditInitializer">
+            <summary>
+            Represents CalenderEditInitializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            CalendarEditSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditSmartTag.Date_LostFocus(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the LostFocus event of the Date control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CalendarEditSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ClockAdornerProvider">
+            <summary>
+            Represents ClockAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ClockAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ClockInitializer">
+            <summary>
+            Represents ClockInitializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ClockInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.ClockInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ClockInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ClockSmartTag">
+            <summary>
+            Interaction logic for ClockSmartTag.xaml
+            </summary>
+            <summary>
+            ClockSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ClockSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.ClockSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ClockSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ClockSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorAdornerProvider">
+            <summary>
+            Class Represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorInitializer">
+            <summary>
+            Class Represents the Initializer
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorSmartTag">
+            <summary>
+            Interaction logic for ColorEditorSmartTag.xaml
+            </summary>
+            <summary>
+            ColorEditorSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorEditorSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorPickerPaletteInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the ColorPickerPaletteInitializer class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.ColorPickerSmartTag">
+            <summary>
+            Interaction logic for ColorPickerSmartTag.xaml
+            </summary>
+            <summary>
+            ColorPickerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.ColorPickerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditAdornerProvider">
+            <summary>
+            Represents DateTimeEditAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditInitializer">
+            <summary>
+            Represents DateTimeEditInitializer to add default children
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            DateTimeEditSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag.IsdoubleValue(System.String)">
+            <summary>
+            Isdoubles the value.
+            </summary>
+            <param name="str">The STR.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag.PopUpDelay_KeyDown(System.Object,System.Windows.Input.KeyEventArgs)">
+            <summary>
+            Handles the KeyDown event of the PopUpDelay control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.KeyEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag.PopUpDelay_LostFocus(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the LostFocus event of the PopUpDelay control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DateTimeEditSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxAdornerProvider">
+            <summary>
+            Represents CurrencyTextBoxAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxInitializer">
+            <summary>
+            Represents CurrencyTextBoxInitializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            CurrencyTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.CurrencyTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxAdornerProvider">
+            <summary>
+            Represents DoubleTextBoxAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxInitializer">
+            <summary>
+            Represents DoubleTextBoxInitializer to add default child
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            DoubleTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.DoubleTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxAdornerProvider">
+            <summary>
+            Represents IntegerTextBoxAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxInitializer">
+            <summary>
+            Represents IntegerTextBoxInitializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            IntegerTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.IntegerTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxAdornerProvider">
+            <summary>
+            Represents MaskedTextAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxInitializer">
+            <summary>
+            Represents MaskedTextBoxInitializer to add default childs
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            MaskedTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MaskedTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxAdornerProvider">
+            <summary>
+            Represents PercentTextBoxAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxInitializer">
+            <summary>
+            Represents PercentTextBoxInitializer to add default children
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxSmartTag">
+            <summary>
+            Interaction logic for GroupBarItemSmartTag.xaml
+            </summary>
+            <summary>
+            PercentTextBoxSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.PercentTextBoxSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvAdornerProvider">
+            <summary>
+            Represents MenuAdvAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvSmartTag">
+            <summary>
+            Interaction logic for TileViewSmartTag.xaml
+            </summary>
+            <summary>
+            MenuAdvSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.MenuAdvSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewControlAdornerProvider">
+            <summary>
+            Represents UpDownAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewControlAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemAdornerProvider">
+            <summary>
+            Represents TileViewItemAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewInitializer">
+            <summary>
+            Represents TileViewInitializer to add default children
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag">
+            <summary>
+            Interaction logic for AppMenuSmartTag.xaml
+            </summary>
+            <summary>
+            TileViewItemSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag.IsdoubleValue(System.String)">
+            <summary>
+            Isdoubles the value.
+            </summary>
+            <param name="str">The STR.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag.PopUpDelay_KeyDown(System.Object,System.Windows.Input.KeyEventArgs)">
+            <summary>
+            Handles the KeyDown event of the PopUpDelay control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.KeyEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag.PopUpDelay_LostFocus(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the LostFocus event of the PopUpDelay control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewItemSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewSmartTag">
+            <summary>
+            Interaction logic for TileViewSmartTag.xaml
+            </summary>
+            <summary>
+            TileViewSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.TileViewSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownAdornerProvider">
+            <summary>
+            Represents UpDownAdornerProvider for SmartTag support
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownInitializer">
+            <summary>
+            Represents UpDownInitializer to add default children
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.</exception>
+        </member>
+        <member name="T:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownSmartTag">
+            <summary>
+            Interaction logic for UpDownSmartTag.xaml
+            </summary>
+            <summary>
+            UpDownSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Shared.WPF.VisualStudio.Design.UpDownSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Edit.MVVM.WPF</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.EditMVVMWPFAssembly">
+            <summary>
+            EditMVVMWPF assembly class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EditMVVMWPFAssembly.Name">
+            <summary>
+            Name of the assembly.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EditMVVMWPFAssembly.Assembly">
+            <summary>
+            Defines assembly object reference variable.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EditMVVMWPFAssembly.RootNamespace">
+            <summary>
+            Root namespace of the assembly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EditMVVMWPFAssembly.#cctor">
+            <summary>
+            Initializes static members of the <see cref="T:Syncfusion.EditMVVMWPFAssembly"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EditMVVMWPFAssembly.AssemblyResolver(System.Object,System.ResolveEventArgs)">
+            <summary>
+            Assemblies the resolver.
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="e">The <see cref="T:System.ResolveEventArgs"/> instance containing the event data.</param>
+            <returns>Assembly object.</returns>
+        </member>
+        <member name="T:Syncfusion.AssemblyInfo">
+            <summary>
+            Assembly info class
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Licensing.EnvironmentTest">
+            <summary>
+            Checking whether partial trust allowed or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Licensing.EnvironmentTest.ValidateLicense(System.Type)">
+            <summary>
+            Validates the license.
+            </summary>
+            <param name="controltype">The control type.</param>
+        </member>
+        <member name="M:Syncfusion.Licensing.EnvironmentTest.StartValidateLicense(System.Type)">
+            <summary>
+            Starts the validate license.
+            </summary>
+            <param name="controltype">The controltype.</param>
+        </member>
+        <member name="P:Syncfusion.Licensing.EnvironmentTest.IsSecurityGranted">
+            <summary>
+            Gets a value indicating whether security permission can be granted. Read-only.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,3383 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PivotAnalysis.Silverlight</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridExpandCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.SetItemProperties(Syncfusion.Windows.Shared.ContextMenuItemAdv)">
+            <summary>
+            Sets and register color and Click events respectively for the MenuItems.(recursive method)
+            </summary>
+            <param name="obj">ContextMenuItemAdv for which to set the properties.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.PivotExpanderCell_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Executes the Expand/Collapse operation for the given command
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.ExpandGroup(System.Int32,System.Int32)">
+            <param name="row">Row index of the expander cell.</param>
+            <param name="column">Column index of the expander cell.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.CellValueTextBlock_MouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the MouseLeftButtonDown event of the CellValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.CellValueTextBlock_MouseLeave(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseLeave event of the CellValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.CellValueTextBlock_MouseEnter(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseEnter event of the CellValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.InternalExpander_MouseEnter(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseEnter event of the InternalExpander control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.IsHyperlinkCell">
+            <summary>
+            Gets or sets whether the grid cells are hyperlink
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.EnableContextMenu">
+            <summary>
+            Gets or sets whether the grid cells can have ContextMenu (Applies only for Expander Cells)
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotExpanderCell.ToolTipEnabled">
+            <summary>
+            Gets or sets whether the grid cells can have ToolTip
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ExpanderPathConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Modifies the source data before passing it to the target for display in the UI.
+            </summary>
+            <param name="value">The source data being passed to the target.</param>
+            <param name="targetType">The <see cref="T:System.Type"/> of data expected by the target dependency property.</param>
+            <param name="parameter">An optional parameter to be used in the converter logic.</param>
+            <param name="culture">The culture of the conversion.</param>
+            <returns>
+            The value to be passed to the target dependency property.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ExpanderPathConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Modifies the target data before passing it to the source object.  This method is called only in <see cref="F:System.Windows.Data.BindingMode.TwoWay"/> bindings.
+            </summary>
+            <param name="value">The target data being passed to the source.</param>
+            <param name="targetType">The <see cref="T:System.Type"/> of data expected by the source object.</param>
+            <param name="parameter">An optional parameter to be used in the converter logic.</param>
+            <param name="culture">The culture of the conversion.</param>
+            <returns>
+            The value to be passed to the source object.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.#ctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.CustomExpander_PreviewMouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the PreviewMouseLeftButtonDown event of the CustomExpander control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.CustomExpander">
+            <summary>
+            Gets or sets the custom expander.
+            </summary>
+            <value>The custom expander.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.GridControlBase">
+            <summary>
+            Gets or sets the grid control base.
+            </summary>
+            <value>The grid control base.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.PivotCellInfo">
+            <summary>
+            Gets or sets the pivot cell info.
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.IsExpanded">
+            <summary>
+            Gets or sets a value indicating whether this instance is expanded.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is expanded; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.Text">
+            <summary>
+            Gets the text.
+            </summary>
+            <value>The text.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.StyleInfo">
+            <summary>
+            Gets or sets the style info.
+            </summary>
+            <value>The style info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridTemplateCell.CellIdentity">
+            <summary>
+            Gets or sets the cell identity.
+            </summary>
+            <value>The cell identity.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridHyperlinkCellRenderer.OnInitializeContent(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridHyperlinkCell,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridHyperlinkCell.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridHyperlinkCell.ValueTextBlock_MouseLeave(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseLeave event of the ValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridHyperlinkCell.ValueTextBlock_MouseEnter(System.Object,System.Windows.Input.MouseEventArgs)">
+            <summary>
+            Handles the MouseEnter event of the ValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridHyperlinkCell.ValueTextBlock_PreviewMouseLeftButtonDown(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles the PreviewMouseLeftButtonDown event of the ValueTextBlock control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Input.MouseButtonEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.Model_SelectionChanged(System.Object,Syncfusion.Windows.Controls.Grid.GridSelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanging event of the Model control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridSelectionChangingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ShouldRenderCurrentCellBorder">
+            <summary>
+            Hiding the cell border for header cells
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.OnResizingColumns(Syncfusion.Windows.Controls.Grid.GridResizingColumnsEventArgs)">
+            <summary>
+            Raises the <see cref="E:ResizingColumns"/> event.
+            </summary>
+            <param name="args">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridResizingColumnsEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.OnResizingRows(Syncfusion.Windows.Controls.Grid.GridResizingRowsEventArgs)">
+            <summary>
+            Raises the <see cref="E:ResizingRows"/> event.
+            </summary>
+            <param name="args">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridResizingRowsEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.SetCellValue(Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,System.Windows.Style)">
+            <summary>
+            Applying CellValue for current style
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+            <param name="cellInfo">PivotCellInfo</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.SetHeaderCellTag(Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper,System.String)">
+            <summary>
+            Sets the Header cell Style's Tag property
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+            <param name="cellInfo">PivotCellInfo</param>
+            <param name="rsWrapperKey">ResourceWrapperKeys</param>
+            <param name="text">string</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetRowColHeaderText(Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,System.String@,System.String@)">
+            <summary>
+            Gets the HeaderText to set in ToolTip
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+            <param name="cellInfo">PivotCellInfo</param>
+            <param name="colText">An output parameter</param>
+            <param name="rowText">An output parameter</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.RemoveRepeatedText(System.String)">
+            <summary>
+            Helper method to remove repeated text from ToolTip text
+            </summary>
+            <param name="text">A string argument</param>
+            <returns>The string without repeated values.</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetToolTipTemplate(Syncfusion.Windows.Controls.Theming.VisualStyle)">
+            <param name="vs">VisualStyle</param>
+            <returns>The ToolTip DataTemplate for the provided VisualStyle.</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ApplyStyle(Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,System.Int32)">
+            <summary>
+            Applying style for supplied GridStyleInfo
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+            <param name="cellInfo">PivotCellInfo</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ApplyStyle(Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle)">
+            <summary>
+            Applying style for supplied GridStyleInfo
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+            <param name="cellStyle">PivotGridCellStyle</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseGroupRow">
+            <summary>
+            Collapses all the rows in the PivotGrid starting from the inner group.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseGroupColumn">
+            <summary>
+            Collapses all the columns in the PivotGrid starting from the inner group.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ExpandRow(System.String)">
+            <summary>
+            Expands the row for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ExpandRow(System.Collections.Generic.List{System.String})">
+            <summary>
+            Expand the rows for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseRow(System.String)">
+            <summary>
+            Collapses the row for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseRow(System.Collections.Generic.List{System.String})">
+            <summary>
+            Collapse the rows for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ExpandColumn(System.String)">
+            <summary>
+            Expands the column for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ExpandColumn(System.Collections.Generic.List{System.String})">
+            <summary>
+            Expand the Columns for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseColumn(System.String)">
+            <summary>
+            Collapses the column for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseColumn(System.Collections.Generic.List{System.String})">
+            <summary>
+            Collapse the Columns for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.SubTotalsRendering">
+             <summary>
+            Show or Hide the PivotGrid's SubTotal based on the ShowSubTotals Property
+             </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.EnsureHiddenGroupsShown">
+             <summary>
+            Ensuring whether all the collapsed(hidden) groups are shown when ShowSubTotals is set as false
+             </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.rowGroupChecking(System.Int32,System.Int32)">
+             <summary>
+            To check whether inner group of the particular row group is in collapsed state(i.e., in HiddenRowGroups). If so, then that outer group remains in collapsed state.
+             </summary>
+             <param name="from">integer</param>
+             <param name="to">integer</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.columnGroupChecking(System.Int32,System.Int32)">
+             <summary>
+            To check whether inner group of the particular column group is in collapsed state(i.e., in HiddenColumnGroups). If so, then that outer group remains in collapsed state.
+             </summary>
+             <param name="from">integer</param>
+             <param name="to">integer</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ExpandGroup(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,Syncfusion.Windows.Controls.Grid.GridStyleInfo)">
+            <param name="pivotCellInfo">PivotCellInfo</param>
+            <param name="styleInfo">GridStyleInfo</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.EnsureInnerHiddenRowGroups(Syncfusion.Windows.Controls.Grid.GridStyleInfo)">
+            <summary>
+            Ensure whether the collapsed inner row group retains its state
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.InnerRowGroupChecking(System.Int32,System.Int32)">
+            <summary>
+            To Check whether inner group of the particular expanded row group retains its state
+            </summary>
+            <param name="from">integer</param>
+            <param name="to">integer</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.EnsureInnerHiddenColumnGroups(Syncfusion.Windows.Controls.Grid.GridStyleInfo)">
+            <summary>
+            Ensure whether the collapsed inner column group retains its state
+            </summary>
+            <param name="styleInfo">GridStyleInfo</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.InnerColumnGroupChecking(System.Int32,System.Int32)">
+            <summary>
+            To Check whether inner group of the particular expanded column group retains its state
+            </summary>
+            <param name="from">integer</param>
+            <param name="to">integer</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CollapseGroup(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,Syncfusion.Windows.Controls.Grid.GridStyleInfo)">
+            <summary>
+            Collapse the group of supplied item
+            </summary>
+            <param name="pivotCellInfo">PivotCellInfo</param>
+            <param name="styleInfo">GridStyleInfo</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetAssociatedMeasure(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,System.Int32,System.Int32)">
+            <summary>
+            Gets the associated measure.
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <param name="rowIndex">Index of the row.</param>
+            <param name="columnIndex">Index of the column.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.InvalidateCollapsedCells">
+            <summary>
+            Invalidates the collapsed cells when pivot schema getting changed along with <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.StatePersistenceEnabled"/> as true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.CheckCellStyle(System.Boolean)">
+            <summary>
+            Checks whether template is applied for the grid cell style.
+            </summary>
+            <param name="IsRow">if set to <c>true</c> [is row].</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.FillSelectedItems(Syncfusion.Windows.Controls.Grid.GridRangeInfo)">
+            <summary>
+            Fills the selected items with appropriate Column, Row and Value based on the Specified Range
+            </summary>
+            <param name="gridRangeInfo">The grid range info.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.RowHiddenGroup(System.Int32)">
+            <summary>
+            Checks whether the given Row Index is in Column Row Group.
+            </summary>
+            <param name="col">The RowIndex.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ColumnHiddenGroup(System.Int32)">
+            <summary>
+            Checks whether the given Column Index is in Column Hidden Group.
+            </summary>
+            <param name="col">The ColumnIndex.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetColumnList(System.Int32)">
+            <summary>
+            Gets the column list.
+            </summary>
+            <param name="gridRangeInfo">The grid range info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetRowList(System.Int32)">
+            <summary>
+            Gets the row list.
+            </summary>
+            <param name="gridRangeInfo">The grid range info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.RaiseSelectionChangedEvent(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs)">
+            <summary>
+            Raises the Selection changed event.
+            </summary>
+            <param name="selectionChangedEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.PivotGridSelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetValue(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Gets the Hyperlink Value based on Cell Type
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetEnableContextMenuValue(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Gets the EnableContextMenu Value based on Cell Type and style
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.GetToolTipEnabledValue(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,Syncfusion.Windows.Controls.Grid.GridStyleInfo)">
+            <summary>
+            Gets the ToolTipEnabled Value based on Cell Type and style
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <returns>True if the PivotCellInfo and its Style is set to show ToolTip; else if false.</returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.ShowSubTotals">
+            <summary>
+            Gets or sets a value indicating whether [show subtotals].
+            </summary>
+            <value><c>true</c> if [show subtotals]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.AllowSelection">
+            <summary>
+            Gets or sets a value indicating whether [allow selection].
+            </summary>
+            <value><c>true</c> if [allow selection]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControlBase.SelectedItems">
+            <summary>
+            Gets or sets the selected items.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType">
+            <summary>
+            Specifies the type of Value Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.ValueCell">
+            <summary>
+            Performs for only Value Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.SummaryCell">
+            <summary>
+            Performs for only Total Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.GrandTotalCell">
+            <summary>
+            Performs for only Grand Total Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.SummaryValueCell">
+            <summary>
+            Performs for the Combination of Total Cell and Value Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.GrandTotalValueCell">
+            <summary>
+            Performs for the combination of Grand Total Cell and Value Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.GrandTotalSummaryValueCell">
+            <summary>
+            Performs for the combination of Total Cell and Grand Total Cell.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridValueCellType.All">
+            <summary>
+            Performs for the combination of Total Cell, Grand Total Cell and Value Cell.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService">
+            <summary>
+            A helper class to show tooltips for grid cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.GetTooltipDelay(System.Windows.DependencyObject)">
+            <summary>
+            Gets the value of TooltipDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <returns>True if the operation is successful; false otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.SetTooltipDelay(System.Windows.DependencyObject,System.Int32)">
+            <summary>
+            Sets the value of TooltipDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <param name="value">The new value.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.GetShowTooltips(System.Windows.DependencyObject)">
+            <summary>
+            Gets the value of ShowTooltips property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <returns>True if the operation is successful; false otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.SetShowTooltips(System.Windows.DependencyObject,System.Boolean)">
+            <summary>
+            Sets the value of ShowTooltips property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <param name="value">The new value.</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.SelectionChangedFlagProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.GetSelectionChangedFlag(System.Windows.DependencyObject)">
+            <summary>
+            Gets the value of CommentDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <returns>True if the operation is successful; false otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.SetSelectionChangedFlag(System.Windows.DependencyObject,System.Boolean)">
+            <summary>
+            Sets the value of CommentDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <param name="value">The new value.</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.MouseDownFlagProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.GetMouseDownFlag(System.Windows.DependencyObject)">
+            <summary>
+            Gets the value of CommentDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <returns>True if the operation is successful; false otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.SetMouseDownFlag(System.Windows.DependencyObject,System.Boolean)">
+            <summary>
+            Sets the value of CommentDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <param name="value">The new value.</param>
+        </member>
+        <member name="F:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.MouseLeaveFlagProperty">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.GetMouseLeaveFlag(System.Windows.DependencyObject)">
+            <summary>
+            Gets the value of TooltipDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <returns>True if the operation is successful; false otherwise.</returns>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.SetMouseLeaveFlag(System.Windows.DependencyObject,System.Boolean)">
+            <summary>
+            Sets the value of TooltipDelay property.
+            </summary>
+            <param name="dpo">The grid.</param>
+            <param name="value">The new value.</param>
+        </member>
+        <member name="M:Syncfusion.Windows.Controls.PivotGrid.PivotGridTooltipService.Dispose(System.Windows.DependencyObject)">
+            <summary>
+            Releases all the resources used by this component.
+            </summary>
+            <param name="d">The parent grid.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs.#ctor(Syncfusion.Windows.Controls.Grid.GridRangeInfo,Syncfusion.Silverlight.Controls.PivotGrid.SelectedItems,Syncfusion.Windows.Controls.Grid.GridSelectionReason)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs"/> class.
+            </summary>
+            <param name="RangeInfo">The range info.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs.CellRangeInfo">
+            <summary>
+            Gets or sets the Cell Range Information.
+            </summary>
+            <value>The Cell range info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs.SelectedItems">
+            <summary>
+            Gets or sets the Selected items in the IEnumerable form of Columns, Rows and Value.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs.SelectionReason">
+            <summary>
+            Gets or sets the Selection reason.
+            </summary>
+            <value>The selection reason.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ExpandingEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.ExpandingEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.ExpandingEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ExpandedEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.ExpandedEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.ExpandedEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.CollapsingEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.CollapsingEventArgs"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.CollapsingEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.CollapsedEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.CollapsedEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.CollapsedEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,Syncfusion.Windows.Controls.Cells.RowColumnIndex,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs"/> class.
+            </summary>
+            <param name="PivotCellInfo">The pivot cell info.</param>
+            <param name="cellRowColumnIndex">The RowColumnIndex of the cell.</param>
+            <param name="e">The MouseButtonEventArgs.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs.PivotCellInfo">
+            <summary>
+            Gets or sets the PivotCellDescriptor
+            </summary>
+            <value>The pivot cell info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs.RowColumnIndex">
+            <summary>
+            Gets the RowColumnIndex of the clicked cell
+            </summary>
+            <value>The RowColumnIndex value.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs.MouseButtonArgs">
+            <summary>
+            Gets the MouseButtonEventArgs of the clicked cell
+            </summary>
+            <value>The MouseButtonEventArgs value.</value>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.GetTextSize(System.String)">
+            <summary>
+            Gets the size of the text.
+            </summary>
+            <param name="text">The text.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.GetFontWeightFromString(System.String)">
+            <summary>
+            Gets the font weight from input string.
+            </summary>
+            <param name="fontWeight">The font weight.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.GetColorFromHexaDecimal(System.String)">
+            <summary>
+            Gets the color from Hexadecimal string.
+            </summary>
+            <param name="hexaColor">Hexadecimal format string for a Color object.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.GetParentElement``1(System.Windows.DependencyObject)">
+            <summary>
+            Gets the parent element.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="child">The child.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.FindVisualChild``1(System.Windows.DependencyObject)">
+            <summary>
+            Finds the visual child.
+            </summary>
+            <typeparam name="childItem">The type of the child item.</typeparam>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.FindVisualChildWithName``1(System.Windows.DependencyObject,System.String)">
+            <summary>
+            Finds the visual child.
+            </summary>
+            <typeparam name="childItem">The type of the child item.</typeparam>
+            <param name="obj">The obj.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Common.GetValues(System.Type)">
+            <summary>
+            Returns an array of enumeration constants of respective type
+            </summary>
+            <param name="type">Enumeration type</param>
+            <returns>Array of Enumeration Constants</returns>        
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.GridAutoSizeOption.All">
+            <summary>
+            All Rows will be resized
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.GridAutoSizeOption.None">
+            <summary>
+            None of the rows will be resized
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.GridAutoSizeOption.FixedCount">
+            <summary>
+            The value specified in AutoSizeRowCount will be resized
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.GridAutoSizeOption.TotalRows">
+            <summary>
+            The Grand Total rows will be used to determine column size.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.ReverseCustomComparer.CustomComparer">
+            <summary>
+            Gets the custom comparer set before sorting applied
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ExtensionClass.Has(System.Collections.Generic.List{Syncfusion.Silverlight.Controls.PivotGrid.HiddenGroup},Syncfusion.Silverlight.Controls.PivotGrid.HiddenGroup)">
+            <summary>
+            Determines whether the specified item is in the collection
+            </summary>
+            <param name="t">The Collection.</param>
+            <param name="hiddenGroup">The hidden group.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PopupPositionWindow.#ctor">
+            <summary>
+            Constructor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PopupPositionWindow.Hide">
+            <summary>
+            Hides the popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PopupPositionWindow.Move(System.Windows.Point)">
+            <summary>
+            Moves the popup to the specified point.
+            </summary>
+            <param name="p">The target point.</param>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl">
+            <summary>
+            PivotGridControl provides the functionality of a pivot table. A pivot table is a data summarization tool
+            which automatically sorts, count and total the table data and represents in cross tabular format.
+            </summary>
+            <remarks>
+            To use this control, you must set the <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ItemSource"/> to some IList object.
+            The object in the IList should have public property which you want to use it in the pivot table.
+            To represent the data in cross tabular format you should specify the pivoting info in these
+            properties <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotRows"/>, <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotColumns"/> and <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotCalculations"/>
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.allowedFields">
+            <summary>
+            FieldInfo collection for default fields
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl._PivotRows">
+            <summary>
+            PivotItem collection for PivotRows
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl._PivotColumns">
+            <summary>
+            PivotItem collection for PivotColumns
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl._Filters">
+            <summary>
+            Filter expression collection
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl._PivotCalculations">
+            <summary>
+            PivotCalculation collection
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl._PivotFields">
+            <summary>
+            PivotItem collection for PivotFields
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.FilterItems">
+            <summary>
+            FilterItem collection for PivotFields
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.VisualStyleProperty">
+            <summary>
+            Visual Style Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.SelectedCellProperty">
+            <summary>
+            SelectedCell Dependency Property
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.LoadWithDefaultPropertyFieldsProperty">
+            <summary>
+            Load with default properties which is available in items source.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GetComputationButtonStyle(Syncfusion.Windows.Controls.Theming.VisualStyle)">
+            <param name="vs">VisualStyle</param>
+            <returns>The ComputationButton Style for the provided VisualStyle.</returns>     
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PopulateDefaultPropertyFields">
+            <summary>
+            Populates the default property fields.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ResetPivotData">
+            <summary>
+            Resets the pivot data (resets the pivot engine, pivot rows, pivot columns, pivot fields, pivot calculations and items source).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.Refresh">
+            <summary>
+            Refreshes the control with latest data and invalidates the grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.InternalRefresh">
+            <summary>
+            Refresh the control without affecting persistence of expand/collapse states.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ExpandAllGroup">
+            <summary>
+            Expands all the group.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CollapseAllGroup">
+            <summary>
+            Collapses all the group
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ExpandRow(System.String)">
+            <summary>
+            Expands the row for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ExpandRow(System.Collections.Generic.List{System.String})">
+            <summary>
+            Expand the rows for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CollapseRow(System.String)">
+            <summary>
+            Collapses the row for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CollapseRow(System.Collections.Generic.List{System.String})">
+            <summary>
+            Collapse the rows for the specified unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ExpandColumn(System.String)">
+            <summary>
+            Expands the column for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ExpandColumn(System.Collections.Generic.List{System.String})">
+            <summary>
+            Expand the Columns for provided array of unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CollapseColumn(System.String)">
+            <summary>
+            Collapses the column for the specified unique text.
+            </summary>
+            <param name="uniqueText">Unique text of the Expander header.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CollapseColumn(System.Collections.Generic.List{System.String})">
+            <summary>
+            Collapse the Columns for the specified unique text.
+            </summary>
+            <param name="uniqueText">Array of Unique text of the Expander headers.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.InvalidateCells">
+            <summary>
+            Invalidates the cells.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RaiseSelectionEvent(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSelectionChangedEventArgs)">
+            <summary>
+            Raises the Grid Selection event.
+            </summary>
+            <param name="SelectionChangingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.PivotGridSelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RaiseOnExpanding(Syncfusion.Silverlight.Controls.PivotGrid.ExpandingEventArgs,Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo)">
+            <summary>
+            Raises the OnExpanding event.
+            </summary>
+            <param name="expandingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.ExpandingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RaiseOnExpanded(Syncfusion.Silverlight.Controls.PivotGrid.ExpandedEventArgs)">
+            <summary>
+            Raises the on OnExpanded Event.
+            </summary>
+            <param name="expandedEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.ExpandedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RaiseOnCollapsing(Syncfusion.Silverlight.Controls.PivotGrid.CollapsingEventArgs,Syncfusion.Windows.Controls.Grid.GridStyleInfo)">
+            <summary>
+            Raises the OnCollapsing Event.
+            </summary>
+            <param name="collapsingEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.CollapsingEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RaiseOnCollapsed(Syncfusion.Silverlight.Controls.PivotGrid.CollapsedEventArgs)">
+            <summary>
+            Raises the OnCollapsed Event.
+            </summary>
+            <param name="collapsedEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.CollapsedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RaiseHyperlinkCellClick(Syncfusion.Silverlight.Controls.PivotGrid.HyperlinkCellClickEventArgs)">
+            <summary>
+            Raises the hyperlink cell click.
+            </summary>
+            <param name="hyperlinkCellClickEventArgs">The <see cref="!:Syncfusion.Windows.Controls.PivotGrid.HyperlinkCellClickEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CellStyle_PropertyChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            Handles the PropertyChanged event of the CellStyle control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.Serialize">
+            <summary>
+            Serializes some specific properties in PivotGridControl
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.SerializedXmlString">
+            <summary>
+            Serializes some specific properties in PivotGridControl into string format
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.Deserialize">
+            <summary>
+            De-serializes the XML file format into PivotGridControl
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.DeserializeXmlString(System.String)">
+            <summary>
+            De-serializes the XML string format into PivotGridControl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AutoSizeColumnCount">
+            <summary>
+            Gets or sets the value indicating the number of columns to be resized.        
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ToolTipEnabled">
+            <summary>
+            Gets or sets whether the grid cells can have ToolTip
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CustomToolTipTemplateKey">
+            <summary>
+            Gets or sets Custom ToolTip template Key
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.VisualStyle">
+            <summary>
+            Gets or Sets the Visual Style property of PivotGridControl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.SelectedCell">
+            <summary>
+            Gets or Sets the SelectedCell of PivotGridControl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ShowEmptyCells">
+            <summary>
+            Gets or sets a value indicating whether show empty value cell if summary value has null value.
+            By default true.
+            </summary>    
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.StatePersistenceEnabled">
+            <summary>
+            Gets or sets a value indicating whether to maintain/show collapsed cells when pivot schema getting changed.
+            </summary>        
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ShowGroupingBar">
+            <summary>
+            Gets or sets a value indicating whether [show grouping bar].
+            </summary>
+            <value><c>true</c> if [show grouping bar]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingBar">
+            <summary>
+            Gets or sets the grouping bar.
+            </summary>
+            <value>The grouping bar.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AutoSizeOption">
+            <summary>
+            Gets or sets the Auto size option based on which Grid rows will be resized.
+            </summary>
+            <value>The auto size option.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ItemSource">
+            <summary>
+            Gets or sets source of data for this pivot table. This object should be either 
+            an IEnumerable list, or a DataTable.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotRows">
+            <summary>
+            Gets the collection of PivotItems of PivotRows
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotColumns">
+            <summary>
+            Gets the collection of PivotItems of PivotColumns
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.Filters">
+            <summary>
+            Gets the collection of FilterExpression
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotCalculations">
+            <summary>
+            Gets the collection of PivotCalculations
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotFields">
+            <summary>
+            Gets the collection of PivotItems of Pivot FieldList
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ExpanderStyle">
+            <summary>
+            Gets or sets the Expander Style.
+            </summary>
+            <value>The expander style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GridLineStroke">
+            <summary>
+            Gets or sets the Grid line stroke.
+            </summary>
+            <value>The grid line stroke.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GridOuterBorderBrush">
+            <summary>
+            Gets or sets the Grid Outer Border stroke.
+            </summary>
+            <value>The grid outer border stroke.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.RowHeaderCellStyle">
+            <summary>
+            Gets or sets the style for row header cells
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ColumnHeaderCellStyle">
+            <summary>
+            Gets or sets the style for column header cells
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.SummaryHeaderStyle">
+            <summary>
+            Gets or sets the style for summary header cells
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.SummaryCellStyle">
+            <summary>
+            Gets or sets the style for summary cells
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ValueCellStyle">
+            <summary>
+            Gets or sets the style for value cells
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingBarItemBackground">
+            <summary>
+            Gets or sets the Background of items(Togglebuttons) in GroupingBar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingBarItemBorderBrush">
+            <summary>
+            Gets or sets the BorderBrush of items(Togglebuttons) in GroupingBar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingButtonHoverBackgroundBrush">
+            <summary>
+            Gets or sets the MouseHoverBackground of items(Togglebuttons) in GroupingBar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingButtonHoverBorderBrush">
+            <summary>
+            Gets or sets the MouseHoverBorderBrush of items(Togglebuttons) in GroupingBar
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingButtonHoverForeground">
+            <summary>
+            Gets or sets the MouseHoverForeground of items(Togglebuttons) in GroupingBar.
+            </summary>      
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingButtonCheckedBackground">
+            <summary>
+            Gets or sets CheckedBackground of items(Togglebuttons) in GroupingBar.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.GroupingButtonCheckedForeground">
+            <summary>
+            Gets or sets CheckedForeground of items(ToggleButtons) in GroupingBar.
+            </summary>
+            <value></value>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.CurrentCellBorder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.IsDynamicData">
+            <summary>
+            Gets or sets a value indicating whether the supplied Item Source is dynamic
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.IgnoreExpandCollapseOnSerialization">
+            <summary>
+            Gets or sets a value indicating whether to ignore expand/collapse state of cells on serialization.
+            </summary>
+            <value>
+            	<c>true</c> if [ignore expand collapse on serialization]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ConditionalFormats">
+            <summary>
+            Gets or sets the conditional formats to be applied for PivotGridControl.
+            </summary>
+            <value>The conditional formats.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.PivotEngine">
+            <summary>
+            Gets or sets the PivotEngine
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AllowedFields">
+            <summary>
+            Gets a collection of Syncfusion.PivotAnalysis.Base.FieldInfo objects that
+            hold field names that you want to be visible in the engine. The names can
+            be either public property names of the underlying data objects, or they can
+            be expression field.
+            </summary>
+            <remarks>
+            If your data contains fields that you do not want exposed to the pivoting
+            process, then add the names of the properties you want to include to this
+            list. All other fields will be excluded. If you leave this collection empty,
+            the default behavior will be to make all public properties available for
+            use in the pivot table.  To add an expression field, set the FieldInfo.FieldType
+            to FieldsType.Expression and set FieldInfo.Expression to be a string holding
+            a well formed expression defining the value that should appear in this field.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.SelectedItems">
+            <summary>
+            Gets or sets the Selected items which is an IEnumerable collection of Columns, Rows and Value.
+            </summary>
+            <value>The selected items.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.InternalGrid">
+            <summary>
+            Gets the Internal grid
+            </summary>
+            <remarks>
+            This is for advance Appearance.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.IsExternalEngine">
+            <summary>
+            Gets or sets whether the engine of this control is internally created or 
+            supplied from external source
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ShowCalculationsAsColumns">
+            <summary>
+            Gets or sets whether the calculations should appear as rows or columns. THe default behavior is 
+            for the calculations to appear as columns.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ResizePivotGridToFit">
+            <summary>
+            Gets or sets whether the PivotGrid resize to its changed size
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AllowRowHeaderAreaAutoSizing">
+            <summary>
+            Gets or sets to restrict the RowHeaders stretching when too many items in the PivotGrid GroupingBar computationArea. 
+            For Example- If we have more than two items in the PivotGridComputationArea, then an button(down Arrow) appears after the ComputationArea in the groupingBar. 
+            Click event of the button results in opening a new PivotGridComputationList window with the items in the ComputationArea. 
+            We can perform drag and drop operation of the items between the GroupingBar Area (Row/Column/Data/Filter Areas) and PivotGridComputationList Window.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.FreezeHeaders">
+            <summary>
+            Gets or sets whether the column, row headers should freeze or not
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.DeferLayoutUpdate">
+            <summary>
+            Gets or sets whether the layout should be updated immediately after the 
+            pivoting info update or it should wait for a Refresh() call.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ShowGrandTotals">
+            <summary>
+            Gets or sets whether grand total calculations should be computed by the engine.
+            </summary>
+            <remarks>
+            The default value is true.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.ShowSubTotals">
+            <summary>
+            Gets or sets value indicating whether sub total calculations should be shown or hidden.
+            </summary>
+            <remarks>
+            The default value is true.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AllowSelection">
+            <summary>
+            Gets or sets a value indicating whether to Allow Selection of Cells as Like in Excel
+            </summary>
+            <value><c>true</c> if [allow selection]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AllowResizeColumns">
+            <summary>
+            Gets or sets a value indicating whether to [allow resize columns].
+            </summary>
+            <value><c>true</c> if [allow resize columns]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.AllowResizeRows">
+            <summary>
+            Gets or sets a value indicating whether [allow resize rows].
+            </summary>
+            <value><c>true</c> if [allow resize rows]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl.LoadWithDefaultPropertyFields">
+            <summary>
+            Gets or sets a value indicating whether grid control load with default property fields for expression support.
+            </summary>
+            <value>
+            	<c>true</c> if [load with default property fields]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle">
+            <summary>
+            Specifies the Visual Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Blend">
+            <summary>
+            Provide Blend Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Default">
+            <summary>
+            Provide Default Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Metro">
+            <summary>
+            Provide Metro Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Office2003">
+            <summary>
+            Provide Office2003 Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Office2007Black">
+            <summary>
+            Provide Office2007Black Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Office2007Blue">
+            <summary>
+            Provide Office2007Blue Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridVisualStyle.Office2007Silver">
+            <summary>
+            Provide Office2007Silver Style for PivotGridControl
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.NotifyPropertyChanged(System.String)">
+            <summary>
+            Notifies the property changed.
+            </summary>
+            <param name="info">The info.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnBackgroundChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [background changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnFontFamilyChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [font family changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnFontSizeChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [font size changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnFontWeightChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [font weight changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnForegroundChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [foreground changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnStyleChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [style changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.OnHyperlinkChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Called when [hyperlink changed].
+            </summary>
+            <param name="dependencyObject">The dependency object.</param>
+            <param name="e">The <see cref="T:System.Windows.DependencyPropertyChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.GetSchema">
+            <summary>
+            This method is reserved and should not be used. When implementing the <see cref="T:System.Xml.Serialization.IXmlSerializable"/> interface, you should return a null reference (Nothing in Visual Basic) from this method.
+            </summary>
+            <returns>
+            An <see cref="T:System.Xml.Schema.XmlSchema"/> that describes the XML representation of the object that is produced by the <see cref="M:System.Xml.Serialization.IXmlSerializable.WriteXml"/> method and consumed by the <see cref="M:System.Xml.Serialization.IXmlSerializable.ReadXml"/> method.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.ReadXml(System.Xml.XmlReader)">
+            <summary>
+            Generates an object from its XML representation.
+            </summary>
+            <param name="reader">The <see cref="T:System.Xml.XmlReader"/> stream from which the object is deserialized.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.WriteXml(System.Xml.XmlWriter)">
+            <summary>
+            Converts an object into its XML representation.
+            </summary>
+            <param name="writer">The <see cref="T:System.Xml.XmlWriter"/> stream to which the object is serialized.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.Background">
+            <summary>
+            Gets or sets the background.
+            </summary>
+            <value>The background.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.FontFamily">
+            <summary>
+            Gets or sets the font family.
+            </summary>
+            <value>The font family.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.FontSize">
+            <summary>
+            Gets or sets the size of the font.
+            </summary>
+            <value>The size of the font.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.FontWeight">
+            <summary>
+            Gets or sets the font weight.
+            </summary>
+            <value>The font weight.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.Foreground">
+            <summary>
+            Gets or sets the foreground.
+            </summary>
+            <value>The foreground.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.InternalSourceStyle">
+            <summary>
+            Gets or sets the internal source style.
+            </summary>
+            <value>The internal source style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.Style">
+            <summary>
+            Gets or sets the style.
+            </summary>
+            <value>The style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.IsHyperlinkCell">
+            <summary>
+            Gets or sets whether the grid cells are hyperlink
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.EnableContextMenu">
+            <summary>
+            Gets or sets whether the grid cells can have ContextMenu (Applies only for Expander Cells)
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.ToolTipEnabled">
+            <summary>
+            Gets or sets whether the grid cells style can have ToolTip
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle.CustomToolTipTemplateKey">
+            <summary>
+            Gets or sets Custom ToolTip template Key
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItems">
+            <summary>
+            This class defines the IEnumerable collection of SelectedItem in Grid
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItems.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItems"/> class.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem">
+            <summary>
+            This class represents the Column, Row and Value of SelectedItem
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.Column">
+            <summary>
+            Gets the column.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.Row">
+            <summary>
+            Gets or sets the row.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.ColumnList">
+            <summary>
+            Gets or sets the list of column of Selected Item.
+            </summary>
+            <value>The column.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.RowList">
+            <summary>
+            Gets or sets the list of row of Selected Item.
+            </summary>
+            <value>The row.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.Value">
+            <summary>
+            Gets or sets the value of Selected Item.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.SelectedItem.FormattedValue">
+            <summary>
+            Gets or sets the formatted value.
+            </summary>
+            <value>The formatted value.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat">
+            <summary>
+            Defines the conditional formatting setting for <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl"/>
+            </summary>    
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.ValueCellTypeProperty">
+            <summary>
+            DependencyProperty for <see cref="!:PivotGridDataCondition.ValueCellType"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.NameProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.Name"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.StyleProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.CellStyle"/> property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.ApplyFormat(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,System.String)">
+            <summary>
+            Checks whether the current cell qualifies for conditional formatting
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.GetCompliedDelegate(Syncfusion.PivotAnalysis.Base.Silverlight.PivotCellInfo,System.String)">
+            <summary>
+            Gets the complied delegate.
+            </summary>
+            <param name="cellInfo">The cell info.</param>
+            <param name="associatedMeasure">The associated measure.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.Predicate(System.Linq.Expressions.ParameterExpression,Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType,System.Object)">
+            <summary>
+            Returns the Predicate based on ConditionType and Parameter Expression
+            </summary>
+            <param name="paramExp">The param exp.</param>
+            <param name="pivotGridDataConditionType">Type of the pivot grid data condition.</param>
+            <param name="value">The value.</param>
+            <returns></returns>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.ValueCellType">
+            <summary>
+            Gets or sets the type of the value cell.
+            </summary>
+            <value>The type of the value cell.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.Name">
+            <summary>
+            Gets or sets the name.
+            </summary>
+            <value>The name.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.CellStyle">
+            <summary>
+            Gets or sets the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridCellStyle"/> for the specified condition.
+            </summary>
+            <value>The style.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionalFormat.Conditions">
+            <summary>
+            Gets or sets the conditions.
+            </summary>
+            <value>The conditions.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition">
+            <summary>
+            Define the condition settings for <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl"/> to apply.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition"/> class.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.PivotGridDataConditionTypeProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.ConditionType"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.ValueProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.Value"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.PredicateTypeProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.PredicateType"/> property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.SummaryElementProperty">
+            <summary>
+            DependencyProperty for <see cref="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.SummaryElement"/> property.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.ConditionType">
+            <summary>
+            Gets or sets the type of the condition.
+            </summary>
+            <value>The type of the condition.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.Value">
+            <summary>
+            Gets or sets the value.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.PredicateType">
+            <summary>
+            Gets or sets the type of the predicate.
+            </summary>
+            <value>The type of the predicate.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataCondition.SummaryElement">
+            <summary>
+            Gets or sets the name of summary element for which formatting need to be applied.
+            </summary>
+            <value>The name of the summary element.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType">
+            <summary>
+            Specifies the type of condition to be used in Conditional Formatting.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType.Equals">
+            <summary>
+            Performs an Equals operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType.NotEquals">
+            <summary>
+            Performs a NotEquals operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType.LessThan">
+            <summary>
+            Performs a LessThan operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType.LessThanOrEqual">
+            <summary>
+            Performs a LessThanOrEqual operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType.GreaterThan">
+            <summary>
+            Performs a GreatherThan operation on the operands.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridDataConditionType.GreaterThanOrEqual">
+            <summary>
+            Performs a GreaterThanOrEqual operation on the operands.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer">
+            <summary>
+            This class is used to serialize some important properties in PivotGrid control
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer"/> class.
+            </summary>
+            <param name="ctrl">The CTRL.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer.Wrap">
+            <summary>
+            Wraps some of the properties in this instance to PivotGrid control
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer.WrapGridControl(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Gets the pivot grid control.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridSerializer.GetPropertyDescriptor(System.String)">
+            <summary>
+            Gets the property descriptor.
+            </summary>
+            <param name="fieldName">Name of the field.</param>
+            <returns>property descriptor.</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar">
+            <summary>
+            This class represents the GridGroupingbar which allows users to drag and drop PivotItems across
+            different axes. The PivotGroupingItems control allows to filter and sort PivotItems
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.WireButtonComputationEvent">
+            <summary>
+            Triggers the ComputationButton Click event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.btnComputation_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the ComputationButton Click event to open the PivotGridComputationList Window.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ContextMenuAdv_Opened(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the opened event of the ContextMenuAdv control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.menuItem_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the click event of the ContextMenuItemAdv control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.RefreshControlOnMenuItemSelect``2(System.String,System.Int32,``0,``1)">
+            <summary>
+            Refreshes the control on context menu item select.
+            </summary>
+            <typeparam name="T">Either PivotComputationItem or PivotItem.</typeparam>
+            <typeparam name="F">The ObservableCollection of either PivotComputationItem or PivotItem.</typeparam>
+            <param name="headerText">The header text.</param>
+            <param name="pivotIndex">Index of the pivot.</param>
+            <param name="pivotItem">The pivot item.</param>
+            <param name="pivotCollection">The pivot collection.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.WireGridEvents">
+            <summary>
+            Wires the grid events.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.UpdatePivotRowItemsWidth">
+            <summary>
+            Updates the width of the pivot row items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.WirePivotRowListEvents">
+            <summary>
+            Wires the PivotGroupingRowItemsControl Events.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.WirePivotItemControlEvents">
+            <summary>
+            Wires the PivotGroupingItemsControl Events.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ShowPlacementIndicatorPopup">
+            <summary>
+            Shows the placement indicator popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ClosePlacementIndicatorPopup">
+            <summary>
+            Closes the placement indicator popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.GetFilterItem(System.Object)">
+            <summary>
+            Creates a filterItem based on PropertyDescriptor supplied
+            </summary>
+            <param name="propertyInfo">An object of type PropertyInfo or ExpressionPropertyDescriptor.</param>
+            <returns>A collection of filter items of respective property.</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.InsertCalculationInfo(System.Int32,Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Creates a pivot calculation and add's to the calculation list
+            </summary>
+            <param name="pivotItem"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.AddComputationInfo(Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Creates a pivot calculation and add's to the calculation list
+            </summary>
+            <param name="pivotItem"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.CalculateComputationInfoWidth">
+            <summary>
+            Calculates the width of the ComputationInfoPanel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.CalculateComputationInfoItemsWidth">
+            <summary>
+            Calculates the width of items in ComputationInfoPanel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.GetColumnHeaderWidth">
+            <summary>
+            Gets the width of the column header.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.AddEmptyItem(System.Windows.Controls.ListBox)">
+            <summary>
+            Adds the Textblock to the Specified GroupingControl
+            </summary>
+            <param name="m_DragSource">The m_ drag source.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.RemoveFilterItem(Syncfusion.Silverlight.Controls.PivotGrid.FilterItemsCollection)">
+            <summary>
+            Removes the filter item.
+            </summary>
+            <param name="filterItemsCollection">The filter item.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.GetPivotItem(Syncfusion.Silverlight.Controls.PivotGrid.FilterItemsCollection)">
+            <summary>
+            Gets the pivot item.
+            </summary>
+            <param name="filterItem">The filter item.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.GetPivotItem(System.String)">
+            <summary>
+            Generates a PivotItem based on given FieldName
+            </summary>
+            <param name="fieldName"></param>
+            <returns>Pivotitem</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.GetPivotItem(System.String,System.String)">
+            <summary>
+            Gets the pivot item.
+            </summary>
+            <param name="fieldName">Name of the field.</param>
+            <param name="fieldHeader">The field header.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.GetPivotItem(System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            Gets the pivot item.
+            </summary>
+            <param name="fieldName">Name of the field.</param>
+            <param name="fieldHeader">The field header.</param>
+            <param name="fieldFormat">The field format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ContextMenuManipulation(Syncfusion.Silverlight.Controls.PivotGrid.PivotGroupingItemsControl)">
+            <summary>
+            ContextMenu manipulation.
+            </summary>
+            <param name="pivotGroupingItems">The pivot grouping items.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.Filters">
+            <summary>
+            Gets or sets the filters.
+            </summary>
+            <value>The filters.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ComputationInfoWidth">
+            <summary>
+            Gets or sets the value indicating the width of the ComputationInfoArea. 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ExtraSpace">
+            <summary>
+            Gets or sets the value indicating the extra space needed between the ComputationInfoArea and the ColumnHeaderArea.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ComputationButtonWidth">
+            <summary>
+            Gets or sets the value indicating the space of the ComputationButton.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridGroupingBar.ButtonComputation">
+            <summary>
+            Gets or sets the Computation Button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeletePivotItemCommand.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeletePivotItemCommand"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeletePivotItemCommand.CanExecute(System.Object)">
+            <summary>
+            Defines the method that determines whether the command can execute in its current state.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+            <returns>
+            true if this command can be executed; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeletePivotItemCommand.Execute(System.Object)">
+            <summary>
+            Defines the method to be called when the command is invoked.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeletePivotItemCommand.CanExecuteChanged">
+            <summary>
+            Occurs when changes occur that affect whether the command should execute.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeleteFilterCommand">
+            <summary>
+            Command to Delete Filters
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeleteFilterCommand.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeleteFilterCommand"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeleteFilterCommand.CanExecute(System.Object)">
+            <summary>
+            Defines the method that determines whether the command can execute in its current state.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+            <returns>
+            true if this command can be executed; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeleteFilterCommand.Execute(System.Object)">
+            <summary>
+            Defines the method to be called when the command is invoked.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.DeleteFilterCommand.CanExecuteChanged">
+            <summary>
+            Occurs when changes occur that affect whether the command should execute.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowFilterCommand">
+            <summary>
+            Command to show Filter
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowFilterCommand.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowFilterCommand"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowFilterCommand.CanExecute(System.Object)">
+            <summary>
+            Defines the method that determines whether the command can execute in its current state.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+            <returns>
+            true if this command can be executed; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowFilterCommand.Execute(System.Object)">
+            <summary>
+            Defines the method to be called when the command is invoked.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowFilterCommand.CanExecuteChanged">
+            <summary>
+            Occurs when changes occur that affect whether the command should execute.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowCalculationCommand">
+            <summary>
+            Command to show Calculation window
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowCalculationCommand.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowCalculationCommand"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowCalculationCommand.CanExecute(System.Object)">
+            <summary>
+            Defines the method that determines whether the command can execute in its current state.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+            <returns>
+            true if this command can be executed; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowCalculationCommand.Execute(System.Object)">
+            <summary>
+            Defines the method to be called when the command is invoked.
+            </summary>
+            <param name="parameter">Data used by the command. If the command does not require data to be passed, this object can be set to null.</param>
+        </member>
+        <member name="E:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ShowCalculationCommand.CanExecuteChanged">
+            <summary>
+            Occurs when changes occur that affect whether the command should execute.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.GridFilter">
+            <summary>
+            This is a collection of FilterItemElement and it generates the filter expression
+            based on the selected FilterItemElement
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.FilterItemsCollection.AllowRunTimeGroupByField">
+            <summary>
+            Gets or sets the value to enable/disable grouping for this filter item. Default value is true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PathConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value produced by the binding source.</param>
+            <param name="targetType">The type of the binding target property.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PathConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value that is produced by the binding target.</param>
+            <param name="targetType">The type to convert to.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.DragIndicatorConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Modifies the source data before passing it to the target for display in the UI.
+            </summary>
+            <param name="value">The source data being passed to the target.</param>
+            <param name="targetType">The <see cref="T:System.Type"/> of data expected by the target dependency property.</param>
+            <param name="parameter">An optional parameter to be used in the converter logic.</param>
+            <param name="culture">The culture of the conversion.</param>
+            <returns>
+            The value to be passed to the target dependency property.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.DragIndicatorConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Modifies the target data before passing it to the source object.  This method is called only in <see cref="F:System.Windows.Data.BindingMode.TwoWay"/> bindings.
+            </summary>
+            <param name="value">The target data being passed to the source.</param>
+            <param name="targetType">The <see cref="T:System.Type"/> of data expected by the source object.</param>
+            <param name="parameter">An optional parameter to be used in the converter logic.</param>
+            <param name="culture">The culture of the conversion.</param>
+            <returns>
+            The value to be passed to the source object.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ImageConverter.GetDictionary(System.Collections.Generic.Dictionary{System.String,System.Boolean})">
+            <summary>
+            Get the dictionary from the FilterPopup class, handles when the filtering can be done
+            </summary>
+            <param name="filter">contains the FieldNames/FilterList names when filtering</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ImageConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Handles the convert the images while filtering
+            </summary>
+            <param name="value">The source object being passed to the target.</param>
+            <param name="targetType">The type to convert to source of Images.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>string contains the path of image source</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.ImageConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value.
+            </summary>
+            <param name="value">The value that is produced by the target.</param>
+            <param name="targetType">The type to convert to.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBarModel.CalculatePreferredCellSize(System.Int32,System.Int32,Syncfusion.Windows.Controls.Grid.GridStyleInfo,Syncfusion.Windows.Controls.Grid.GridQueryBounds)">
+            <summary>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </summary>
+            <param name="rowIndex">The row index.</param>
+            <param name="colIndex">The column index.</param>
+            <param name="style">The <see cref="T:Syncfusion.Windows.Controls.Grid.GridStyleInfo"/> object that holds cell information.</param>
+            <param name="queryBounds">Vertical or horizontal</param>
+            <returns>The optimal size of the cell.</returns>
+            <overload>
+            Calculates the preferred size of the cell based on its contents, including margins and any buttons.
+            </overload>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBarRenderer.OnInitializeContent(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar,Syncfusion.Windows.Controls.Grid.GridRenderStyleInfo)">
+            <summary>
+            Called when [initialize content].
+            </summary>
+            <param name="uiElement">The UI element.</param>
+            <param name="style">The style.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.#ctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.GridControlBase_LayoutUpdated(System.Object,System.EventArgs)">
+            <summary>
+            Handles the LayoutUpdated event of the GridControlBase control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.CalculatePivotRowItemWidth">
+            <summary>
+            Calculates the width of the pivot row item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.GridControlBase">
+            <summary>
+            Gets or sets the grid control base.
+            </summary>
+            <value>The grid control base.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.GridControl">
+            <summary>
+            Gets or sets the Grid control.
+            </summary>
+            <value>The grid control.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridRowGroupBar.RowList">
+            <summary>
+            Gets or sets the row list.
+            </summary>
+            <value>The row list.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField">
+            <summary>
+            
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField">PivotTableField</see> class. 
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.FieldHeader">
+            <summary>
+            Gets or sets the field header.
+            </summary>
+            <value>
+            The field header.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.TotalHeader">
+            <summary>
+            Gets or sets the total header.
+            </summary>
+            <value>
+            The total header.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.FieldName">
+            <summary>
+            Gets the name of the field.
+            </summary>
+            <value>
+            The name of the field.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.SummaryType">
+            <summary>
+            Gets or sets the type of the summary.
+            </summary>
+            <value>
+            The type of the summary.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.FieldPropertyDescriptor">
+            <summary>
+            Gets or sets the field property descriptor.
+            </summary>
+            <value>
+            The field property descriptor.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.DataType">
+            <summary>
+            Gets the type of the data.
+            </summary>
+            <value>
+            The type of the data.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.IsSelected">
+            <summary>
+            Gets or sets a value indicating whether this instance is selected.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is selected; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField.AllowRunTimeGroupByField">
+            <summary>
+            Gets or sets the value to enable/disable grouping for this pivot item. Default value is true.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner">
+            <summary>
+            This control enables Excel like environment to the pivot the data
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.#cctor">
+            <summary>
+            Initializes the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.RegisterAllCommands">
+            <summary>
+            Registers all commands.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.InitilizePivotTableList">
+            <summary>
+            Initilizes the pivot table list.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPivotTableFieldIsSelected(System.String)">
+            <summary>
+            Checks is PivotTableField exist in any of the PivotInfo collection(FilterList,
+            ColumnPivot, RowPivot or in Calculation
+            </summary>
+            <param name="fieldName">ItemSource fieldname</param>
+            <returns>bool</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPivotTableFieldHeader(System.String)">
+            <summary>
+            Checks for the FieldHeader name
+            </summary>
+            <param name="fieldName">ItemSource fieldname</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPivotTableFieldTotalHeader(System.String)">
+            <summary>
+            Checks for the FieldHeader name
+            </summary>
+            <param name="fieldName">ItemSource fieldname</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPivotItem(Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField)">
+            <summary>
+            Generates a PivotItem based on supplies PivotTableField 
+            </summary>
+            <param name="pivotTableField">PivotItemField</param>
+            <returns>Pivotitem</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPivotItem(Syncfusion.Silverlight.Controls.PivotGrid.FilterItemsCollection)">
+            <summary>
+            Generates a PivotItem based on the supplied FilterItemsCollection
+            </summary>
+            <param name="filterItem"></param>
+            <returns>Pivotitem</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPivotItem(System.String,System.String,System.Boolean)">
+            <summary>
+            Generates a PivotItem based on given FieldName
+            </summary>
+            <param name="fieldName"></param>
+            <returns>Pivotitem</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.RemoveFilterItem(Syncfusion.Silverlight.Controls.PivotGrid.FilterItemsCollection)">
+            <summary>
+            Removed the filter from current filter collection and from the PivotControl
+            </summary>
+            <param name="filterItem">FilterItemsCollection</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.UpdatePivotTableFieldItemSelection(System.String)">
+            <summary>
+            Update the PivotTableField selection status
+            </summary>
+            <param name="fieldName"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.RemoveItem(Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField)">
+            <summary>
+            Removes item PivotInfo based on the PivotTable 
+            </summary>
+            <param name="pivotTableField"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.WireEvents">
+            <summary>
+            Wiring the control events
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.AddItemToValues(Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotTableField)">
+            <summary>
+            Creates a pivot calculation and add's to the calculation list
+            </summary>
+            <param name="pivotTableField"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.AddItemToValues(Syncfusion.PivotAnalysis.Base.Silverlight.PivotItem)">
+            <summary>
+            Creates a pivot calculation and add's to the calculation list
+            </summary>
+            <param name="pivotItem"></param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetFilterItem(System.Reflection.PropertyInfo)">
+            <summary>
+            Creates a filterItem based on PropertyDesciptor supplied
+            </summary>
+            <param name="propertyDescriptor"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetFilterItem(System.String)">
+            <summary>
+            Gets the filter item from the current filter collection
+            </summary>
+            <param name="filterName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetPropertyDescriptor(System.String)">
+            <summary>
+            Gets the property descriptor based on FieldName
+            </summary>
+            <param name="fieldName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.GetDataFromListBox(System.Windows.Controls.ListBox,System.Windows.Point)">
+            <summary>
+            Gets the list item based on co-ordinates
+            </summary>
+            <param name="source">Source list box</param>
+            <param name="point">co-ordinates</param>
+            <returns>object on co-ordinate</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.SuspendRefresh">
+            <summary>
+            Suspends the update in control
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.ResumeRefresh">
+            <summary>
+            Resuming the control update
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.DeletePivotItemExecuted(System.Object)">
+            <summary>
+            Deletes the pivot item executed.
+            </summary>
+            <param name="sender">The sender.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.DeleteFilterExecuted(System.Object)">
+            <summary>
+            Deletes the filter executed.
+            </summary>
+            <param name="sender">The sender.</param>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.PivotControl">
+            <summary>
+            Gets or sets the PivotAnalysis(IPivotControl) control
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.ShowDisplayFieldsOnly">
+            <summary>
+            Gets or sets a value indicating whether to show only DisplayFields.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.PivotTableFieldList">
+            <summary>
+            Gets or sets the PivotTableField ListBox
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.PivotCalculationList">
+            <summary>
+            Gets or sets the PivotCalculation ListBox
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.PivotColumnList">
+            <summary>
+            Gets or sets the PivotColumn ListBox
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.PivotRowList">
+            <summary>
+            Gets or sets the PivotRow ListBox
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.FilterList">
+            <summary>
+            Gets or sets the Filters Listbox
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.ShowCalculationsAsColumnCheckBox">
+            <summary>
+            Gets or sets the ShowCalculationAsColumn CheckBox
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.DeferLayoutUpdateCheckBox">
+            <summary>
+            Gets or sets the DeferLayoutUpdate check box
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.DeferLayoutUpdateButton">
+            <summary>
+            Gets or sets the DeferLayoutUpdate button
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.CustomSummaryBaseCollection">
+            <summary>
+            Gets or sets the Custom SummaryBase Collection to use in Pivot Computation Information dialog.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.Filters">
+            <summary>
+            Gets or sets the filters collection
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.PivotTableFields">
+            <summary>
+            Gets or sets the PivotTableFields
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PivotSchemaDesigner.DropTarget">
+            <summary>
+            Binds the PivotControl ItemSource property descriptor to the PivotTableList
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridComputationListWindow.#ctor(Syncfusion.Silverlight.Controls.PivotGrid.PivotGridControl)">
+            <summary>
+            Initializes a new instance of the <see cref="!:PivotGridFieldList"/> class.
+            </summary>
+            <param name="GridControl">The grid control.</param>        
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridComputationListWindow.ComputationListPanel_LayoutUpdated(System.Object,System.EventArgs)">
+            <summary>
+            Handles the LayoutUpdated event of the PivotGroupingItemsControl(ComputationListPanel).
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.EventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridComputationListWindow.wireEvents">
+            <summary>
+            Handles the event of Drag and drop operation of the items to and from the PivotGridComputationList Window.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.PivotGridComputationListWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper">
+            <summary>
+            ResourceWrapper is used to apply the static resource to Silverlight-Components
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ComputationList">
+            <summary>
+            Gets or Sets the ComputationList for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.GrandTotal">
+            <summary>
+            Gets or Sets the GrandTotal for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.SubTotal">
+            <summary>
+            Gets or Sets the SubTotal for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ToolTip_Value">
+            <summary>
+            Gets or Sets the ToolTip_Value for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ToolTip_Column">
+            <summary>
+            Gets or Sets the ToolTip_Column for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ToolTip_Row">
+            <summary>
+            Gets or Sets the ToolTip_Row for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ToolTip_Empty">
+            <summary>
+            Gets or Sets the ToolTip_Empty for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ExpandCollapse">
+            <summary>
+            Gets or Sets the ExpandCollapse for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.Expand">
+            <summary>
+            Gets or Sets the Expand for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.Collapse">
+            <summary>
+            Gets or Sets the Collapse for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ExpandEntire">
+            <summary>
+            Gets or Sets the ExpandEntire for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.CollapseEntire">
+            <summary>
+            Gets or Sets the CollapseEntire for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ShowFields">
+            <summary>
+            Gets or Sets the ShowFields for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.ToolTip_ShowFields">
+            <summary>
+            Gets or Sets the ToolTip_ShowFields for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.CancelButtonContent">
+            <summary>
+            Gets or Sets the CancelButtonContent for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.OkButtonContent">
+            <summary>
+            Gets or Sets the OkButtonContent for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.DropRowFields">
+            <summary>
+            Gets or Sets the DropRowFields for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.DropColumnFields">
+            <summary>
+            Gets or Sets the DropColumnFields for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.DropFilterFields">
+            <summary>
+            Gets or Sets the DropFilterFields for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.Order">
+            <summary>
+            Gets or Sets the Order for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.MovetoBegin">
+            <summary>
+            Gets or Sets the MovetoBegin for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.MovetoEnd">
+            <summary>
+            Gets or Sets the MovetoEnd for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.MovetoLeft">
+            <summary>
+            Gets or Sets the MovetoLeft for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.MovetoRight">
+            <summary>
+            Gets or Sets the MovetoRight for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.SmalltoLarge">
+            <summary>
+            Gets or Sets the SmalltoLarge for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.LargetoSmall">
+            <summary>
+            Gets or Sets the LargetoSmall for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaButtonUpdate">
+            <summary>
+            Gets or Sets the Update button Content for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaCheckBoxDeferUpdate">
+            <summary>
+            Gets or Sets the Defer update Content for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaCheckBoxShowCalulation">
+            <summary>
+            Gets or Sets the ShowCalculation Content for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaHeaderAddReport">
+            <summary>
+            Gets or Sets the AddReport Content for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaHeaderDragArea">
+            <summary>
+            Gets or Sets the DragArea Content for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaHeaderPanelProperties">
+            <summary>
+            Gets or Sets the Panel Content for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaListBoxColumnLabel">
+            <summary>
+            Gets or Sets the Content for Column lable ListBox for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaListBoxRowLabel">
+            <summary>
+            Gets or Sets the Content for Row lable ListBox for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaListBoxReportFilter">
+            <summary>
+            Gets or Sets the Content for ReportFilter ListBox for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaListBoxValues">
+            <summary>
+            Gets or Sets the Content for Column Values ListBox for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaHeaderFieldList">
+            <summary>
+            Gets or Sets the Content for FieldList ListBox  for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaFilterWindowPopupCaptionFilter">
+            <summary>
+            Gets or Sets the WindowPopupCaptionFilter for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaComputationalInfoDialogCaptionDescription">
+            <summary>
+            Gets or Sets the DialogCaptionDescription for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaComputationalInfoDialogCaptionFormat">
+            <summary>
+            Gets or Sets the DialogCaptionFormat for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaComputationalInfoDialogCaptionSummaryType">
+            <summary>
+            Gets or Sets the CaptionSummaryType for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaComputationalInfoDialogCaptionFieldname">
+            <summary>
+            Gets or Sets the CaptionFieldname for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaComputationalInfoDialogCaptionCalculationType">
+            <summary>
+            Gets or Sets the CaptionCalculationType for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaComputationalInfoDialogCaptionBaseField">
+            <summary>
+            Gets or Sets the CaptionBaseField for localization use.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.ResourceWrapper.PivotSchemaHeaderPivotTableFieldList">
+            <summary>
+            Gets or Sets the PivotTableFieldList for localization use.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.#ctor">
+            <summary>
+            Intialize the type SR
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetLocalizedResourceManager(System.Reflection.Assembly)">
+            <summary>
+            Returns the local ResourceManager according to the input assembly
+            </summary>
+            <param name="controlAssembly">Assembly</param>
+            <returns>ResourceManager</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.ReleaseResources">
+            <summary>
+            Free up all the resource related instances.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetLoader">
+            <summary>
+            Returns the instances of own.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetString(System.Globalization.CultureInfo,System.String,System.Object[])">
+            <summary>
+            Returns the localized string to the corresponding culture and name.
+            </summary>
+            <param name="culture">CultureInfo</param>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetString(System.String)">
+            <summary>
+            Returns the localized string according to the name.
+            </summary>
+            <param name="name">string</param>
+            <returns>string</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetString(System.String,System.Object[])">
+            <summary>
+            Returns the localized string according the name
+            </summary>
+            <param name="name">string</param>
+            <param name="args">object</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetString(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized string
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized String</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetObject(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetObject(System.String)">
+            <summary>
+            Returns the localized object
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Object</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetBoolean(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetBoolean(System.String)">
+            <summary>
+            Returns the localized boolean
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized Boolean</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetByte(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetByte(System.String)">
+            <summary>
+            Returns the localized byte
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized byte</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetChar(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetChar(System.String)">
+            <summary>
+            Returns the localized character
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized character</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetDouble(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetDouble(System.String)">
+            <summary>
+            Returns the localized double value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized double</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetFloat(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetFloat(System.String)">
+            <summary>
+            Returns the localized float value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized float</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetInt(System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetInt(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized int value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized int</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetLong(System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetLong(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized long value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized long</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetShort(System.Globalization.CultureInfo,System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="culture">Culture information of the current thread</param>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotGrid.Resources.SR.GetShort(System.String)">
+            <summary>
+            Returns the localized short value
+            </summary>
+            <param name="name">Name of the resource key</param>
+            <returns>Localized short</returns>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ContextMenu_LargetoSmall">
+            <summary>
+              Looks up a localized string similar to Largest to smallest.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ContextMenu_MovetoBegin">
+            <summary>
+              Looks up a localized string similar to Move to Begin.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ContextMenu_MovetoEnd">
+            <summary>
+              Looks up a localized string similar to Move to End.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ContextMenu_MovetoLeft">
+            <summary>
+              Looks up a localized string similar to Move to Left.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ContextMenu_MovetoRight">
+            <summary>
+              Looks up a localized string similar to Move to Right.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ContextMenu_Order">
+            <summary>
+              Looks up a localized string similar to Order.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_FilterPopup_Button_Cancel">
+            <summary>
+              Looks up a localized string similar to Cancel.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_FilterPopup_Button_OK">
+            <summary>
+              Looks up a localized string similar to OK.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_GroupingBar_Button_ShowFields">
+            <summary>
+              Looks up a localized string similar to Show Fields.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_GroupingBar_DropColumnFields">
+            <summary>
+              Looks up a localized string similar to Drop column fields here.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_GroupingBar_DropFilterFields">
+            <summary>
+              Looks up a localized string similar to Drop filter fields here.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_GroupingBar_DropRowFields">
+            <summary>
+              Looks up a localized string similar to Drop row fields here.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_GroupingBar_ToolTip_ShowFields">
+            <summary>
+              Looks up a localized string similar to Click the Button &apos;Show Fields&apos; to View Computation List.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_ContextMenu_Collapse">
+            <summary>
+              Looks up a localized string similar to Collapse.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_ContextMenu_CollapseEntire">
+            <summary>
+              Looks up a localized string similar to Collapse Entire Fields.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_ContextMenu_Expand">
+            <summary>
+              Looks up a localized string similar to Expand.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_ContextMenu_ExpandCollapse">
+            <summary>
+              Looks up a localized string similar to Expand/Collapse.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_ContextMenu_ExpandEntire">
+            <summary>
+              Looks up a localized string similar to Expand Entire Fields.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_GrandTotal">
+            <summary>
+              Looks up a localized string similar to Grand Total.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_SubTotal">
+            <summary>
+              Looks up a localized string similar to Total.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_Header_SubTotal1">
+            <summary>
+              Looks up a localized string similar to Total.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_PivotComputationList">
+            <summary>
+              Looks up a localized string similar to Pivot Computation List.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Column">
+            <summary>
+              Looks up a localized string similar to Column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Column1">
+            <summary>
+              Looks up a localized string similar to Column: .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Empty">
+            <summary>
+              Looks up a localized string similar to Empty.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Empty1">
+            <summary>
+              Looks up a localized string similar to (Empty).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Row">
+            <summary>
+              Looks up a localized string similar to Row.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Row1">
+            <summary>
+              Looks up a localized string similar to Row: .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Value">
+            <summary>
+              Looks up a localized string similar to Value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotGrid_ToolTip_Value1">
+            <summary>
+              Looks up a localized string similar to Value: .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_Button_Update">
+            <summary>
+              Looks up a localized string similar to Update.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_CheckBox_DeferUpdate">
+            <summary>
+              Looks up a localized string similar to Defer Layout Update.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_CheckBox_ShowCalulation">
+            <summary>
+              Looks up a localized string similar to Show Calculations as column.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ComputationalInfoDialog_Caption_BaseField">
+            <summary>
+              Looks up a localized string similar to Base Field.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ComputationalInfoDialog_Caption_CalculationType">
+            <summary>
+              Looks up a localized string similar to Show Value As.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ComputationalInfoDialog_Caption_Description">
+            <summary>
+              Looks up a localized string similar to Description.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ComputationalInfoDialog_Caption_Fieldname">
+            <summary>
+              Looks up a localized string similar to Field Name.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ComputationalInfoDialog_Caption_Format">
+            <summary>
+              Looks up a localized string similar to Format .
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ComputationalInfoDialog_Caption_SummaryType">
+            <summary>
+              Looks up a localized string similar to Summary Type.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_FilterWindow_Popup_Caption_Filter">
+            <summary>
+              Looks up a localized string similar to Filter.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_Header_AddReport">
+            <summary>
+              Looks up a localized string similar to Choose Field to add to report.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_Header_DragArea">
+            <summary>
+              Looks up a localized string similar to Drag Fields between areas below.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_Header_PivotTableFieldList">
+            <summary>
+              Looks up a localized string similar to PivotTable Field List.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_HeaderPanel_Properties">
+            <summary>
+              Looks up a localized string similar to Properties.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ListBox_ColumnLabel">
+            <summary>
+              Looks up a localized string similar to Column Label.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ListBox_ReportFilter">
+            <summary>
+              Looks up a localized string similar to Report Filter.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ListBox_RowLabel">
+            <summary>
+              Looks up a localized string similar to Row Label.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotGrid.Resources.Syncfusion_PivotAnalysis_Silverlight.PivotSchema_ListBox_Values">
+            <summary>
+              Looks up a localized string similar to Values.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow">
+            <summary>
+            Interaction logic for ComputationInfoWindow.xaml
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.#ctor(System.Object)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow"/> class.
+            </summary>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.#ctor(System.Object,System.String[])">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow"/> class.
+            </summary>
+            <param name="context">The context.</param>
+            <param name="pivotRowAndColumns">The pivot row and columns.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.InitializeSettings(System.Object,System.String[])">
+            <summary>
+            Initializes the settings.
+            </summary>
+            <param name="context">The context.</param>
+            <param name="pivotRowAndColumns">The pivot row and columns.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.CmbBaseField_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the BaseField change.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.CmbCalculationType_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the CalculationType change.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.cmbSummaryType_SelectionChanged(System.Object,System.Windows.Controls.SelectionChangedEventArgs)">
+            <summary>
+            Handles the SelectionChanged event of the cmbSummaryType control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.Controls.SelectionChangedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.btnOK_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the OK button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.btnCancel_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the Click event of the Cancel button control.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.IsDirty">
+            <summary>
+            Gets or sets a value indicating whether this instance is dirty.
+            </summary>
+            <value><c>true</c> if this instance is dirty; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.IsCalculationChanged">
+            <summary>
+            Gets or sets a value indicating whether this instance is calculation changed.
+            </summary>
+            <value><c>true</c> if this instance is calculation changed; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.ComputationInfo">
+            <summary>
+            Gets or sets the computation info object.
+            </summary>
+            <value>The computation info.</value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.ComputationInfoWindow.ComputationInfoClone">
+            <summary>
+            Gets or sets the computation info clone object.
+            </summary>
+            <value>The computation info clone.</value>
+        </member>
+        <member name="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow">
+            <summary>
+            Interaction logic for PopupWindow.xaml
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow.#ctor(Syncfusion.PivotAnalysis.Base.Silverlight.IPivotControl,Syncfusion.Silverlight.Controls.PivotGrid.FilterItemsCollection)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow"/> class.
+            </summary>
+            <param name="pivotControl">The pivot control.</param>
+            <param name="filterItemsCollection">The filter items collection.</param>
+        </member>
+        <member name="M:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow.IsFilterWindow">
+            <summary>
+            Gets or sets a value indicating whether this instance is filter window.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is filter window; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow.IsAnyItemSelected">
+            <summary>
+            Gets the is any item selected.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow.FilterList">
+            <summary>
+            Gets or sets the filter list.
+            </summary>
+            <value>
+            The filter list.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Silverlight.Controls.PivotSchemaDesigner.PopupWindow.PivotControl">
+            <summary>
+            Gets or sets the pivot control.
+            </summary>
+            <value>
+            The pivot control.
+            </value>
+        </member>
+    </members>
+</doc>

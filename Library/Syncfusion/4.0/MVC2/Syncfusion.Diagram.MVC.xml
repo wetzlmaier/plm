@@ -1,0 +1,2044 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Diagram.Mvc</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Mvc.Diagram.Shapes">
+            <summary>
+            Specifies the shapes.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Rectangle">
+            <summary>
+            Rectangle shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Star">
+            <summary>
+            Star shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Hexagon">
+            <summary>
+            Hexagon shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Octagon">
+            <summary>
+            Octagon shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Pentagon">
+            <summary>
+            Pentagon shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Heptagon">
+            <summary>
+            Heptagon shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Triangle">
+            <summary>
+            Triangle shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Ellipse">
+            <summary>
+            Ellipse shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Plus">
+            <summary>
+            Plus shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.RoundedRectangle">
+            <summary>
+            Rounded Rectangle
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.RoundedSquare">
+            <summary>
+            Rounded Square
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.RightTriangle">
+            <summary>
+            Right Triangle
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.ThreeDBox">
+            <summary>
+            ThreeDBox shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Process">
+            <summary>
+            FlowChart Process shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Start">
+            <summary>
+            FlowChart Start shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Decision">
+            <summary>
+            FlowChart Decision shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Predefined">
+            <summary>
+            FlowChart_Predefined shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_StoredData">
+            <summary>
+            FlowChart_StoredData shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Document">
+            <summary>
+            FlowChart_Document shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Data">
+            <summary>
+            FlowChart_Data shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_InternalStorage">
+            <summary>
+            FlowChart_InternalStorage shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_PaperTape">
+            <summary>
+            FlowChart_PaperTape shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_SequentialData">
+            <summary>
+            FlowChart_SequentialData shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_DirectData">
+            <summary>
+            FlowChart_DirectData shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_ManualInput">
+            <summary>
+            FlowChart_ManualInput shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Card">
+            <summary>
+            FlowChart_Card shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Delay">
+            <summary>
+            FlowChart_Delay shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Terminator">
+            <summary>
+            FlowChart_Terminator shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Display">
+            <summary>
+            FlowChart_Display shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_LoopLimit">
+            <summary>
+            FlowChart_LoopLimit shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Preparation">
+            <summary>
+            FlowChart_Preparation shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_ManualOperation">
+            <summary>
+            FlowChart_ManualOperation shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_OffPageReference">
+            <summary>
+            FlowChart_OffPageReference shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.FlowChart_Star">
+            <summary>
+            FlowChart_Star shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.Default">
+            <summary>
+            Default shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Shapes.CustomShape">
+            <summary>
+            CustomPath shape
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.DecoratorShape">
+            <summary>
+            Specifies the decorator shapes.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DecoratorShape.None">
+            <summary>
+            None shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DecoratorShape.Arrow">
+            <summary>
+            Arrow shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DecoratorShape.Diamond">
+            <summary>
+            Diamond shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DecoratorShape.Circle">
+            <summary>
+            Circle shape
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.ConnectorType">
+            <summary>
+            Specifies the connector types.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ConnectorType.Orthogonal">
+            <summary>
+            Orthogonal line
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ConnectorType.Bezier">
+            <summary>
+            Bezier line
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ConnectorType.Straight">
+            <summary>
+            Straight line
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.LayoutType">
+            <summary>
+            Specifies the layout types.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutType.DirectedTreeLayout">
+            <summary>
+            Directed tree layout.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutType.HierarchicalTreeLayout">
+            <summary>
+            Hierarchical tree layout.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutType.TableLayout">
+            <summary>
+            Table layout.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.Horizontal">
+            <summary>
+            Specifies the horizontal position of the text.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Horizontal.Left">
+            <summary>
+            Left 
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Horizontal.Center">
+            <summary>
+            Center
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Horizontal.Right">
+            <summary>
+            Right
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Vertical.Top">
+            <summary>
+            Top
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Vertical.Middle">
+            <summary>
+            Middle
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.Vertical.Bottom">
+            <summary>
+            Bottom
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.TreeOrientation">
+            <summary>
+            Specifies the tree orientation .
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TreeOrientation.LeftRight">
+            <summary>
+            Left to right
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TreeOrientation.RightLeft">
+            <summary>
+            Right to left
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TreeOrientation.TopBottom">
+            <summary>
+            Top to Bottom
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TreeOrientation.BottomTop">
+            <summary>
+            Bottom to top
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.ExpandMode">
+            <summary>
+            Specifies the Expand Mode.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ExpandMode.Horizontal">
+            <summary>
+            Horizontal expansion.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ExpandMode.Vertical">
+            <summary>
+            Vertical expansion.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.ZOrderMode">
+            <summary>
+            Specifies the rendering order of the connectors and nodes.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ZOrderMode.Default">
+            <summary>
+            the nodes and connectors are rendered based on the order .
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ZOrderMode.AlwaysBelow">
+            <summary>
+            always the connectors are rendered first.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.ItemType">
+            <summary>
+            Specifies the SymbolPalette Item Type.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ItemType.Content">
+            <summary>
+            add the any content as a item into the symbol palette.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.ItemType.CustomShape">
+            <summary>
+            add custom shape into the symbol palette.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.DiagramMode">
+            <summary>
+            Specifies the Mode of the Diagram Control.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramMode.Canvas">
+            <summary>
+            render the Diagram control using HTML5 Canvas element.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramMode.SVG">
+            <summary>
+            render the Diagram control using HTML5 SVG element.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.DiagramSkins">
+            <summary>
+            Specifies the Skin of the Diagram Control.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramSkins.Vista">
+            <summary>
+            render the Diagram control using Vista theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.RequestType.Save">
+            <summary>
+            Grid Record Save Request
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.RequestType.Refresh">
+            <summary>
+            Refresh Acton Request
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DraggingType.DefaultMode">
+            <summary>
+            Drag the node with connector in mouse move action itself
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DraggingType.PreviewMode">
+            <summary>
+            Drag the node alone, in mouse up action update the corresponding connectors.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.DiagramUtils">
+            <summary>
+            Declare variables for request to Diagram control.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramUtils.ID">
+            <summary>
+            pass Diagram control id to request.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramUtils.DiagramInCanvasScript">
+            <summary>
+            to Register canvas script file
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramUtils.DiagramInSVGScript">
+            <summary>
+            to Register svg script file
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnCustomShapeDrawing(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnCustomShapeDrawing event
+            </summary>
+            <param name="onCustomShapeDrawing">The on Custom Shape Drawing handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnNodeDragStart(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeDragStart event
+            </summary>
+            <param name="onNodeDragStart">The on Node Drag Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnNodeDragging(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeDragging event
+            </summary>
+            <param name="onNodeDragging">The on Node Dragging Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnNodeDragEnd(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeDragEnd event
+            </summary>
+            <param name="onNodeDragEnd">The on Node Drag End handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnNodeResizing(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeResizing event
+            </summary>
+            <param name="onNodeResizing">The on Node Resizing handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnNodeResized(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeResized event
+            </summary>
+            <param name="onNodeResized">The on Node Resized handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnConnectorDeleting(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDeleting event
+            </summary>
+            <param name="onConnectorDeleting">The on Connector Deleting handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnConnectorDeleted(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDeleted event
+            </summary>
+            <param name="onConnectorDeleted">The on Connector Deleted handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnConnectorDragStart(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDragStart event
+            </summary>
+            <param name="onConnectorDragStart">The on Connector Drag Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnConnectorDragging(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDragging event
+            </summary>
+            <param name="onConnectorDragStart">The on Connector Dragging Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnConnectorDragEnd(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDragEnd event
+            </summary>
+            <param name="onConnectorDragEnd">The on Connector Drag End handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnHeadNodeChanged(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnHeadNodeChanged event
+            </summary>
+            <param name="onHeadNodeChanged">The on HeadNode Changed handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnTailNodeChanged(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnTailNodeChanged event
+            </summary>
+            <param name="onTailNodeChanged">The on TailNode Changed handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramClientSideBuilder.ClientSideOnConnectorDrop(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDrop event
+            </summary>
+            <param name="onConnectorDrop">The on Connector Drop Drawing handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnCustomShapeDrawing">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnCustomShapeDrawing</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnCustomShapeDrawing</b>Event triggered when custom shape is added in the diagram control
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnCustomShapeDrawing </b></para>
+            <para>event custom shape is added in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnCustomShapeDrawing  = &quot;ClientSideOnCustomShapeDrawing&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnNodeDragStart">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeDragStart</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeDragStart</b>Event triggered when the Node is dragged in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeDragStart </b></para>
+            <para>event Node is dragged in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeDragStart  = &quot;ClientSideOnNodeDragStart&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnNodeDragging">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeDragging</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeDragging</b>Event triggered when the Node is dragging in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeDragging </b></para>
+            <para>event Node is dragging in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeDragging  = &quot;ClientSideOnNodeDragging&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnNodeDragEnd">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeDragEnd</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeDragEnd</b>Event triggered when the drag operation on the Node is completed in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeDragEnd </b></para>
+            <para>event drag operation on the Node is completed in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeDragEnd  = &quot;ClientSideOnNodeDragEnd&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnNodeResizing">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeResizing</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeResizing</b>Event triggered when the resize operation is being performed in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeResizing </b></para>
+            <para>event when the resize operation is being performed in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeResizing  = &quot;ClientSideOnNodeResizing&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnNodeResized">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeResized</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeResized</b>Event triggered after the Node is resized in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeResized </b></para>
+            <para>after the Node is resized in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeResized  = &quot;ClientSideOnNodeResized&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnConnectorDeleting">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDeleting</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDeleting</b>Event triggered before a LineConnector is deleted from the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDeleting </b></para>
+            <para>before a LineConnector is deleted from the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDeleting  = &quot;ClientSideOnConnectorDeleting&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnConnectorDeleted">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDeleted</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDeleted</b>Event triggered when a LineConnector is deleted from the diagram page.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDeleted </b></para>
+            <para>when a LineConnector is deleted from the diagram page.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDeleted  = &quot;ClientSideOnConnectorDeleted&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnConnectorDragStart">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDragStart</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDragStart</b>Event triggered when either end of the Connector is dragged
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDragStart </b></para>
+            <para>when either end of the Connector is dragged</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDragStart  = &quot;ClientSideOnConnectorDragStart&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnConnectorDragging">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDragging</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDragging</b>Event triggered when either end of the Connector is dragging
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDragging </b></para>
+            <para> when either end of the Connector is dragging</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDragging  = &quot;ClientSideOnConnectorDragging&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnConnectorDragEnd">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDragEnd</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDragEnd</b>Event triggered when the drag operation is completed.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDragEnd </b></para>
+            <para>when the drag operation is completed.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDragEnd  = &quot;ClientSideOnConnectorDragEnd&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnHeadNodeChanged">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnHeadNodeChanged</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnHeadNodeChanged</b>Event triggered when the HeadNode of the Connector is changed.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnHeadNodeChanged </b></para>
+            <para>when the HeadNode of the Connector is changed.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnHeadNodeChanged  = &quot;ClientSideOnHeadNodeChanged&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnTailNodeChanged">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnTailNodeChanged</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnTailNodeChanged</b>Event triggered when the TailNode of the Connector is changed.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnTailNodeChanged </b></para>
+            <para>when the TailNode of the Connector is changed.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnTailNodeChanged  = &quot;ClientSideOnTailNodeChanged&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.ClientSideEvents.ClientSideOnConnectorDrop">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDrop</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDrop</b>Event triggered when the Connector is dropped on a page.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDrop </b></para>
+            <para>when the Connector is dropped on a page.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDrop  = &quot;ClientSideOnConnectorDrop&quot;</para>  
+            </example>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Mvc.Diagram.DiagramConnectorsAdder" -->
+        <member name="T:Syncfusion.Mvc.Diagram.TableLayout">
+            <summary>
+            Represents the Directed Tree layout used for the automatic arrangement of nodes. The tree is created based on the Layout root specified.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TableLayout.hspace">
+            <summary>
+            Uset to store the horizontal spacing value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TableLayout.manchorX">
+            <summary>
+            Used to store the anchor x value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TableLayout.manchorY">
+            <summary>
+            Used to store the anchor y value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TableLayout.vspace">
+            <summary>
+            Used to store the vertical spacing value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TableLayout.mtempAnchorPointX">
+            <summary>
+            Used to store the temporary anchor point
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.TableLayout.manchorPointX">
+            <summary>
+            Used to store the anchor point
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.#ctor(Syncfusion.Mvc.Diagram.DiagramPropertiesModel,System.Double,System.Double)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Diagram.TableLayout"/> class.
+            </summary>
+            <param name="diagramModel">The diagramModel instance.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.DoLayout">
+            <summary>
+            Generates the layout for nodes of same size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.DoLayoutWIthDifffentSizes">
+            <summary>
+            Does the layout for the nodes of difffent sizes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.RefreshLayout">
+             <summary>
+             Refreshes the layout.
+             </summary>
+             <example>
+             <code language="C#">
+             using Syncfusion.Core;
+             using Syncfusion.Windows.Diagram;
+            namespace SilverlightApplication1
+             {
+             public partial class MainPage : UserControl
+             {
+                public DiagramControl Control;
+                public diagramModel diagramModel;
+                public DiagramView View;
+                public MainPage()
+                {
+                   InitializeComponent ();
+                   Control = new DiagramControl ();
+                   diagramModel = new diagramModel ();
+                   View = new DiagramView ();
+                   Control.View = View;
+                   Control.diagramModel = diagramModel;
+                   View.Bounds = new Thickness(0, 0, 1000, 1000);
+                    Node n = new Node(Guid.NewGuid(), "Start");
+                    n.Shape = Shapes.FlowChart_Start;
+                    n.Label = "Start";
+                    n.Level = 1;
+                    n.Width = 150;
+                    n.PixelHeight = 75;
+                    Node n1 = new Node(Guid.NewGuid(), "Decision1");
+                    n1.Shape = Shapes.FlowChart_Process;
+                    n1.IsLabelEditable = true;
+                    n1.Label = "Alarm Rings";
+                    n1.Level = 2;
+                    n1.Width = 150;
+                    n1.PixelHeight = 75;
+                    diagramModel.Nodes.Add(n);
+                    diagramModel.Nodes.Add(n1);
+                    diagramModel.LayoutType = LayoutType.HierarchicalTreeLayout;
+                    diagramModel.HorizontalSpacing = 30;
+                    diagramModel.VerticalSpacing = 50;
+                    diagramModel.SpaceBetweenSubTrees = 50;
+                    DirectedTreeLayout tree=new DirectedTreeLayout();
+                    tree.RefreshLayout();
+                    LineConnector o = new LineConnector();
+                    o.ConnectorType = ConnectorType.Straight;
+                    o.TailNode = n1;
+                    o.HeadNode = n;
+                    o.HeadDecoratorShape = DecoratorShape.None;
+                    diagramModel.Connections.Add(o);
+                }
+                }
+                }
+             </code>
+             </example>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.StartNodeArrangement">
+             <summary>
+             Starts arranging the nodes.
+             </summary>
+             <example>
+             <code language="C#">
+             using Syncfusion.Core;
+             using Syncfusion.Windows.Diagram;
+            namespace SilverlightApplication1
+             {
+             public partial class MainPage : UserControl
+             {
+                public DiagramControl Control;
+                public diagramModel diagramModel;
+                public DiagramView View;
+                public MainPage()
+                {
+                   InitializeComponent ();
+                   Control = new DiagramControl ();
+                   diagramModel = new diagramModel ();
+                   View = new DiagramView ();
+                   Control.View = View;
+                   Control.diagramModel = diagramModel;
+                   View.Bounds = new Thickness(0, 0, 1000, 1000);
+                    Node n = new Node(Guid.NewGuid(), "Start");
+                    n.Shape = Shapes.FlowChart_Start;
+                    n.Label = "Start";
+                    n.Level = 1;
+                    n.Width = 150;
+                    n.PixelHeight = 75;
+                    Node n1 = new Node(Guid.NewGuid(), "Decision1");
+                    n1.Shape = Shapes.FlowChart_Process;
+                    n1.IsLabelEditable = true;
+                    n1.Label = "Alarm Rings";
+                    n1.Level = 2;
+                    n1.Width = 150;
+                    n1.PixelHeight = 75;
+                    diagramModel.Nodes.Add(n);
+                    diagramModel.Nodes.Add(n1);
+                    diagramModel.LayoutType = LayoutType.HierarchicalTreeLayout;
+                    diagramModel.HorizontalSpacing = 30;
+                    diagramModel.VerticalSpacing = 50;
+                    diagramModel.SpaceBetweenSubTrees = 50;
+                    LineConnector o = new LineConnector();
+                    o.ConnectorType = ConnectorType.Straight;
+                    o.TailNode = n1;
+                    o.HeadNode = n;
+                    o.HeadDecoratorShape = DecoratorShape.None;
+                    diagramModel.Connections.Add(o);
+                    TableLayout table = new TableLayout(View,diagramModel);
+                    table.StartNodeArrangement();
+                }
+                }
+                }
+             </code>
+             </example>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.CalculateMaximumSize(Syncfusion.Mvc.Diagram.Node[0:,0:],System.Collections.Generic.List{Syncfusion.Mvc.Diagram.Size},System.Collections.Generic.List{Syncfusion.Mvc.Diagram.Size})">
+            <summary>
+            Calculates the maximum size of the node in each row and column.
+            </summary>
+            <param name="array">The node array.</param>
+            <param name="rowsizecollection">The rowsizecollection.</param>
+            <param name="columnsizecollection">The columnsizecollection.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.GetX(Syncfusion.Mvc.Diagram.Node,System.Double,Syncfusion.Mvc.Diagram.Node,System.Double)">
+            <summary>
+            Calculates the offsetX values.
+            </summary>
+            <param name="node">The node object.</param>
+            <param name="maxwidth">The maximum width of the column.</param>
+            <param name="previousNode">The previous node.</param>
+            <param name="previouscolumnwidth">The previous column width.</param>
+            <returns>The offsetX value.</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.GetY(Syncfusion.Mvc.Diagram.Node,System.Double,Syncfusion.Mvc.Diagram.Node,System.Double)">
+            <summary>
+            Calculates the offsetY values.
+            </summary>
+            <param name="node">The node object.</param>
+            <param name="maxheight">The maximum height of the row.</param>
+            <param name="previousNode">The previous node.</param>
+            <param name="previousrowHeight">Height of the previous row.</param>
+            <returns>The offsety value.</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.LayoutNodes(Syncfusion.Mvc.Diagram.Node[0:,0:],System.Collections.Generic.List{Syncfusion.Mvc.Diagram.Size},System.Collections.Generic.List{Syncfusion.Mvc.Diagram.Size})">
+            <summary>
+            Layouts the nodes.
+            </summary>
+            <param name="array">The node array.</param>
+            <param name="rowsizecollection">The rowsizecollection.</param>
+            <param name="columnsizecollection">The columnsizecollection.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.SetBreadthSpace(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Sets the breadth space.
+            </summary>
+            <param name="currentShape">The current shape.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.SetDepthSpace(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Sets the depth space.
+            </summary>
+            <param name="currentShape">The current shape.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.SetX(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double)">
+            <summary>
+            Sets the OffsetX value for the Node item.
+            </summary>
+            <param name="item">Node item.</param>
+            <param name="referrer">The Node referrer</param>
+            <param name="x">Double value.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.TableLayout.SetY(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double)">
+            <summary>
+             Sets the OffsetY value.
+            </summary>
+            <param name="item">Node item.</param>
+            <param name="referrer">The Node referrer.</param>
+            <param name="y">Double Value.</param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.TableLayout.LayoutAnchorX">
+            <summary>
+            Gets or sets the layout anchor.
+            </summary>
+            <value>The layout anchor.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.TableLayout.LayoutAnchorY">
+            <summary>
+            Gets or sets the layout anchor.
+            </summary>
+            <value>The layout anchor.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.DirectedTreeLayout">
+            <summary>
+            Represents the Directed Tree layout used for the automatic arrangement of nodes. The tree is created based on the Layout root specified.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.equalities">
+            <summary>
+            Used to store the equalities.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.manchorX">
+            <summary>
+            Used to store the anchor x value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.manchorY">
+            <summary>
+            Used to store the anchor y value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.mdepths">
+            <summary>
+            Used to store the depths
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.mtempAnchorPointX">
+            <summary>
+            Used to store the temporary anchor point
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.manchorPointX">
+            <summary>
+            Used to store the anchor point
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.mmaxDepth">
+            <summary>
+            Used to store the maximum depth
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DirectedTreeLayout.moffsetValue">
+            <summary>
+            Used to store the default offset value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.#ctor(Syncfusion.Mvc.Diagram.DiagramPropertiesModel,System.Double,System.Double)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Diagram.DirectedTreeLayout"/> class.
+            </summary>
+            <param name="model">The model instance.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.DoLayout">
+            <summary>
+            Generates the tree layout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.AdjacentLeft(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the left node.
+            </summary>
+            <param name="shape">Node object</param>
+            <returns>Adjacent left Node object</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.AdjacentRight(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the right node.
+            </summary>
+            <param name="shape">Node object</param>
+            <returns>Adjacent right Node object</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.AllocateSpace(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Allocates the space between nodes.
+            </summary>
+            <param name="v">The shape 1.</param>
+            <param name="a">The shape 2.</param>
+            <returns>The shape object</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.AncestorShape(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the parent shape.
+            </summary>
+            <param name="shape">The shape.</param>
+            <param name="shape1">The shape1.</param>
+            <param name="adjacentShape">The adjacent shape.</param>
+            <returns>THe ancestor shape</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.CheckDepths">
+            <summary>
+            Checks the depth.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.DoFirstWalk(Syncfusion.Mvc.Diagram.Node,System.Int32,System.Int32)">
+            <summary>
+            First traversal.
+            </summary>
+            <param name="shape">The Node object. </param>
+            <param name="number">layout info number</param>
+            <param name="depth">integer depth value</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.DoSecondWalk(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double,System.Int32)">
+            <summary>
+            Second Traversal of the tree.
+            </summary>
+            <param name="node">The node object.</param>
+            <param name="previousShape">The previous shape.</param>
+            <param name="space">The space value.</param>
+            <param name="depth">The depth value.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.GetSpace(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Boolean)">
+            <summary>
+            Gets the space between nodes.
+            </summary>
+            <param name="l"> Left node object</param>
+            <param name="r"> Right node object</param>
+            <param name="siblings">Has siblings</param>
+            <returns>The space between nodes</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.InitializeLayout">
+            <summary>
+            Initializes the  tree layout.
+            </summary>
+            <returns>true if initialization succeeds.</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.TranslateShapePosition(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Translates the node position.
+            </summary>
+            <param name="shape">Shape object</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.SetDepthSpace(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double,System.Int32)">
+            <summary>
+            Sets the depth space between each node.
+            </summary>
+            <param name="shapeNext">this node object</param>
+            <param name="previousShape">previous node object</param>
+            <param name="space">spacing value</param>
+            <param name="depth">depth value</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DirectedTreeLayout.UpdateDepths(System.Int32,Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Updates the depth of the tree.
+            </summary>
+            <param name="depth">Depth value </param>
+            <param name="item">Node object </param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DirectedTreeLayout.LayoutAnchorX">
+            <summary>
+            Gets or sets the layout anchor.
+            </summary>
+            <value>The layout anchor.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DirectedTreeLayout.LayoutAnchorY">
+            <summary>
+            Gets or sets the layout anchor.
+            </summary>
+            <value>The layout anchor.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.LayoutInfo">
+            <summary>
+            Contains information about the layout.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mancestor">
+            <summary>
+            Used to store ancestor shape
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mchange">
+            <summary>
+            Used to store change.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mmod">
+            <summary>
+            Used to store mod;
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mnumber">
+            <summary>
+            Used to store number.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mprelim">
+            <summary>
+            Used to store Prelim.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mshift">
+            <summary>
+            Used to store shift.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.LayoutInfo.mthread">
+            <summary>
+            Used to store thread
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.LayoutInfo.ClearInfo">
+            <summary>
+            Clears the info.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.LayoutInfo.SetupInfo(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Stores info value.
+            </summary>
+            <param name="item">The Node item.</param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Ancestor">
+            <summary>
+            Gets or sets the ancestor.
+            </summary>
+            <value>The ancestor.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Change">
+            <summary>
+            Gets or sets the change.
+            </summary>
+            <value>The change.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Mod">
+            <summary>
+            Gets or sets the mod.
+            </summary>
+            <value>The mod value.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Number">
+            <summary>
+            Gets or sets the number.
+            </summary>
+            <value>The number.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Prelim">
+            <summary>
+            Gets or sets the prelim.
+            </summary>
+            <value>The prelim.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Shift">
+            <summary>
+            Gets or sets the shift.
+            </summary>
+            <value>The shift.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.LayoutInfo.Thread">
+            <summary>
+            Gets or sets the thread.
+            </summary>
+            <value>The thread.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout">
+            <summary>
+            Represents the Directed Tree layout used for the automatic arrangement of nodes. The tree is created based on the Layout root specified.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.equalities">
+            <summary>
+            Used to store the equalities.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.manchorX">
+            <summary>
+            Used to store the anchor x value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.manchorY">
+            <summary>
+            Used to store the anchor y value.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.mdepths">
+            <summary>
+            Used to store the depths
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.mtempAnchorPointX">
+            <summary>
+            Used to store the temporary anchor point
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.manchorPointX">
+            <summary>
+            Used to store the anchor point
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.mmaxDepth">
+            <summary>
+            Used to store the maximum depth
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.moffsetValue">
+            <summary>
+            Used to store the default offset value
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.maxrank">
+            <summary>
+            Used to store the maximum rank.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.minrank">
+            <summary>
+            Used to store the minimum rank.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.#ctor(Syncfusion.Mvc.Diagram.DiagramPropertiesModel,System.Double,System.Double)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout"/> class.
+            </summary>
+            <param name="model">The model instance.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.DoLayout">
+            <summary>
+            Generates the tree layout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.AdjacentLeft(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the left node.
+            </summary>
+            <param name="shape">Node object</param>
+            <returns>Adjacent left Node object</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.AdjacentRight(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the right node.
+            </summary>
+            <param name="shape">Node object</param>
+            <returns>Adjacent right Node object</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.AllocateSpace(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Allocates the space between nodes.
+            </summary>
+            <param name="v">The shape 1.</param>
+            <param name="a">The shape 2.</param>
+            <returns>The shape object</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.AncestorShape(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the parent shape.
+            </summary>
+            <param name="shape">The shape.</param>
+            <param name="shape1">The shape1.</param>
+            <param name="adjacentShape">The adjacent shape.</param>
+            <returns>THe ancestor shape</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.AssignParents(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Assign parents depending upon the connections specified.
+            </summary>
+            <param name="shape">The shape.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.AssignRank(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Assign rank to each node . The nodes get arranged based on the ranks assigned to them.
+            </summary>
+            <param name="shape">The shape.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.CheckDepths">
+            <summary>
+            Checks the depth.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.CycleCheck(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Checks if any cycle exists in the given input.
+            </summary>
+            <param name="shape">The current shape.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.DoFirstWalk(Syncfusion.Mvc.Diagram.Node,System.Int32,Syncfusion.Mvc.Diagram.LayoutInfo)">
+            <summary>
+            First traversal.
+            </summary>
+            <param name="shape">The Node object. </param>
+            <param name="number">layout info number</param>
+            <param name="depth">integer depth value</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.DoSecondWalk(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double,System.Int32)">
+            <summary>
+            Second Traversal of the tree.
+            </summary>
+            <param name="node">The node object.</param>
+            <param name="previousShape">The previous shape.</param>
+            <param name="space">The space value.</param>
+            <param name="depth">The depth value.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.GetPredecessor(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Gets the predecessor of the current shape.
+            </summary>
+            <param name="shape">The current shape.</param>
+            <returns>The predecessor</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.GetSpace(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Boolean)">
+            <summary>
+            Gets the space between nodes.
+            </summary>
+            <param name="l"> Left node object</param>
+            <param name="r"> Right node object</param>
+            <param name="siblings">Has siblings</param>
+            <returns>The space between nodes</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.InitializeLayout">
+            <summary>
+            Initializes the  tree layout.
+            </summary>
+            <returns>true if initialization succeeds.</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.SetDepthSpace(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double,System.Int32)">
+            <summary>
+            Sets the depth space between each node.
+            </summary>
+            <param name="shapeNext">this node object</param>
+            <param name="previousShape">previous node object</param>
+            <param name="space">spacing value</param>
+            <param name="depth">depth value</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.ShiftSubTree(Syncfusion.Mvc.Diagram.Node,Syncfusion.Mvc.Diagram.Node,System.Double)">
+            <summary>
+            Shifts the sub tree.
+            </summary>
+            <param name="shape">Shape1 object</param>
+            <param name="shape2">Shape2 object</param>
+            <param name="shift">Shift value</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.TranslateShapePosition(Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Translates the nodes .
+            </summary>
+            <param name="shape">Current shape</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.UpdateDepths(System.Int32,Syncfusion.Mvc.Diagram.Node)">
+            <summary>
+            Updates the depth of the tree.
+            </summary>
+            <param name="depth">Depth value </param>
+            <param name="item">Node object </param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.LayoutAnchorX">
+            <summary>
+            Gets or sets the layout anchor.
+            </summary>
+            <value>The layout anchor.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.HierarchicalTreeLayout.LayoutAnchorY">
+            <summary>
+            Gets or sets the layout anchor.
+            </summary>
+            <value>The layout anchor.</value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Mvc.Diagram.DiagramNodesAdder" -->
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Mvc.Diagram.DiagramBuilder" -->
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ConnectorZOrderMode(Syncfusion.Mvc.Diagram.ZOrderMode)">
+            <summary>
+            Sets the Connector ZOrder Mode for the diagram.
+            </summary>
+            <param name="mode">The mode.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.EnableZOrder(System.Boolean)">
+            <summary>
+            Enable ZOrder Commands.
+            </summary>
+            <param name="enableZOrder">if set to <c>true</c> enable ZOrder commands.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnCustomShapeDrawing(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnCustomShapeDrawing event
+            </summary>
+            <param name="onCustomShapeDrawing">The on Custom Shape Drawing handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnNodeDragStart(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeDragStart event
+            </summary>
+            <param name="onNodeDragStart">The on Node Drag Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnNodeDragging(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeDragging event
+            </summary>
+            <param name="onNodeDragging">The on Node Dragging Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnNodeDragEnd(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeDragEnd event
+            </summary>
+            <param name="onNodeDragEnd">The on Node Drag End handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnNodeResizing(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeResizing event
+            </summary>
+            <param name="onNodeResizing">The on Node Resizing handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnNodeResized(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnNodeResized event
+            </summary>
+            <param name="onNodeResized">The on Node Resized handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnConnectorDeleting(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDeleting event
+            </summary>
+            <param name="onConnectorDeleting">The on Connector Deleting handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnConnectorDeleted(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDeleted event
+            </summary>
+            <param name="onConnectorDeleted">The on Connector Deleted handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnConnectorDragStart(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDragStart event
+            </summary>
+            <param name="onConnectorDragStart">The on Connector Drag Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnConnectorDragging(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDragging event
+            </summary>
+            <param name="onConnectorDragStart">The on Connector Dragging Start handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnConnectorDragEnd(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDragEnd event
+            </summary>
+            <param name="onConnectorDragEnd">The on Connector Drag End handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnHeadNodeChanged(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnHeadNodeChanged event
+            </summary>
+            <param name="onHeadNodeChanged">The on HeadNode Changed handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnTailNodeChanged(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnTailNodeChanged event
+            </summary>
+            <param name="onTailNodeChanged">The on TailNode Changed handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramBuilder.ClientSideOnConnectorDrop(System.String)">
+            <summary>
+            Sets the handler for the ClientSideOnConnectorDrop event
+            </summary>
+            <param name="onConnectorDrop">The on Connector Drop Drawing handler.</param>
+            <returns>IDiagramBuilder</returns>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.EnableZOrder">
+            <summary>
+            Gets or sets [EnableZOrder]
+            </summary>
+            <remarks>
+            Diagram control allows user to change the selected nodes and connectors Z-index value.This can be
+            achieved by the property <b>EnableZOrder</b>.When set to true will allow to change the z-index value for the nodes and connectors based on the Ordering commands.
+            </remarks>
+            <example>
+            [Controllers]
+            <para> DiagramPropertiesModel model = new DiagramPropertiesModel();</para>
+            <para>model.EnableZOrder = true;</para>        
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ConnectorZOrderMode">
+            <summary>
+            Gets or sets [ConnectorZOrderMode]
+            </summary>
+            <remarks>
+            Diagram control allows user to change the rendering order of the nodes and connectors .This can be
+            achieved by the property <b>ConnectorZOrderMode</b>.When set to <b>ZorderMode.Default</b> then the nodes and connectors are rendered based on the order.
+            </remarks>
+            <example>
+            [Controllers]
+            <para> DiagramPropertiesModel model = new DiagramPropertiesModel();</para>
+            <para>model.ConnectorZOrderMode = ZOrderMode.Default;</para>        
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnCustomShapeDrawing">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnCustomShapeDrawing</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnCustomShapeDrawing</b>Event triggered when custom shape is added in the diagram control
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnCustomShapeDrawing </b></para>
+            <para>event custom shape is added in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnCustomShapeDrawing  = &quot;ClientSideOnCustomShapeDrawing&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnNodeDragStart">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeDragStart</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeDragStart</b>Event triggered when the Node is dragged in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeDragStart </b></para>
+            <para>event Node is dragged in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeDragStart  = &quot;ClientSideOnNodeDragStart&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnNodeDragging">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeDragging</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeDragging</b>Event triggered when the Node is dragging in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeDragging </b></para>
+            <para>event Node is dragging in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeDragging  = &quot;ClientSideOnNodeDragging&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnNodeDragEnd">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeDragEnd</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeDragEnd</b>Event triggered when the drag operation on the Node is completed in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeDragEnd </b></para>
+            <para>event drag operation on the Node is completed in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeDragEnd  = &quot;ClientSideOnNodeDragEnd&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnNodeResizing">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeResizing</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeResizing</b>Event triggered when the resize operation is being performed in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeResizing </b></para>
+            <para>event when the resize operation is being performed in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeResizing  = &quot;ClientSideOnNodeResizing&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnNodeResized">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnNodeResized</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnNodeResized</b>Event triggered after the Node is resized in the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnNodeResized </b></para>
+            <para>after the Node is resized in the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnNodeResized  = &quot;ClientSideOnNodeResized&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnConnectorDeleting">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDeleting</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDeleting</b>Event triggered before a LineConnector is deleted from the diagram control.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDeleting </b></para>
+            <para>before a LineConnector is deleted from the diagram control.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDeleting  = &quot;ClientSideOnConnectorDeleting&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnConnectorDeleted">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDeleted</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDeleted</b>Event triggered when a LineConnector is deleted from the diagram page.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDeleted </b></para>
+            <para>when a LineConnector is deleted from the diagram page.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDeleted  = &quot;ClientSideOnConnectorDeleted&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnConnectorDragStart">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDragStart</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDragStart</b>Event triggered when either end of the Connector is dragged
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDragStart </b></para>
+            <para>when either end of the Connector is dragged</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDragStart  = &quot;ClientSideOnConnectorDragStart&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnConnectorDragging">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDragging</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDragging</b>Event triggered when either end of the Connector is dragging
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDragging </b></para>
+            <para> when either end of the Connector is dragging</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDragging  = &quot;ClientSideOnConnectorDragging&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnConnectorDragEnd">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDragEnd</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDragEnd</b>Event triggered when the drag operation is completed.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDragEnd </b></para>
+            <para>when the drag operation is completed.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDragEnd  = &quot;ClientSideOnConnectorDragEnd&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnHeadNodeChanged">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnHeadNodeChanged</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnHeadNodeChanged</b>Event triggered when the HeadNode of the Connector is changed.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnHeadNodeChanged </b></para>
+            <para>when the HeadNode of the Connector is changed.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnHeadNodeChanged  = &quot;ClientSideOnHeadNodeChanged&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnTailNodeChanged">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnTailNodeChanged</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnTailNodeChanged</b>Event triggered when the TailNode of the Connector is changed.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnTailNodeChanged </b></para>
+            <para>when the TailNode of the Connector is changed.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnTailNodeChanged  = &quot;ClientSideOnTailNodeChanged&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.ClientSideOnConnectorDrop">
+            <summary>
+            Gets or sets the client side event <b>ClientSideOnConnectorDrop</b>
+            </summary>
+            <remarks>
+            <b>ClientSideOnConnectorDrop</b>Event triggered when the Connector is dropped on a page.
+            <para></para>
+            <para> The following code example demonstrates how to use the
+            <b>ClientSideOnConnectorDrop </b></para>
+            <para>when the Connector is dropped on a page.</para>
+            <para>    </para>
+            </remarks>
+            <example>
+            <b>[Controllers]</b>
+            <para></para>
+            <para>DiagramPropertiesModel model = new DiagramPropertiesModel(); </para>
+            <para>model.ClientSideOnConnectorDrop  = &quot;ClientSideOnConnectorDrop&quot;</para>  
+            </example>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramPropertiesModel.Edges">
+            <summary>
+            Gets the collection of all outgoing edges, those for which this node
+            is the source.
+            </summary>
+            <value>The OutEdges</value>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.Diagram.ContextMenu">
+            <summary>
+            This method used to render ContextMenu for the selected node or connector in order to change the z-index value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.Node.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Diagram.Node"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.State">
+            <summary>
+            Gets or sets the state of the node in case of cycle detection.
+            </summary>
+            <value>The state of the node. (0-->non-visited; 1-->Visited and InProgress; 2-->Done)</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.CanConnect">
+            <summary>
+            Gets or sets a value indicating whether this node can be connected to the other specified node in case of hierarchical-tree layout.
+            </summary>
+            <value>
+            <c>true</c> if can connect; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.Rank">
+            <summary>
+            Gets or sets the Rank to which the node belongs to.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.Parents">
+             <summary>
+             Gets or sets the parent nodes  based on the connections in a hierarchical layout.
+             </summary>
+            
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.HChildren">
+            <summary>
+            Gets or sets the child nodes  based on the connections in a hierarchical layout.
+            </summary>
+            
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.InEdges">
+            <summary>
+            Gets the collection of all incoming edges, those for which this node
+            is the target.
+            </summary>
+            <value>The In Edges .</value>
+            
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.OutEdges">
+            <summary>
+            Gets the collection of all outgoing edges, those for which this node
+            is the source.
+            </summary>
+            <value>The OutEdges</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.Edges">
+            <summary>
+            Gets the collection of all outgoing edges, those for which this node
+            is the source.
+            </summary>
+            <value>The Edges</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.Row">
+            <summary>
+            Gets or sets the row number.
+            </summary>
+            <value>The row number.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.Column">
+            <summary>
+            Gets or sets the column number.
+            </summary>
+            <value>The column number.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.Node.ParentEdge">
+            <summary>
+            Gets or sets the edge between this node and its parent node in a tree
+            structure.
+            </summary>
+            <value>The Parent edge</value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.Mvc.Diagram.DiagramSymbolPaletteCustomizer" -->
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramAction.DiagramObject">
+            <summary>
+            Gets or sets MvcDiagram Object
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramAction.DiagramActionResultBase">
+            <summary>
+            Gets or sets MvcDiagram Object
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramAction.DiagramModel">
+            <summary>
+            Gets the Diagram Model object
+            </summary>
+            <remarks>
+            DiagramModel Object contains all properties and events of the Diagram control.
+            </remarks>
+        </member>
+        <member name="F:Syncfusion.Mvc.Diagram.DiagramActionResultBase.clientObject">
+            <summary>
+            client object holds the all neccessary properties
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Diagram.DiagramActionResultBase.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            All the values from call back are accessed in this method. All the Operations
+            request performed from here.
+            </summary>
+            <remarks>
+            Asyncronous requests from the client side is handled here.
+            <para></para>
+            <para>Required operations are performed according to the request.</para>
+            </remarks>
+            <param name="context">context encapsulates the information about Http
+            Request</param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.Mvc.Diagram.DiagramActionResultBase.PersistEssentialsAtPost" -->
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramActionResultBase.RequestArgs">
+            <summary>
+            Gets or sets the values related with the current request
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramActionResultBase.DiagramObject">
+            <summary>
+            Gets or sets MvcDiagram Object
+            </summary>       
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramActionResultBase.DiagramModel">
+            <summary>
+            Gets the Diagram Model object
+            </summary>
+            <remarks>
+            DiagramModel Object contains all properties and events of the Diagram control.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.Mvc.Diagram.DiagramActionResultBase.DiagramAction">
+            <summary>
+            Gets the DiagramAction object
+            </summary>
+        </member>
+    </members>
+</doc>

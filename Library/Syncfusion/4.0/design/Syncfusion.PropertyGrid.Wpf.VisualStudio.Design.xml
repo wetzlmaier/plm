@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.PropertyGrid.Wpf.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridInitializer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="!:ColorEditorInitializer"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridAdornerProvider">
+            <summary>
+            Class represents the Adorner
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridAdornerProvider.CreateSmartTag(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Creates the smart tag.
+            </summary>
+            <param name="item">The item.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridSmartTag">
+            <summary>
+            Interaction logic for PropertyGridSmartTag.xaml
+            </summary>
+            <summary>
+            PropertyGridSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridSmartTag.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridSmartTag"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridSmartTag.OnApplyTemplate">
+            <summary>
+            When overridden in a derived class, is invoked whenever application code or internal processes call <see cref="M:System.Windows.FrameworkElement.ApplyTemplate"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.PropertyGrid.WPF.VisualStudio.Design.PropertyGridSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

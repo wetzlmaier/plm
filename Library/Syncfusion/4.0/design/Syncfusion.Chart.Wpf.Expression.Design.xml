@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Chart.Wpf.Expression.Design</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Chart.Wpf.Expression.Design.ChartInitializer.InitializeDefaults(Microsoft.Windows.Design.Model.ModelItem)">
+            <summary>
+            Initializes default values for the specified item.
+            </summary>
+            <param name="item">The item to initialize. This should not be null.</param>
+            <exception cref="T:System.ArgumentNullException">
+            	<paramref name="item"/> is null.
+            </exception>
+        </member>
+        <member name="T:Syncfusion.Chart.Wpf.Expression.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Chart.Wpf.Expression.Design.EditorResources">
+            <summary>
+            EditorResources
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Chart.Wpf.Expression.Design.EditorResources.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Chart.Wpf.Expression.Design.ChartAreaSmartTag">
+            <summary>
+            Interaction logic for ChartSmartTag.xaml
+            </summary>
+            <summary>
+            ChartAreaSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Chart.Wpf.Expression.Design.ChartAreaSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Chart.Wpf.Expression.Design.ChartLegendSmartTag">
+            <summary>
+            Interaction logic for ChartSmartTag.xaml
+            </summary>
+            <summary>
+            ChartLegendSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Chart.Wpf.Expression.Design.ChartLegendSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Chart.Wpf.Expression.Design.ChartSmartTag">
+            <summary>
+            Interaction logic for ChartSmartTag.xaml
+            </summary>
+            <summary>
+            ChartSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Chart.Wpf.Expression.Design.ChartSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>

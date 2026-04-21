@@ -1,0 +1,2589 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Mobile.Chart.MVC</name>
+    </assembly>
+    <members>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxesBuilder.#ctor(Syncfusion.Mobile.Chart.MVC.ChartModel)">
+            <summary>
+            Initializes the ChartModel.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.#ctor(Syncfusion.Mobile.Chart.MVC.Axis)">
+            <summary>
+            Initializes the Axis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.Orientation(Syncfusion.Mobile.Chart.MVC.Orientation)">
+            <summary>      
+            Sets the Orientation of the Chart Control.
+            </summary>
+            <param name="Orientation">The Axis Orientation of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        }).Axes(axes => {
+                    axes.PrimaryX(xaxis =>
+                    {
+                       xaxis.Title("Year").Orientation(Orientation.Veritical);
+                   });
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.MinorGridLines(System.Action{Syncfusion.Mobile.Chart.MVC.GridLinesBuilder})">
+            <summary>      
+            Sets the MinorGridLines of the Chart Control.
+            </summary>
+            <param name="MinorGridLines">The MinorGridLines of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>
+                 {
+                  xaxis.MinorGridLines(axz => {
+                   axz.LineWidth(20);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.MinorTicksPerInterval(System.Int32)">
+            <summary>      
+            Sets the MinorTicksPerInterval of the Chart Control.
+            </summary>
+            <param name="MinorTicksPerInterval">The MinorTicksPerInterval of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                .MinorTicksPerInterval(3)  
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.MajorGridLines(System.Action{Syncfusion.Mobile.Chart.MVC.GridLinesBuilder})">
+            <summary>      
+            Sets the MajorGridLines of the Chart Control.
+            </summary>
+            <param name="MajorGridLines">The MajorGridLines of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>
+                 {
+                  xaxis.MajorGridLines(axz => {
+                   axz.LineWidth(20);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>       
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.LineType(System.Action{Syncfusion.Mobile.Chart.MVC.AxisLineInfoBuilder})">
+            <summary>      
+            Sets the LineType of the Chart Control.
+            </summary>
+            <param name="LineType">The LineType of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        
+                         xaxis.LineType(line => { line.Color(Color.AliceBlue); });  })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>       
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.Title(System.String)">
+            <summary>      
+            Sets the LineType of the Chart Control.
+            </summary>
+            <param name="LineType">The LineType of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.Title("Amount");        
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>       
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.Font(Syncfusion.Mobile.Chart.MVC.ChartFont)">
+            <summary>      
+            Sets the Font of the Chart Control.
+            </summary>
+            <param name="Font">The Font of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.Font(new ChartFont("Arial", "20px", ChartFontStyle.Bold))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>              
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.TitleColor(System.Drawing.Color)">
+            <summary>      
+            Sets the TitleColor of the Chart Control.
+            </summary>
+            <param name="TitleColor">The TitleColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        
+                         xaxis.TitleColor(Color.AliceBlue);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.ForeColor(System.Drawing.Color)">
+            <summary>      
+            Sets the ForeColor of the Chart Control.
+            </summary>
+            <param name="forecolor">The ForeColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.ForeColor(Color.AliceBlue);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>         
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.DesiredIntervals(System.Int32)">
+            <summary>      
+            Sets the DesiredIntervals of the Chart Control.
+            </summary>
+            <param name="desiredintervals">The DesiredIntervals of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.DesiredIntervals(3);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>                 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.Range(Syncfusion.Mobile.Chart.MVC.MinMaxInfo)">
+            <summary>      
+            Sets the Range of the Chart Control.
+            </summary>
+            <param name="range">The Range of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.Range(new MinMaxInfo() { Start = 1990, End = 2003, Interval = 3 });
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>                 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.RangeType(Syncfusion.Mobile.Chart.MVC.RangeType)">
+            <summary>      
+            Sets the RangeType of the Chart Control.
+            </summary>
+            <param name="RangeType">The RangeType of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.RangeType(RangeType.Set);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>                 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.ValueType(Syncfusion.Mobile.Chart.MVC.ChartAxisValueType)">
+            <summary>      
+            Sets the ValueType of the Chart Control.
+            </summary>
+            <param name="ValueType">The ValueType of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.ValueType(ChartAxisValueType.Double);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>                        
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisBuilder.DateFormat(System.String)">
+            <summary>      
+            Sets the DateFormat of the Chart Control.
+            </summary>
+            <param name="ValueType">The DateFormat of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    axes.PrimaryX(xaxis =>  {        xaxis.DateFormat("dd/mm/yy");
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>                        
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Legend(System.Action{Syncfusion.Mobile.Chart.MVC.LegendBuilder})">
+            <summary>      
+            Sets the Orientation of the Chart Control.
+            </summary>
+            <param name="Orientation">The Axis Orientation of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .Legend(legend => legend.Visible(true))
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.TextAlignment(System.Drawing.StringAlignment)">
+            <summary>      
+            Sets the TextAlignment of the Chart Control.
+            </summary>
+            <param name="TextAlignment">The TextAlignment of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .TextAlignment(StringAlignment.Center)
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.ClientSideEvents(System.Action{Syncfusion.Mobile.Chart.MVC.ClientSideEventsBuilder})">
+            <summary>      
+            Sets the ClientSideEvents of the Chart Control.
+            </summary>
+            <param name="ClientSideEvents">The ClientSideEvents of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .ClientSideEvents(evnts=>{});
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.ChartAreaBorder(System.Action{Syncfusion.Mobile.Chart.MVC.ChartAreaBorderBuilder})">
+            <summary>      
+            Sets the ChartAreaBorder of the Chart Control.
+            </summary>
+            <param name="ChartAreaBorder">The ChartAreaBorder of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .ChartAreaBorder(border => border.Visible(false)).TextColor(Color.White)
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Axes(System.Action{Syncfusion.Mobile.Chart.MVC.AxesBuilder})">
+            <summary>      
+            Sets the Axes of the Chart Control.
+            </summary>
+            <param name="Axes">The Axes of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        Axes(axes => {                  axes.PrimaryX(xaxis => });
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.LegendPosition(Syncfusion.Mobile.Chart.MVC.DockPosition)">
+            <summary>      
+            Sets the LegendPosition of the Chart Control.
+            </summary>
+            <param name="LegendPosition">The LegendPosition of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .LegendPosition(DockPosition.Top);
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.LegendAlignment(System.Drawing.StringAlignment)">
+            <summary>      
+            Sets the LegendAlignment of the Chart Control.
+            </summary>
+            <param name="Axes">The LegendAlignment of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .LegendAlignment(StringAlignment.Near);
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Series(System.Action{Syncfusion.Mobile.Chart.MVC.ISeriesCollectionBuilder})">
+            <summary>      
+            Sets the Series of the Chart Control.
+            </summary>
+            <param name="Series">The Series of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                        .Series(series =>  { series.Add().BindTo(bindto => {
+                         bindto.XName("EmployeeID").YNames(new string[] { "Rating" }).DataSource((IEnumerable)ViewData["data"]);
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Margin(Syncfusion.Mobile.Chart.MVC.MarginInfo)">
+            <summary>      
+            Sets the Margin of the Chart Control.
+            </summary>
+            <param name="Margin">The Margin of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .Margin(new MarginInfo() { Left = 0 })
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Size(System.Drawing.Size)">
+            <summary>      
+            Sets the Size of the Chart Control.
+            </summary>
+            <param name="Size">The Size of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .Size(new System.Drawing.Size(700,500))
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Text(System.String)">
+            <summary>      
+            Sets the Text of the Chart Control.
+            </summary>
+            <param name="Text">The Text of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .Text("add")
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.ElementSpacing(System.Double)">
+            <summary>      
+            Sets the ElementSpacing of the Chart Control.
+            </summary>
+            <param name="ElementSpacing">The ElementSpacing of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .ElementSpacing(1.3)
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.TextColor(System.Drawing.Color)">
+            <summary>      
+            Sets the TextColor of the Chart Control.
+            </summary>
+            <param name="TextColor">The TextColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .TextColor(Color.Blue)
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Font(Syncfusion.Mobile.Chart.MVC.ChartFont)">
+            <summary>      
+            Sets the Font of the Chart Control.
+            </summary>
+            <param name="Font">The Font of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .Font(new ChartFont("Arial", "20px", ChartFontStyle.Bold))
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.CalcRegion(System.Boolean)">
+            <summary>      
+            Sets the CalcRegion of the Chart Control.
+            </summary>
+            <param name="CalcRegion">The CalcRegion of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .CalcRegion(true)
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.ShowToolTip(System.Boolean)">
+            <summary>      
+            Sets the ShowToolTip of the Chart Control.
+            </summary>
+            <param name="ShowToolTip">The ShowToolTip of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .ShowToolTip(true)
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.ActionMapperUrl(System.Action{Syncfusion.Mobile.Chart.MVC.ActionBuilder})">
+            <summary>      
+            Sets the ActionMapperUrl of the Chart Control.
+            </summary>
+            <param name="ActionMapperUrl">The ActionMapperUrl of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .ActionMapperUrl("Mapper")
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.BackInterior(Syncfusion.Mobile.Chart.MVC.GradientInfo)">
+            <summary>      
+            Sets the BackInterior of the Chart Control.
+            </summary>
+            <param name="BackInterior">The BackInterior of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .BackInterior(new GradientInfo(new ColorInfo(Color.White)))));
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.BackGroundImageUrl(System.String)">
+            <summary>      
+            Sets the BackGroundImageUrl of the Chart Control.
+            </summary>
+            <param name="BackGroundImageUrl">The BackGroundImageUrl of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                  .BackGroundImageUrl("~Content/images.png")
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartBuilder.Render">
+            <summary>
+            Renders raw HTML as <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            void
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.DataBindBuilder.#ctor(Syncfusion.Mobile.Chart.MVC.Series)">
+            <summary>      
+            Sets the Series of the Chart Control.
+            </summary>
+            <param name="Series">The Series of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Series(series =>              {
+                     series.Add().Name("John").Type(SeriesType.Spline).Points(p => {
+                         p.Add(new DateTime(2010,1,1), 400);                  })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.DataBindBuilder.XName(System.String)">
+            <summary>      
+            Sets the XName of the Chart Control.
+            </summary>
+            <param name="XName">The XName of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Series(series =>              {
+                     series.Add().BindTo(bindto =>  {
+                         bindto.XName("Date");  })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.DataBindBuilder.YNames(System.String[])">
+            <summary>      
+            Sets the XName of the Chart Control.
+            </summary>
+            <param name="XName">The XName of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Series(series =>              {
+                     series.Add().BindTo(bindto =>  {
+                         bindto.YNames(new string[] { "YValue" }); })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.DataBindBuilder.DataSource(System.Collections.IEnumerable)">
+            <summary>      
+            Sets the DataSource of the Chart Control.
+            </summary>
+            <param name="DataSource">The DataSource of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Series(series =>              {
+                     series.Add().BindTo(bindto =>  {
+                         bindto.DataSource((IEnumerable)ViewData["data"]); })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.GridLinesBuilder.Color(System.Drawing.Color)">
+            <summary>      
+            Sets the Color of the Chart Control.
+            </summary>
+            <param name="Color">The Color of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.MajorGridLines( maj => maj.Color(Color.AntiqueWhite))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.GridLinesBuilder.LineWidth(System.Double)">
+            <summary>      
+            Sets the LineWidth of the Chart Control.
+            </summary>
+            <param name="LineWidth">The LineWidth of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.MajorGridLines( maj => maj.LineWidth(23)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.GridLinesBuilder.Visible(System.Boolean)">
+            <summary>      
+            Sets the Visible of the Chart Control.
+            </summary>
+            <param name="Visible">The Visible of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.MajorGridLines( maj => maj.Visible(true)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.GridLinesBuilder.Ticks(System.Action{Syncfusion.Mobile.Chart.MVC.TicksBuilder})">
+            <summary>      
+            Sets the Visible of the Chart Control.
+            </summary>
+            <param name="Visible">The Visible of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis. xaxis.Title("Month").MajorGridLines( maj => maj.Visible(false).Ticks(tic=>{
+                             tic.Color(Color.AntiqueWhite);   })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisLineInfoBuilder.Width(System.Double)">
+            <summary>      
+            Sets the Width of the Chart Control.
+            </summary>
+            <param name="Width">The Width of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.LineType(line => line.Width(12)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.AxisLineInfoBuilder.Color(System.Drawing.Color)">
+            <summary>      
+            Sets the Color of the Chart Control.
+            </summary>
+            <param name="Color">The Color of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.LineType(line => line.Color(Color.AntiqueWhite)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.TicksBuilder.Visible(System.Boolean)">
+            <summary>      
+            Sets the Visible of the Chart Control.
+            </summary>
+            <param name="Visible">The Visible of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.MajorGridLines( maj => maj.Visible(false));  
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.TicksBuilder.LineWidth(System.Double)">
+            <summary>      
+            Sets the LineWidth of the Chart Control.
+            </summary>
+            <param name="LineWidth">The LineWidth of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")     
+                    .Axes(                 
+                    xaxis.MajorGridLines( maj => maj.LineWidth(12));  
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.TicksBuilder.Size(System.Int32)">
+            <summary>      
+            Sets the Size of the Chart Control.
+            </summary>
+            <param name="Size">The Size of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.MajorGridLines( maj => maj.LineWidth(12)); 
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.TicksBuilder.Color(System.Drawing.Color)">
+            <summary>      
+            Sets the Color of the Chart Control.
+            </summary>
+            <param name="Color">The Color of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Axes(                 
+                    xaxis.LineType(line => line.Color(Color.AntiqueWhite)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.Visible(System.Boolean)">
+            <summary>      
+            Sets the Visible of the Chart Control.
+            </summary>
+            <param name="Visible">The Visible of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.Visible(true))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.Shape(Syncfusion.Mobile.Chart.MVC.LegendShape)">
+            <summary>      
+            Sets the Shape of the Chart Control.
+            </summary>
+            <param name="Shape">The Shape of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.Shape(LegendShape.Triangle))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.TextColor(System.Drawing.Color)">
+            <summary>      
+            Sets the TextColor of the Chart Control.
+            </summary>
+            <param name="TextColor">The TextColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.TextColor(Color.Black))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.ItemPadding(System.Double)">
+            <summary>      
+            Sets the ItemPadding of the Chart Control.
+            </summary>
+            <param name="ItemPadding">The ItemPadding of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.ItemPadding(12))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.ShapeSize(System.Drawing.Size)">
+            <summary>      
+            Sets the ShapeSize of the Chart Control.
+            </summary>
+            <param name="ShapeSize">The ShapeSize of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.ShapeSize(12))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.Style(System.Action{Syncfusion.Mobile.Chart.MVC.StyleBuilder})">
+            <summary>      
+            Sets the Style of the Chart Control.
+            </summary>
+            <param name="Style">The Style of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.Style(style => style.Interior(new GradientInfo(new Syncfusion.Mobile.Shared.MVC.ColorInfo(Color.White)))))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.LegendBuilder.OuterBorder(System.Action{Syncfusion.Mobile.Chart.MVC.BorderBuilder})">
+            <summary>      
+            Sets the OuterBorder of the Chart Control.
+            </summary>
+            <param name="OuterBorder">The OuterBorder of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Legend(legend => legend.OuterBorder(bor=>{bor.Color(Color.Beige))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.#ctor(Syncfusion.Mobile.Chart.MVC.Series)">
+            <summary>      
+            Sets the Series of the Chart Control.
+            </summary>
+            <param name="Series">The Series of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     series.Add().Name("John").Type(SeriesType.Spline)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Symbol(System.Action{Syncfusion.Mobile.Chart.MVC.SymbolBuilder})">
+            <summary>      
+            Sets the Symbol of the Chart Control.
+            </summary>
+            <param name="Symbol">The Symbol of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     series.Symbol(symbol => symbol.Visible(true)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Style(System.Action{Syncfusion.Mobile.Chart.MVC.StyleBuilder})">
+            <summary>      
+            Sets the Style of the Chart Control.
+            </summary>
+            <param name="Style">The Style of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     series.Style(style =>  { style.Border(border => border.Width(3)).Opacity(0.8f); })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     series.Add().Style(style =>  { style.Border(border => border.Width(3)).Opacity(0.8f); })
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(Syncfusion.Mobile.Chart.MVC.Point)">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(1, 75);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(System.DateTime,System.Double)">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(DateTime.Now, 75);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(System.DateTime,System.Double[])">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(DateTime.Now, 75);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(System.Double,System.DateTime)">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(2.3,DateTime.Now);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(System.Double,System.Double)">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(1.5,3.4);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(System.Double,System.DateTime[])">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(2.3, DateTime.Now);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Add(System.Double,System.Double[])">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The Add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Add(2.3, double[] { 2.3,4.9});
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Clear">
+            <summary>      
+            Sets the Clear of the Chart Control.
+            </summary>
+            <param name="Clear">The Clear of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Clear()
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.RemoveAt(System.Int32)">
+            <summary>      
+            Sets the RemoveAt of the Chart Control.
+            </summary>
+            <param name="RemoveAt">The RemoveAt of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.RemoveAt(2)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.X(System.Double)">
+            <summary>      
+            Sets the X of the Chart Control.
+            </summary>
+            <param name="X">The X of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.X(23)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.YValues(System.Double[])">
+            <summary>      
+            Sets the YValues of the Chart Control.
+            </summary>
+            <param name="YValues">The YValues of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.YValues(double[] {2.3,4.5});
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Visible(System.Boolean)">
+            <summary>      
+            Sets the Visible of the Chart Control.
+            </summary>
+            <param name="Visible">The Visible of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Visible(true)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Text(System.String)">
+            <summary>      
+            Sets the Text of the Chart Control.
+            </summary>
+            <param name="Text">The Text of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Text("txt")
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointBuilder.Format(System.String)">
+            <summary>      
+            Sets the Format of the Chart Control.
+            </summary>
+            <param name="Format">The Format of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")                      
+                    .Series(series =>             {
+                     .Series(series =>{   series.Add().Name("Series 1").Type(SeriesType.Column).Points(p =>  {
+                         p.Format("Tooltip")
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.DisplayText(System.Boolean)">
+            <summary>      
+            Sets the DisplayText of the Chart Control.
+            </summary>
+            <param name="DisplayText">The DisplayText of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .DisplayText(false)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.TextAlignment(System.Drawing.StringAlignment)">
+            <summary>      
+            Sets the TextAlignment of the Chart Control.
+            </summary>
+            <param name="TextAlignment">The TextAlignment of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .TextAlignment(StringAlignment.Near)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.TextPosition(Syncfusion.Mobile.Chart.MVC.TextPosition)">
+            <summary>      
+            Sets the TextPosition of the Chart Control.
+            </summary>
+            <param name="TextPosition">The TextPosition of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .TextPosition(TextPosition.Top)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.TextColor(System.Drawing.Color)">
+            <summary>      
+            Sets the TextColor of the Chart Control.
+            </summary>
+            <param name="TextColor">The TextColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .TextColor(Color.Black)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Visible(System.Boolean)">
+            <summary>      
+            Sets the TextColor of the Chart Control.
+            </summary>
+            <param name="TextColor">The TextColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .Visible(true)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Points(System.Action{Syncfusion.Mobile.Chart.MVC.IPointsCollectionBuilder})">
+            <summary>      
+            Sets the TextColor of the Chart Control.
+            </summary>
+            <param name="TextColor">The TextColor of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .Points(p => {  p.Add(new DateTime(2010,1,1), 400);}
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Symbol(System.Action{Syncfusion.Mobile.Chart.MVC.SymbolBuilder})">
+            <summary>      
+            Sets the Symbol of the Chart Control.
+            </summary>
+            <param name="Symbol">The Symbol of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .Symbol(symbol => symbol.Visible(true).Shape(SymbolShape.Circle).
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Style(System.Action{Syncfusion.Mobile.Chart.MVC.StyleBuilder})">
+            <summary>      
+            Sets the Style of the Chart Control.
+            </summary>
+            <param name="Style">The Style of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .Style(style => style.Interior(new GradientInfo(new Syncfusion.Mobile.Shared.MVC.ColorInfo(Color.White))))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.BindTo(System.Action{Syncfusion.Mobile.Chart.MVC.DataBindBuilder})">
+            <summary>      
+            Sets the Style of the Chart Control.
+            </summary>
+            <param name="Style">The Style of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                     .Add().BindTo(bindto => { bindto.XName("Date")}
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.ExplodedAll(System.Boolean)">
+            <summary>      
+            Sets the ExplodedAll of the Chart Control.
+            </summary>
+            <param name="ExplodedAll">The ExplodedAll of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .ExplodedAll(true)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.ExplodedIndex(System.Int32)">
+            <summary>      
+            Sets the ExplodedIndex of the Chart Control.
+            </summary>
+            <param name="ExplodedIndex">The ExplodedIndex of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .ExplodedIndex(2)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.ExplosionOffset(System.Single)">
+            <summary>      
+            Sets the ExplosionOffset of the Chart Control.
+            </summary>
+            <param name="ExplosionOffset">The ExplosionOffset of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .ExplosionOffset(2.2)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Font(Syncfusion.Mobile.Chart.MVC.ChartFont)">
+            <summary>      
+            Sets the Font of the Chart Control.
+            </summary>
+            <param name="Font">The Font of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .Font(new ChartFont("Arial", "15px", ChartFontStyle.Bold))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.TextOffset(System.Single)">
+            <summary>      
+            Sets the TextOffset of the Chart Control.
+            </summary>
+            <param name="TextOffset">The TextOffset of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .TextOffset(2.5)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.ShowTicks(System.Boolean)">
+            <summary>      
+            Sets the ShowTicks of the Chart Control.
+            </summary>
+            <param name="ShowTicks">The ShowTicks of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .ShowTicks(true)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Type(Syncfusion.Mobile.Chart.MVC.SeriesType)">
+            <summary>      
+            Sets the Type of the Chart Control.
+            </summary>
+            <param name="Type">The Type of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .Type(SeriesType.Line)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.PointsTooltipTemplateID(System.String)">
+            <summary>      
+            Sets the PointsTooltipTemplateID of the Chart Control.
+            </summary>
+            <param name="PointsTooltipTemplateID">The PointsTooltipTemplateID of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .PointsTooltipTemplateID("tooltip")
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Name(System.String)">
+            <summary>      
+            Sets the Name of the Chart Control.
+            </summary>
+            <param name="Name">The Name of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .Name("tooltip")
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Add">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .Add()
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SeriesBuilder.Add(Syncfusion.Mobile.Chart.MVC.Series)">
+            <summary>      
+            Sets the Add of the Chart Control.
+            </summary>
+            <param name="Add">The add of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                   .Series(series =>  {}
+                    .Add()
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.#ctor(Syncfusion.Mobile.Chart.MVC.Style)">
+            <summary>      
+            Sets the StyleBuilder of the Chart Control.
+            </summary>
+            <param name="StyleBuilder">The StyleBuilder of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Border(border => border.Width(3)).Opacity(0.8f);})
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.LineCap(Syncfusion.Mobile.Chart.MVC.LineCap)">
+            <summary>      
+            Sets the LineCap of the Chart Control.
+            </summary>
+            <param name="LineCap">The LineCap of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.LineCap(LineCap.Butt)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.LineJoin(Syncfusion.Mobile.Chart.MVC.LineJoin)">
+            <summary>      
+            Sets the LineJoin of the Chart Control.
+            </summary>
+            <param name="LineJoin">The LineJoin of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.LineJoin(LineJoin.Round)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.Shadow(System.Action{Syncfusion.Mobile.Chart.MVC.ShadowBuilder})">
+            <summary>      
+            Sets the Shadow of the Chart Control.
+            </summary>
+            <param name="Shadow">The Shadow of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Shadow(shad=>{shad.Color(Color.Beige);});
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.Opacity(System.Single)">
+            <summary>      
+            Sets the Opacity of the Chart Control.
+            </summary>
+            <param name="Opacity">The Opacity of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Opacity(1.2);
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>   
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.Border(System.Action{Syncfusion.Mobile.Chart.MVC.BorderBuilder})">
+            <summary>      
+            Sets the Border of the Chart Control.
+            </summary>
+            <param name="Border">The Border of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Border(bord =>{bord.Color(Color.Beige);}) ;
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.StyleBuilder.Interior(Syncfusion.Mobile.Chart.MVC.GradientInfo)">
+            <summary>      
+            Sets the Interior of the Chart Control.
+            </summary>
+            <param name="Interior">The Interior of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Interior(new GradientInfo(new ColorInfo(Color.White)))));
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>  
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.BorderBuilder.#ctor(Syncfusion.Mobile.Chart.MVC.Border)">
+            <summary>      
+            Sets the border of the Chart Control.
+            </summary>
+            <param name="border">The border of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Border(border => border.Width(3));
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.BorderBuilder.Width(System.Int32)">
+            <summary>      
+            Sets the Width of the Chart Control.
+            </summary>
+            <param name="Width">The Width of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Border(border => border.Width(3));
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.BorderBuilder.Color(System.Drawing.Color)">
+            <summary>      
+            Sets the Color of the Chart Control.
+            </summary>
+            <param name="Color">The Color of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Style(style =>  {
+                         style.Border(border => border.Color(Color.Black));
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SymbolBuilder.Visible(System.Boolean)">
+            <summary>      
+            Sets the Visible of the Chart Control.
+            </summary>
+            <param name="Visible">The Visible of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Symbol(symbol => symbol.Visible(true))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>            
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SymbolBuilder.ImageUrl(System.String)">
+            <summary>      
+            Sets the ImageUrl of the Chart Control.
+            </summary>
+            <param name="ImageUrl">The ImageUrl of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Symbol(symbol => symbol.ImageUrl("~Content/Image.png"))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>     
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SymbolBuilder.Shape(Syncfusion.Mobile.Chart.MVC.SymbolShape)">
+            <summary>      
+            Sets the Shape of the Chart Control.
+            </summary>
+            <param name="Shape">The Shape of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Symbol(symbol => symbol.Shape(SymbolShape.None)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SymbolBuilder.Size(System.Drawing.Size)">
+            <summary>      
+            Sets the Size of the Chart Control.
+            </summary>
+            <param name="Size">The Size of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Symbol(symbol => symbol.Size(12)
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns>    
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.SymbolBuilder.Style(System.Action{Syncfusion.Mobile.Chart.MVC.StyleBuilder})">
+            <summary>      
+            Sets the Style of the Chart Control.
+            </summary>
+            <param name="Size">The Style of the control.</param>
+            /// <example>
+            <code lang="CS">
+             &lt;%= Html.MobSyncfusion().Chart("Chart")
+                    .Symbol(symbol => symbol.Style(style => style.Interior(new GradientInfo(new Syncfusion.Mobile.Shared.MVC.ColorInfo(Color.White))))
+             });         
+            %&gt;
+            </code>
+            </example>
+            <returns></returns> 
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.AxisLineInfo.Width">
+            <summary>
+            gets or sets width 
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.AxisLineInfo.Color">
+            <summary>
+            gets or sets Color
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.Orientation">
+            <summary>
+            gets or sets Orientation
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.LineType">
+            <summary>
+            gets or sets LineType
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.MinorGridLines">
+            <summary>
+            gets or sets MinorGridLines
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.MinorTicksPerInterval">
+            <summary> sets MinorTicksPerInterval
+            gets or
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.MajorGridLines">
+            <summary>
+            gets or sets MajorGridLines
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.Title">
+            <summary>
+            gets or sets Tilte
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.TitleColor">
+            <summary>
+            gets or sets TitleColor
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.ForeColor">
+            <summary>
+            gets or sets ForeColor
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.Font">
+            <summary>
+            gets or sets font
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.DesiredIntervals">
+            <summary>
+            gets or sets DesiredIntervals
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.Range">
+            <summary>
+            gets or sets Range
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.RangeType">
+            <summary>
+            gets or sets RangeType
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.ValueType">
+            <summary>
+            gets or sets ValueType
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Axis.DateFormat">
+            <summary>
+            gets or sets DateFormat
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.Chart.RegisterResources">
+            <summary>
+            Adds the elements in script descriptor.
+            </summary>
+            <param name="descriptor">The descriptor.</param>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Legend">
+            <summary>
+            gets or sets legend
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Axes">
+            <summary>
+            gets or sets Axes
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.LegendPosition">
+            <summary>
+            gets or sets LegendPosition
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.TextAlignment">
+            <summary>
+            gets or sets TextAlignment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.LegendAlignment">
+            <summary>
+            gets or sets LegendAlignment
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Series">
+            <summary>
+            gets or sets Series
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Margin">
+            <summary>
+            gets or sets Margin
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Size">
+            <summary>
+            gets or sets Size
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Text">
+            <summary>
+            gets or sets Text
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.ElementSpacing">
+            <summary>
+            gets or sets ElementSpacing
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.TextColor">
+            <summary>
+            gets or sets TextColor
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.Font">
+            <summary>
+            gets or sets Font
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.ActionMapperUrl">
+            <summary>
+            gets or sets ActionMapperUrl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.BackInterior">
+            <summary>
+            gets or sets BackInterior
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.BackGroundImageUrl">
+            <summary>
+            gets or sets BackGroundImageUrl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.ShowToolTip">
+            <summary>
+            gets or sets ShowToolTip
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.CalcRegion">
+            <summary>
+            gets or sets CalcRegion
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.ClientSideEvents">
+            <summary>
+            gets or sets ClientSideEvents
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartModel.ChartAreaBorder">
+            <summary>
+            gets or sets ChartAreaBorder
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnLoad">
+            <summary>
+            gets or sets OnLoad
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnPreRender">
+            <summary>
+            gets or sets OnPreRender
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnActionBegin">
+            <summary>
+            gets or sets OnActionBegin
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnActionSuccess">
+            <summary>
+            gets or sets OnActionSuccess
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnActionFailure">
+            <summary>
+            gets or sets OnActionFailure
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnActionComplete">
+            <summary>
+            gets or sets OnActionComplete
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnAxesRangeCalculate">
+            <summary>
+            gets or sets OnAxesRangeCalculate
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnLengendBoundsCalculate">
+            <summary>
+            gets or sets OnLengendBoundsCalculate
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnChartAreaBoundsCalculate">
+            <summary>
+            gets or sets OnChartAreaBoundsCalculate
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnLegendItemRendering">
+            <summary>
+            gets or sets OnLegendItemRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnTitleRendering">
+            <summary>
+            gets or sets OnTitleRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnAxesTitleRendering">
+            <summary>
+            gets or sets OnAxesTitleRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnAxesGridLineRendering">
+            <summary>
+            gets or sets OnAxesGridLineRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnAxesLabelsInitialize">
+            <summary>
+            gets or sets OnAxesLabelsInitialize
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnAxesLabelRendering">
+            <summary>
+            gets or sets OnAxesLabelRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnSeriesRendering">
+            <summary>
+            gets or sets OnSeriesRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnSymbolRendering">
+            <summary>
+            gets or sets OnSymbolRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnDisplayTextRendering">
+            <summary>
+            gets or sets OnDisplayTextRendering
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnPointRegionClick">
+            <summary>
+            gets or sets OnPointRegionClick
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnRenderComplete">
+            <summary>
+            gets or sets OnRenderComplete
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ClientSideEvents.OnPointRegionMouseMove">
+            <summary>
+            gets or sets OnPointRegionMouseMove
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.MVCChartExtension.Chart(Syncfusion.Mobile.Shared.MVC.ComponentFactory,System.String,Syncfusion.Mobile.Chart.MVC.ChartModel)">
+            <summary>
+            <para>Chart helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="name">Used to get the ID of the control</param>
+            <param name="model">Instance of ChartModel containg all the properties and events</param> 
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.MVCChartExtension.Chart(Syncfusion.Mobile.Shared.MVC.ComponentFactory,System.String,Syncfusion.Mobile.Chart.MVC.ChartModel,System.Object)">
+            <summary>
+            <para>Chart helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="name">Used to get the ID of the control</param>
+            <param name="model">Instance of ChartModel containg all the properties and events</param> 
+            <param name="htmlAttributes">Html attributes can be applied for this control</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.MVCChartExtension.Chart(Syncfusion.Mobile.Shared.MVC.ComponentFactory,System.String,Syncfusion.Mobile.Chart.MVC.ChartModel,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            <para>Chart helper method</para>
+            </summary>        
+            <param name="factory">Specifies Syncfusion helper</param>
+            <param name="name">Used to get the ID of the control</param>
+            <param name="model">Instance of ChartModel containg all the properties and events</param> 
+            <param name="htmlAttributes">Html attributes can be applied for this control</param>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartAreaBorder.Color">
+            <summary>
+            gets or sets Color
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartAreaBorder.Visible">
+            <summary>
+            gets or sets Visible
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartAreaBorder.Width">
+            <summary>
+            gets or sets Width
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.GridLines.Color">
+            <summary>
+            gets or sets Color
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.GridLines.LineWidth">
+            <summary>
+            gets or sets LineWidth
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.GridLines.Visible">
+            <summary>
+            gets or sets Visible
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.GridLines.Ticks">
+            <summary>
+            gets or sets Ticks
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Ticks.Visible">
+            <summary>
+            gets or sets Visible
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Ticks.LineWidth">
+            <summary>
+            gets or sets LineWidth
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Ticks.Size">
+            <summary>
+            gets or sets Size
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Ticks.Color">
+            <summary>
+            gets or sets Color
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.TextColor">
+            <summary>
+            gets or sets TextColor
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.Visible">
+            <summary>
+            gets or sets Visible
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.Shape">
+            <summary>
+            gets or sets Shape
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.ShapeSize">
+            <summary>
+            gets or sets ShapeSize
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.Style">
+            <summary>
+            gets or sets Style
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.OuterBorder">
+            <summary>
+            gets or sets OuterBorder
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Legend.ItemPadding">
+            <summary>
+            gets or sets ItemPadding
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.Point.GetSymbol">
+            <summary>
+            Gets or sets the GetSymbol value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Point.X">
+            <summary>
+            Gets or sets the X value.
+            </summary>
+            <value>The X.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Point.Format">
+            <summary>
+            Gets or sets the format value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Point.YValues">
+            <summary>
+            Gets or sets the YValues.
+            </summary>
+            <value>The Y value.</value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Point.Visible">
+            <summary>
+            Gets or sets a value indicating whether the chart point  have to show or not.
+            </summary>
+            <value><c>true</c> if this instance is empty; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.Double,System.Double[],System.Boolean)">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="x">X value of point</param>
+            <param name="yValues">Y values of point</param>
+            <param name="isEmpty">if set to <c>true</c> points is empty.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.Double,System.Double[])">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="x">X value of point</param>
+            <param name="yValues">Y values of point</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.Double,System.Double)">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="x">X value of point</param>
+            <param name="y">Y value of point</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.Double,System.DateTime[])">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="x">X value of point</param>
+            <param name="dates">Y dates of point</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.Double,System.DateTime)">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="x">X value of point</param>
+            <param name="date">Y date of point</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(Syncfusion.Mobile.Chart.MVC.Point)">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="cp">Instance of ChartPoint</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.DateTime,System.Double[])">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="date">X date of point</param>
+            <param name="yValues">Y values of point</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Add(System.DateTime,System.Double)">
+            <summary>
+            Adds a point to the series
+            </summary>
+            <param name="date">X date of point</param>
+            <param name="y">Y value of point</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Clear">
+            <summary>
+            Removes all points from the series.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Insert(System.Int32,Syncfusion.Mobile.Chart.MVC.Point)">
+            <summary>
+            Inserts a point to the series at the specified index. 
+            </summary>
+            <param name="xIndex">Index of a point</param>
+            <param name="cp">Instance of ChartPoint</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.Remove(Syncfusion.Mobile.Chart.MVC.Point)">
+            <summary>
+            Removes the specified <see cref="!:ChartPoint"/>.
+            </summary>
+            <param name="cp">The cp.</param>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.RemoveAt(System.Int32)">
+            <summary>
+            Removes the <see cref="T:System.Collections.IList"></see> item at the specified index.
+            </summary>
+            <param name="index">The zero-based index of the item to remove.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException">index is not a valid index in the <see cref="T:System.Collections.IList"></see>. </exception>
+            <exception cref="T:System.NotSupportedException">The <see cref="T:System.Collections.IList"></see> is read-only.-or- The <see cref="T:System.Collections.IList"></see> has a fixed size. </exception>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.IndexOf(Syncfusion.Mobile.Chart.MVC.Point)">
+            <summary>
+            Returns index of a point.
+            </summary>
+            <param name="cp">Instance of ChartPoint</param>
+            <returns>The specified index of point.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.GetEnumerator">
+            <summary>
+            Returns an enumerator that iterates through a collection.  
+            </summary>
+            <returns>An IEnumerator object that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#Add(System.Object)">
+            <summary>
+            Adds an item to the <see cref="T:System.Collections.IList"></see>.
+            </summary>
+            <param name="value">The <see cref="T:System.Object"></see> to add to the <see cref="T:System.Collections.IList"></see>.</param>
+            <returns>
+            The position into which the new element was inserted.
+            </returns>
+            <exception cref="T:System.NotSupportedException">The <see cref="T:System.Collections.IList"></see> is read-only.-or- The <see cref="T:System.Collections.IList"></see> has a fixed size. </exception>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#Contains(System.Object)">
+            <summary>
+            Determines whether the <see cref="T:System.Collections.IList"></see> contains a specific value.
+            </summary>
+            <param name="value">The <see cref="T:System.Object"></see> to locate in the <see cref="T:System.Collections.IList"></see>.</param>
+            <returns>
+            true if the <see cref="T:System.Object"></see> is found in the <see cref="T:System.Collections.IList"></see>; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#IndexOf(System.Object)">
+            <summary>
+            Determines the index of a specific item in the <see cref="T:System.Collections.IList"></see>.
+            </summary>
+            <param name="value">The <see cref="T:System.Object"></see> to locate in the <see cref="T:System.Collections.IList"></see>.</param>
+            <returns>
+            The index of value if found in the list; otherwise, -1.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#Insert(System.Int32,System.Object)">
+            <summary>
+            Inserts an item to the <see cref="T:System.Collections.IList"></see> at the specified index.
+            </summary>
+            <param name="index"></param>
+            <param name="value">The <see cref="T:System.Object"></see> to insert into the <see cref="T:System.Collections.IList"></see>.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException">index is not a valid index in the <see cref="T:System.Collections.IList"></see>. </exception>
+            <exception cref="T:System.NotSupportedException">The <see cref="T:System.Collections.IList"></see> is read-only.-or- The <see cref="T:System.Collections.IList"></see> has a fixed size. </exception>
+            <exception cref="T:System.NullReferenceException">value is null reference in the <see cref="T:System.Collections.IList"></see>.</exception>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#Remove(System.Object)">
+            <summary>
+            Removes the first occurrence of a specific object from the <see cref="T:System.Collections.IList"></see>.
+            </summary>
+            <param name="value">The <see cref="T:System.Object"></see> to remove from the <see cref="T:System.Collections.IList"></see>.</param>
+            <exception cref="T:System.NotSupportedException">The <see cref="T:System.Collections.IList"></see> is read-only.-or- The <see cref="T:System.Collections.IList"></see> has a fixed size. </exception>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#ICollection#CopyTo(System.Array,System.Int32)">
+            <summary>
+            Copies the elements of the <see cref="T:System.Collections.ICollection"></see> to an <see cref="T:System.Array"></see>, starting at a particular <see cref="T:System.Array"></see> index.
+            </summary>
+            <param name="array">The one-dimensional <see cref="T:System.Array"></see> that is the destination of the elements copied from <see cref="T:System.Collections.ICollection"></see>. The <see cref="T:System.Array"></see> must have zero-based indexing.</param>
+            <param name="index">The zero-based index in array at which copying begins.</param>
+            <exception cref="T:System.ArgumentNullException">array is null. </exception>
+            <exception cref="T:System.ArgumentException">The type of the source <see cref="T:System.Collections.ICollection"></see> cannot be cast automatically to the type of the destination array. </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">index is less than zero. </exception>
+            <exception cref="T:System.ArgumentException">array is multidimensional.-or- index is equal to or greater than the length of array.-or- The number of elements in the source <see cref="T:System.Collections.ICollection"></see> is greater than the available space from index to the end of the destination array. </exception>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.Count">
+            <summary>
+            Gets count of points int the series.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.Item(System.Int32)">
+            <summary>
+            Gets the <see cref="!:Syncfusion.Windows.Forms.Chart.ChartPoint"/> with the specified x index.
+            </summary>
+            <value></value>
+            <internalonly/>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.IsReadOnly">
+            <summary>
+            Gets a value indicating whether the <see cref="T:System.Collections.IList"></see> is read-only.
+            </summary>
+            <value></value>
+            <returns>true if the <see cref="T:System.Collections.IList"></see> is read-only; otherwise, false.</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#IsFixedSize">
+            <summary>
+            Gets a value indicating whether the <see cref="T:System.Collections.IList"></see> has a fixed size.
+            </summary>
+            <value></value>
+            <returns>true if the <see cref="T:System.Collections.IList"></see> has a fixed size; otherwise, false.</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#IList#Item(System.Int32)">
+            <summary>
+            Gets or sets the <see cref="T:System.Object"/> at the specified index.
+            </summary>
+            <value></value>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#ICollection#IsSynchronized">
+            <summary>
+            Gets a value indicating whether access to the <see cref="T:System.Collections.ICollection"></see> is synchronized (thread safe).
+            </summary>
+            <value></value>
+            <returns>true if access to the <see cref="T:System.Collections.ICollection"></see> is synchronized (thread safe); otherwise, false.</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.PointCollection.System#Collections#ICollection#SyncRoot">
+            <summary>
+            Gets an object that can be used to synchronize access to the <see cref="T:System.Collections.ICollection"></see>.
+            </summary>
+            <value></value>
+            <returns>An object that can be used to synchronize access to the <see cref="T:System.Collections.ICollection"></see>.</returns>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MarginInfo.Left">
+            <summary>
+            Gets or sets the left value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MarginInfo.Right">
+            <summary>
+            Gets or sets the right value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MarginInfo.Top">
+            <summary>
+            Gets or sets the top value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MarginInfo.Bottom">
+            <summary>
+            Gets or sets the bottom value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.DisplayText">
+            <summary>
+            Gets or sets the DisplayText value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.TextAlignment">
+            <summary>
+            Gets or sets the TextAlignment value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.TextPosition">
+            <summary>
+            Gets or sets the TextPosition value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.TextColor">
+            <summary>
+            Gets or sets the TextColor value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Name">
+            <summary>
+            Gets or sets the Name value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Type">
+            <summary>
+            Gets or sets the Type value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.PointsTooltipTemplateID">
+            <summary>
+            Gets or sets the PointsTooltipTemplateID value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Points">
+            <summary>
+            Gets or sets the Points value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Symbol">
+            <summary>
+            Gets or sets the Symbol value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Style">
+            <summary>
+            Gets or sets the Style value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.BindTo">
+            <summary>
+            Gets or sets the BindTo value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.ExplodedAll">
+            <summary>
+            Gets or sets the ExplodedAll value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.ExplodedIndex">
+            <summary>
+            Gets or sets the ExplodedIndex value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.ExplosionOffset">
+            <summary>
+            Gets or sets the ExplosionOffset value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Font">
+            <summary>
+            Gets or sets the Font value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.TextOffset">
+            <summary>
+            Gets or sets the TextOffset value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.ShowTicks">
+            <summary>
+            Gets or sets the ShowTicks value.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Series.Visible">
+            <summary>
+            Gets or sets the Visible value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mobile.Chart.MVC.ChartFont.#ctor">
+            <summary>
+            gets or sets CharFonr
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartFont.Size">
+            <summary>
+            gets or sets Size
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartFont.FontFamily">
+            <summary>
+            gets or sets FontFamily
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.ChartFont.FontStyle">
+            <summary>
+            gets or sets FontStyle
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Style.LineCap">
+            <summary>
+            gets or sets LineCap
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Style.LineJoin">
+            <summary>
+            gets or sets LineJoin
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Style.Shadow">
+            <summary>
+            gets or sets Shadow
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Style.Opacity">
+            <summary>
+            gets or sets opacity
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Style.Border">
+            <summary>
+            gets or sets Border
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Style.Interior">
+            <summary>
+            gets or sets Interior
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Shadow.Visible">
+            <summary>
+            gets or sets Visible
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Shadow.Color">
+            <summary>
+            gets or sets Color
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Shadow.OffsetX">
+            <summary>
+            gets or sets OffsetX
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Shadow.OffsetY">
+            <summary>
+            gets or sets OffsetY
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Shadow.Blur">
+            <summary>
+            gets or sets Blur
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Border.Width">
+            <summary>
+            gets or sets width
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Border.Color">
+            <summary>
+            gets or sets Color
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Symbol.Visible">
+            <summary>
+            gets or sets Visible
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Symbol.ImageUrl">
+            <summary>
+            gets or sets ImageUrl
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Symbol.Shape">
+            <summary>
+            gets or sets Shape
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Symbol.Size">
+            <summary>
+            gets or sets Size
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.Symbol.Style">
+            <summary>
+            gets or sets Style
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MinMaxInfo.Interval">
+            <summary>
+            gets or sets Interval
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MinMaxInfo.End">
+            <summary>
+            gets or sets End
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mobile.Chart.MVC.MinMaxInfo.Start">
+            <summary>
+            gets or sets Start
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Chart.MVC.ChartAxisValueType.Double">
+            <summary>
+             Double value
+            </summary>
+        </member>
+        <member name="F:Syncfusion.Mobile.Chart.MVC.ChartAxisValueType.DateTime">
+            <summary>
+             DateTime value
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,822 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.OlapGrid.Mvc</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapGridHtmlResult">
+            <summary>
+            Encapsulates the result of an action method.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridHtmlResult.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapGridHtmlResult"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridHtmlResult.#ctor(Syncfusion.Mvc.Olap.Grid.OlapGridParams,Syncfusion.Olap.Manager.OlapDataManager)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapGridHtmlResult"/> class.
+            </summary>
+            <param name="args">The args.</param>
+            <param name="dataManager">The data manager.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridHtmlResult.ExecuteResult(System.Web.Mvc.ControllerContext)">
+            <summary>
+            Enables processing of the result of an action method by a custom type that inherits from the <see cref="T:System.Web.Mvc.ActionResult"/> class.
+            </summary>
+            <param name="context">The context in which the result is executed. The context information includes the controller, HTTP content, request context, and route data.</param>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder">
+            <summary>
+            Builds the OlapGrid control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.#ctor(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,Syncfusion.Olap.Manager.OlapDataManager)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder"/> class.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="manager">The manager.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.#ctor(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,Syncfusion.Olap.Manager.OlapDataManager,Syncfusion.Mvc.Olap.Grid.OlapGridParams)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder"/> class.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="manager">The manager.</param>
+            <param name="args">The args.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.ID(System.String)">
+            <summary>
+            Passes the control ID
+            </summary>
+            <param name="id">The id.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.AutoFormat(Syncfusion.Mvc.Olap.Grid.AutoFormat)">
+            <summary>
+            Passes the AutoFormat.
+            </summary>
+            <param name="autoFormat">The auto format.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.Report(Syncfusion.Olap.Reports.OlapReport)">
+            <summary>
+            Passes the OlapReport.
+            </summary>
+            <param name="report">The report.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.Height(System.Int32)">
+            <summary>
+            Passes the specified height.
+            </summary>
+            <param name="height">The height.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.Width(System.Int32)">
+            <summary>
+            Passes the specified width.
+            </summary>
+            <param name="width">The width.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.EnableValueTooltip(System.Boolean)">
+            <summary>
+            Enables the value tooltip.
+            </summary>
+            <param name="enableValueTooltip">if set to <c>true</c> [enable value tooltip].</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.CssClass(System.String)">
+            <summary>
+            Passes the CSSClass name.
+            </summary>
+            <param name="cssClass">The CSS class.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.DrillDownMapper(System.String)">
+            <summary>
+            Drill-down mapper.
+            </summary>
+            <param name="drillDownMapper">The drill down mapper.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.HyperlinkMapper(System.String)">
+            <summary>
+            Hyperlink mapper.
+            </summary>
+            <param name="hyperlinkMapper">The hyperlink mapper.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.ActionMode(Syncfusion.Mvc.Olap.Grid.ActionMode)">
+            <summary>
+            Action mode.
+            </summary>
+            <param name="actionMode">The action mode.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.EnableVirtualScrolling(System.Boolean)">
+            <summary>
+            Enables the virtual scrolling.
+            </summary>
+            <param name="enableVirtualScrolling">if set to <c>true</c> [enable virtual scrolling].</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridBuilder.ToMvcHtmlString">
+            <summary>
+            Returns the MVC HTML string.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapComponentFactory">
+            <summary>
+            Provides the factory methods for creating Olap components.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapComponentFactory.#ctor(Syncfusion.Mvc.Shared.ComponentFactory)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapComponentFactory"/> class.
+            </summary>
+            <param name="factory">The factory.</param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapComponentFactory.Factory">
+            <summary>
+            Gets or sets the factory.
+            </summary>
+            <value>The factory.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapExtension">
+            <summary>
+            Provides the factory extensions for creating Olap components.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapExtension.Olap(Syncfusion.Mvc.Shared.ComponentFactory)">
+            <summary>
+            Returns the new Olap Component Factory.
+            </summary>
+            <param name="factory">The factory.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapGridExtension">
+            <summary>
+            Assigns the factory extensions for OlapGrid component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridExtension.OlapGrid(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,System.String,Syncfusion.Olap.Manager.OlapDataManager)">
+            <summary>
+            Returns the OlapGrid factory.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="id">The id.</param>
+            <param name="dataManager">The data manager.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridExtension.OlapGrid(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,Syncfusion.Mvc.Olap.Grid.OlapGridParams,Syncfusion.Olap.Manager.OlapDataManager)">
+            <summary>
+            Returns the MVC HTML string.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="args">The args.</param>
+            <param name="dataManager">The data manager.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridExtension.OlapGrid(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,System.String,Syncfusion.Olap.Manager.OlapDataManager,Syncfusion.Mvc.Olap.Grid.OlapGridParams)">
+            <summary>
+            Returns the OlapGrid factory.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="id">The id.</param>
+            <param name="dataManager">The data manager.</param>
+            <param name="args">The args.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridExtension.OlapGrid(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,System.String,Syncfusion.Olap.Manager.OlapDataManager,Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel)">
+            <summary>
+            Returns the MVC HTML string.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="id">The id.</param>
+            <param name="dataManager">The data manager.</param>
+            <param name="model">The model.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridExtension.OlapGrid(Syncfusion.Mvc.Olap.Grid.OlapComponentFactory,System.String,Syncfusion.Olap.Manager.OlapDataManager,Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel,Syncfusion.Mvc.Olap.Grid.OlapGridParams)">
+            <summary>
+            Returns the MVC HTML string.
+            </summary>
+            <param name="factory">The factory.</param>
+            <param name="id">The id.</param>
+            <param name="dataManager">The data manager.</param>
+            <param name="model">The model.</param>
+            <param name="args">The args.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell">
+            <summary>
+            Creating a custom table cell.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell"/> class.
+            </summary>
+            <param name="tagName">Name of the tag.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.#ctor(System.String,Syncfusion.Olap.Engine.PivotCellDescriptor)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell"/> class.
+            </summary>
+            <param name="tagName">Name of the tag.</param>
+            <param name="cellDescriptor">The cell descriptor.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.UpdateHtml">
+            <summary>
+            Updates the HTML.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.CellDescriptor">
+            <summary>
+            Gets or sets the cell descriptor.
+            </summary>
+            <value>The cell descriptor.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.CellPosition">
+            <summary>
+            Gets or sets the cell position.
+            </summary>
+            <value>The cell position.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.CellValue">
+            <summary>
+            Gets the cell value.
+            </summary>
+            <value>The cell value.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.ColumnSpan">
+            <summary>
+            Gets or sets the column span.
+            </summary>
+            <value>The column span.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.RowSpan">
+            <summary>
+            Gets or sets the row span.
+            </summary>
+            <value>The row span.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.HyperlinkMapper">
+            <summary>
+            Gets or sets the hyperlink mapper.
+            </summary>
+            <value>The hyperlink mapper.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell.IsHyperlinkCell">
+            <summary>
+            Gets or sets a value indicating whether this instance is hyperlink cell.
+            </summary>
+            <value>
+            	<c>true</c> if this instance is hyperlink cell; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow">
+            <summary>
+            Creating a custom table row.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow.AddCell(Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridCell)">
+            <summary>
+            Adds the cell.
+            </summary>
+            <param name="cell">The cell.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow.UpdateHtml">
+            <summary>
+            Updates the HTML.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow.Hide">
+            <summary>
+            Gets or sets a value indicating whether this <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow"/> is hide.
+            </summary>
+            <value><c>true</c> if hide; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable">
+            <summary>
+            Creating a custom table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable.AddHeaderRow(Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow)">
+            <summary>
+            Adds the header row.
+            </summary>
+            <param name="row">The row.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable.AddRow(Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridRow)">
+            <summary>
+            Adds the row.
+            </summary>
+            <param name="row">The row.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable.UpdateHtml">
+            <summary>
+            Updates the HTML.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable.CellPadding">
+            <summary>
+            Gets or sets the cell padding.
+            </summary>
+            <value>The cell padding.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridTable.CellSpacing">
+            <summary>
+            Gets or sets the cell spacing.
+            </summary>
+            <value>The cell spacing.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.HeaderCell">
+            <summary>
+            Creating a custom table cell specifically for row and column header values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.HeaderCell.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.HeaderCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.HeaderCell.UpdateHtml">
+            <summary>
+            Updates the HTML.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.HeaderCell.ExpandableState">
+            <summary>
+            Gets the information on expand and collapse state.
+            </summary>
+            <value>The expand and collapse state.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.HeaderCell.CellType">
+            <summary>
+            Gets the type of the cell.
+            </summary>
+            <value>The type of the cell.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell">
+            <summary>
+            Creating a custom table cell specifically for summary values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell.#ctor(System.Boolean)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell"/> class.
+            </summary>
+            <param name="isHeader">if set to <c>true</c> [is header].</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell"/> class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell.UpdateHtml">
+            <summary>
+            Updates the HTML.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.SummaryCell.ToolTip">
+            <summary>
+            Gets or sets the tooltip.
+            </summary>
+            <value>The tool tip.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase">
+            <summary>
+            Core implementation of OlapGrid is done.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.#ctor(System.String,System.Web.Mvc.HtmlHelper,Syncfusion.Mvc.Olap.Grid.OlapGrid)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase"/> class.
+            </summary>
+            <param name="id">The id.</param>
+            <param name="helper">The helper.</param>
+            <param name="parentGrid">The parent grid.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.RenderStyleSheet">
+            <summary>
+            Renders the style sheet.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.CreateGrid">
+            <summary>
+            Creates the grid.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.CreateGridCell(Syncfusion.Olap.Engine.PivotCellDescriptor,System.Int32,System.Int32,System.Collections.Generic.Dictionary{System.String,System.String})">
+            <summary>
+            Creates the grid cell.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <param name="colIndex">Index of the col.</param>
+            <param name="rowIndex">Index of the row.</param>
+            <param name="headerDrillDownData">The header drill down data.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.RegisterCSSResource">
+            <summary>
+            Registers the CSS resource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.RegisterActionMappers">
+            <summary>
+            Registers the action mappers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.RegisterResource">
+            <summary>
+            Registers the script resource.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.CreateData(Syncfusion.Olap.Reports.OlapReport,System.Collections.Generic.Dictionary{System.String,System.String})">
+            <summary>
+            Temporary control created for posting infomation to script side on AJAX operation and would be removed in the script once the information are obtained there.
+            </summary>
+            <param name="report">The report.</param>
+            <param name="drillData">The drill data.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.CreateScriptDescriptor">
+            <summary>
+            Creates the script descriptor.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.GetDrillData(Syncfusion.Olap.Engine.PivotCellDescriptor,System.Collections.Generic.List{Syncfusion.Olap.Engine.PositionInfo})">
+            <summary>
+            Gets the drill data.
+            </summary>
+            <param name="cellDescriptor">The cell descriptor.</param>
+            <param name="infos">The infos.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase.DataManager">
+            <summary>
+            Gets or sets the OlapDataManager.
+            </summary>
+            <value>The OlapDataManager.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapGrid">
+            <summary>
+            Primary class with properties and methods of the control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGrid.#ctor(System.String,System.Web.Mvc.HtmlHelper,Syncfusion.Olap.Manager.OlapDataManager)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapGrid"/> class.
+            </summary>
+            <param name="id">The id.</param>
+            <param name="helper">The helper.</param>
+            <param name="dataManager">The data manager.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGrid.ToString">
+            <summary>
+            Returns a <see cref="T:System.String"/> that represents this instance.
+            </summary>
+            <returns>
+            A <see cref="T:System.String"/> that represents this instance.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGrid.ProcessClientRequest(Syncfusion.Mvc.Olap.Grid.OlapGridParams)">
+            <summary>
+            Processes the request on UI interaction such as drill up/down and virtual scrolling.
+            </summary>
+            <param name="args">The args.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGrid.VerifyPageNumberOnDrillUpDown(System.Int32,System.Int32)">
+            <summary>
+            Verifies the page number on drill up/down on virtual scrolling.
+            </summary>
+            <param name="rowCount">The row count.</param>
+            <param name="columnCount">The column count.</param>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.Id">
+            <summary>
+            Gets or sets the control ID.
+            </summary>
+            <value>The control ID.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.InternalGrid">
+            <summary>
+            Gets or sets the internal base grid.
+            </summary>
+            <value>The internal base grid.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.Model">
+            <summary>
+            Gets or sets the model.
+            </summary>
+            <value>The model.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.OlapDataManager">
+            <summary>
+            Gets or sets the OlapDataManager.
+            </summary>
+            <value>The OlapDataManager.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.VerticalScrollTop">
+            <summary>
+            Gets or sets the vertical scroll top position.
+            </summary>
+            <value>The vertical scroll top position.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.HorizontalScrollLeft">
+            <summary>
+            Gets or sets the horizontal scroll left position.
+            </summary>
+            <value>The horizontal scroll left position.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGrid.HeaderCount">
+            <summary>
+            Gets or sets the column and row header count.
+            </summary>
+            <value>The column and row header count.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.ValueCell">
+            <summary>
+            Creating a custom table cell for values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.ValueCell.UpdateHtml">
+            <summary>
+            Updates the HTML.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.ValueCell.IsKpi">
+            <summary>
+            Gets a value indicating whether this instance is KPI.
+            </summary>
+            <value><c>true</c> if this instance is KPI; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HtmlHelpers.ValueCell.ShowToolTip">
+            <summary>
+            Gets or sets a value indicating whether [show tool tip].
+            </summary>
+            <value><c>true</c> if [show tool tip]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapGridParams">
+            <summary>
+            OlapGrid controls parameter.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.GridAction">
+            <summary>
+            Gets or sets the controls action.
+            </summary>
+            <value>The controls action.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.GridParams">
+            <summary>
+            Gets or sets the controls parameter.
+            </summary>
+            <value>The controls parameter.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.GridModel">
+            <summary>
+            Gets or sets the controls model.
+            </summary>
+            <value>The controls model.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.GridReport">
+            <summary>
+            Gets or sets the controls report.
+            </summary>
+            <value>The controls report.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.HeaderData">
+            <summary>
+            Gets or sets the header data.
+            </summary>
+            <value>The header data.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.Model">
+            <summary>
+            Gets the controls property model.
+            </summary>
+            <value>The controls property model.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridParams.Report">
+            <summary>
+            Gets the controls OlapReport.
+            </summary>
+            <value>The controls OlapReport.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.AutoFormat">
+            <summary>
+            Skins available in OlapGrid.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.Layout">
+            <summary>
+            Layouts available in OlapGrid.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.GridRowType">
+            <summary>
+            Rows available in OlapGrid.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.ActionMode">
+            <summary>
+            Action modes available in OlapGrid.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.HyperlinkSettingsModel">
+            <summary>
+            Setting for hyperlink option
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HyperlinkSettingsModel.ColumnHeaderCell">
+            <summary>
+            Gets or sets a value indicating whether [column header cell].
+            </summary>
+            <value><c>true</c> if [column header cell]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HyperlinkSettingsModel.RowHeaderCell">
+            <summary>
+            Gets or sets a value indicating whether [row header cell].
+            </summary>
+            <value><c>true</c> if [row header cell]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.HyperlinkSettingsModel.ValueCell">
+            <summary>
+            Gets or sets a value indicating whether [value cell].
+            </summary>
+            <value><c>true</c> if [value cell]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel">
+            <summary>
+            OlapGrid controls complete property setting.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.Id">
+            <summary>
+            Gets or sets the ID.
+            </summary>
+            <value>The ID.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.AutoFormat">
+            <summary>
+            Gets or sets the AutoFormat.
+            </summary>
+            <value>The auto AutoFormat.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.Report">
+            <summary>
+            Gets or sets the OlapReport.
+            </summary>
+            <value>The OlapReport.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.Height">
+            <summary>
+            Gets or sets the height.
+            </summary>
+            <value>The height.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.Width">
+            <summary>
+            Gets or sets the width.
+            </summary>
+            <value>The width.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.EnableValueTooltip">
+            <summary>
+            Gets or sets a value indicating whether [enable value tooltip].
+            </summary>
+            <value><c>true</c> if [enable value tooltip]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.CssClass">
+            <summary>
+            Gets or sets the CSS class.
+            </summary>
+            <value>The CSS class.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.EnableHyperlinkOn">
+            <summary>
+            Gets or sets the enable hyperlink on.
+            </summary>
+            <value>The enable hyperlink on.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.DrillDownMapper">
+            <summary>
+            Gets or sets the drill down mapper.
+            </summary>
+            <value>The drill down mapper.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.HyperlinkMapper">
+            <summary>
+            Gets or sets the hyperlink mapper.
+            </summary>
+            <value>The hyperlink mapper.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.ActionMode">
+            <summary>
+            Gets or sets the action mode.
+            </summary>
+            <value>The action mode.</value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.EnableVirtualScrolling">
+            <summary>
+            Gets or sets a value indicating whether [enable virtual scrolling].
+            </summary>
+            <value>
+            	<c>true</c> if [enable virtual scrolling]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapGridPropertiesModel.HtmlHelper">
+            <summary>
+            Gets or sets the HTML helper.
+            </summary>
+            <value>The HTML helper.</value>
+        </member>
+        <member name="T:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder">
+            <summary>
+            Maps to the action raised on UI interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder.#ctor(Syncfusion.Mvc.Olap.Grid.HtmlHelpers.GridBase)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder"/> class.
+            </summary>
+            <param name="grid">The grid.</param>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder.GetDefaultActionName">
+            <summary>
+            Gets the default name of the action.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder.HyperlinkMapper(System.String)">
+            <summary>
+            Hyperlinks the mapper.
+            </summary>
+            <param name="mapper">The mapper.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder.DrillDownMapper(System.String)">
+            <summary>
+            Drills down mapper.
+            </summary>
+            <param name="mapper">The mapper.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder.UpdateDefaultMappers">
+            <summary>
+            Updates the default mappers.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.Mvc.Olap.Grid.OlapActionBuilder.UrlHelper">
+            <summary>
+            Gets or sets the URL helper.
+            </summary>
+            <value>The URL helper.</value>
+        </member>
+    </members>
+</doc>

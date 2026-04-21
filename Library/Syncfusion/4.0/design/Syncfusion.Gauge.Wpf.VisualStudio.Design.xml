@@ -1,0 +1,158 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.Gauge.WPF.VisualStudio.Design</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularScaleSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularScaleSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularScaleSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularPointerSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularPointerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularPointerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularRangeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            CircularRangeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.CircularRangeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.DigitalGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            DigitalGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.DigitalGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.LinearGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            LinearGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.LinearGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.LinearMarkerPointerSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            LinearMarkerPointerSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.LinearMarkerPointerSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.LinearScaleSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            LinearScaleSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.LinearScaleSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.StateIndicatorSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            StateIndicatorSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.StateIndicatorSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.PointerCapSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            PointerCapSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.PointerCapSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.Metadata">
+            <summary>
+            Container for any general design-time metadata that we want to initialize.
+            Designers will look for a type in the design-time assembly that implements IRegisterMetadata.
+            If found, they will instantiate it and call its Register() method automatically.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.Gauge.WPF.VisualStudio.Design.RollingGaugeSmartTag">
+            <summary>
+            Interaction logic for GroupBarSmartTag.xaml
+            </summary>
+            <summary>
+            RollingGaugeSmartTag
+            </summary>
+        </member>
+        <member name="M:Syncfusion.Gauge.WPF.VisualStudio.Design.RollingGaugeSmartTag.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+    </members>
+</doc>
